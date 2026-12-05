@@ -1,0 +1,6 @@
+step,before,after
+Split into sentences,23 apps,1379
+Deduplicate sentences within an app,1379,1361
+Remove sentences of fewer than 4 words,1361,1109
+Vocabulary filter (terms in ≥ 2 apps),6473 terms,1241 terms
+Matrices,,"A: 23 × 1241, B: 1109 × 1241"
