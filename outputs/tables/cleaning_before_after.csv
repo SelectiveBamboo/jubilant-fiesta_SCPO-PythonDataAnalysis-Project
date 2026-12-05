@@ -1,0 +1,9 @@
+,before,after,change
+listings / apps,29,23,-6
+characters,94313,90369,-3944
+words,15019,14690,-329
+line breaks,1486,1471,-15
+'\r' characters,911,0,-911
+HTML tags,156,0,-156
+URLs,41,0,-41
+bullet markers,302,0,-302
