@@ -218,3 +218,6 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Cached intermediate results (src/utils_decorators.cache_result)
+data/interim/
