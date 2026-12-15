@@ -9,7 +9,8 @@ Collection (stack them in this order, outermost first)::
     def fetch(app_key, app_id): ...
 
 Processing: ``@timer`` (duration of a step), ``@cache_result`` (cache an expensive result,
-e.g. lemmatisation, in data/interim/, which git ignores).
+e.g. lemmatisation, in data/interim/, which git ignores), ``@seeded`` (reproducible random
+runs), ``@save_figure`` (save the returned figure under outputs/figures/).
 
 Every doctest runs offline::
 
@@ -404,5 +405,83 @@ def cache_result(name, fmt="pickle", directory=None):
             else:
                 result.to_parquet(path)
             return result
+        return wrapper
+    return decorator
+
+
+# --------------------------------------------------------------------------- seeded
+def seeded(seed_arg="seed"):
+    """Seed ``random`` and ``numpy`` with the value of the function's ``seed_arg`` argument.
+
+    The seed is read from the call (positional or keyword), or from the default in the
+    signature; a run is then reproducible from its arguments alone.
+
+    >>> import random
+    >>> import numpy as np
+    >>> @seeded()
+    ... def draw(n, seed=0):
+    ...     return random.random(), float(np.random.rand())
+    >>> draw(1, seed=42) == draw(1, 42)
+    True
+    >>> draw(1, seed=1) == draw(1, seed=2)
+    False
+    >>> draw(1) == draw(1, seed=0)                 # default of the signature
+    True
+    >>> @seeded("random_state")
+    ... def other(random_state):
+    ...     return random.randint(0, 10**6)
+    >>> other(7) == other(random_state=7)
+    True
+    """
+    def decorator(func):
+        import inspect
+        sig = inspect.signature(func)
+        if seed_arg not in sig.parameters:
+            raise TypeError(f"{func.__name__} has no argument {seed_arg!r}")
+
+        @functools.wraps(func)
+        def wrapper(*args, **kwargs):
+            import random
+            import numpy as np
+            bound = sig.bind(*args, **kwargs)
+            bound.apply_defaults()
+            seed = bound.arguments[seed_arg]
+            random.seed(seed)
+            np.random.seed(seed)
+            return func(*args, **kwargs)
+        return wrapper
+    return decorator
+
+
+# --------------------------------------------------------------------------- save_figure
+def save_figure(name, subdir="exploration", directory=None):
+    """Save the figure the function returns to outputs/figures/<subdir>/<name>.png (dpi 200).
+
+    The figure is returned unchanged, so it still displays in the notebook. ``directory``
+    replaces outputs/figures (used by the tests).
+
+    >>> import tempfile, pathlib, shutil
+    >>> import matplotlib
+    >>> matplotlib.use("Agg")
+    >>> import matplotlib.pyplot as plt
+    >>> tmp = pathlib.Path(tempfile.mkdtemp())
+    >>> @save_figure("line", directory=tmp)
+    ... def plot():
+    ...     fig, ax = plt.subplots()
+    ...     ax.plot([0, 1])
+    ...     return fig
+    >>> fig = plot()
+    >>> type(fig).__name__, (tmp / "exploration" / "line.png").exists()
+    ('Figure', True)
+    >>> plt.close(fig); shutil.rmtree(tmp)
+    """
+    def decorator(func):
+        @functools.wraps(func)
+        def wrapper(*args, **kwargs):
+            fig = func(*args, **kwargs)
+            folder = (Path(directory) if directory is not None else ROOT / "outputs" / "figures") / subdir
+            folder.mkdir(parents=True, exist_ok=True)
+            fig.savefig(folder / f"{name}.png", dpi=200, bbox_inches="tight")
+            return fig
         return wrapper
     return decorator
