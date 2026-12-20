@@ -1,0 +1,56 @@
+store,app_key,file,sha256,collected_at,source_url_or_call
+landing_pages,appblock,landing_pages/appblock.json,bafd6e0b42e21990a8bc97ea8850a4cf861a31c3b8d1ce71929ed93061ad8985,2026-12-20T17:07:11+00:00,https://www.appblock.app
+landing_pages,apppause,landing_pages/apppause.json,deab576df14690c98807b853acb019d8bdba3fe8fe04f93c6210cb9f563086db,2026-12-20T17:07:13+00:00,https://unrushedapps.com
+landing_pages,ascent,landing_pages/ascent.json,70bf14b60506721ea8687f8021fafe34bf10871ead4bfb98073223ec8c104e39,2026-12-20T17:07:17+00:00,https://ascent-app.com
+landing_pages,blocksite,landing_pages/blocksite.json,6a7a63273ffc9bdff328a380981ca61009ed7b9148c46bc5762c2499e6ccb917,2026-12-20T17:07:19+00:00,https://blocksite.co
+landing_pages,detoxlockbloquerapplication,landing_pages/detoxlockbloquerapplication.json,49035fd660aa687fb0cc3da1d1899b51ff2687f03bc74e9f844974af8e6c7480,2026-12-20T17:07:22+00:00,https://www.on-off-labs.com
+landing_pages,detoxlyia,landing_pages/detoxlyia.json,45ee08cd800c2a612b074dfd1110e84269dd574a538851c8e20f11cb4a9bdb04,2026-12-20T17:07:24+00:00,https://getdetoxly.com
+landing_pages,forest,landing_pages/forest.json,eeb4f2b9e23f1513f69317ff649c48312aa3e3dd33e19049a33dcee3a45f1459,2026-12-20T17:07:26+00:00,https://forestapp.cc
+landing_pages,freedom,landing_pages/freedom.json,23e2590355db5cc8fff2eeac6782e292e8f0122d0b06bdefd4a2bcdff912aa36,2026-12-20T17:07:28+00:00,https://freedom.to
+landing_pages,journey,landing_pages/journey.json,634f68e7e52c6fb4d6fc8273b6190eb7f7a16a1a41954d82bed86d258c72ca4a,2026-12-20T17:07:31+00:00,https://www.brainnourishment.io
+landing_pages,limit,landing_pages/limit.json,2e6ed71bad8a0ee5ff721f333763d7617d7d3ae09f873082ae08f22776ad30bc,2026-12-20T17:07:33+00:00,https://limitscreentime.com
+landing_pages,mindful,landing_pages/mindful.json,395ed3cf9ade84463ed4721a6592ee0111d0b530ae11095aca857e4e79dfc328,2026-12-20T17:07:35+00:00,https://bemindful.vercel.app
+landing_pages,onesec,landing_pages/onesec.json,2c5f9153ec2bb179467659ef332a149fbe43bfe0eccf5d71560e4e2477e90c29,2026-12-20T17:07:37+00:00,https://one-sec.app
+landing_pages,opal,landing_pages/opal.json,fc954a6f430e476998cb1aa278a39d854c3efb36af75318d6c0d901ff43ae7c8,2026-12-20T17:07:39+00:00,https://opal.so
+landing_pages,refocus,landing_pages/refocus.json,9ddfb5a86052f29ce050e51d6a6bc0d846e211201f40a5091c0d28e2e48fca66,2026-12-20T17:07:41+00:00,https://refocusapp.co
+landing_pages,regain,landing_pages/regain.json,eacd641d9f100de4dc11ce696b609fcca2eb3f8f2ecceb6e1e5b4bd4b4244d43,2026-12-20T17:07:44+00:00,https://regainapp.ai
+landing_pages,scrollr,landing_pages/scrollr.json,3ed8f24a81396b2511998cd19b97b1b1bcf11ea9d46565ce796f2995c60eda4b,2026-12-20T17:07:46+00:00,https://doomlingo-app.netlify.app
+landing_pages,stayfocused,landing_pages/stayfocused.json,814a8e5e3cdf9aebeecdc226923b88a85e4bae1ec867f1f82b360edafe24abec,2026-12-20T17:07:49+00:00,https://www.stayfocused.me
+landing_pages,stayfree,landing_pages/stayfree.json,15a633aea636f6da775abdc124dc3d3f22110f8cda563357276ded5b003bf0af,2026-12-20T17:07:51+00:00,https://stayfreeapps.com
+landing_pages,yourhour,landing_pages/yourhour.json,bfa716244724a789fff7086dabd627e8865fa48b01db840b2147e81c6a293c98,2026-12-20T17:07:55+00:00,https://yourhourapp.com
+faq,onesec,faq/onesec.json,28feedb5f4c808c142a75fb8e026ddd06f9daa7355cf4c5bec43618410f19143,2026-12-20T17:07:57+00:00,https://one-sec.app/faq/
+faq,stayfocused,faq/stayfocused.json,d28d3c9a648becbd325fb40b5667cae6a70431022b0e7308e9b510079d58cf0c,2026-12-20T17:08:00+00:00,https://www.stayfocused.me/faq
+faq,yourhour,faq/yourhour.json,366b86f97f49ce62f12dfcceb19bdcbc7e80dfe0d381c760f9bf238c074f0ac7,2026-12-20T17:08:03+00:00,https://www.yourhourapp.com/faqs
+charts,topgrossingapplications_productivity_2026-12-20,reference/charts/topgrossingapplications_productivity_2026-12-20.json,63acd9fbd1763d12a8d52254ef51117d15693fe9551f862115b289e0cb591ba9,2026-12-20T17:19:26+00:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6007/json
+charts,topgrossingapplications_health_fitness_2026-12-20,reference/charts/topgrossingapplications_health_fitness_2026-12-20.json,cbe466274c49c9b49af77848cb58dd9ce7bbacfc76d17a091f87f0cbc12fdcc6,2026-12-20T17:19:27+00:00,https://itunes.apple.com/us/rss/topgrossingapplications/limit=100/genre=6013/json
+app_store,grammarly,reference/app_store/grammarly.json,cd731b504f191b31adda95c2bb76a7ef30116492d9181f1cfd3ee7d73de2ca3f,2026-12-20T17:19:29+00:00,https://itunes.apple.com/lookup?id=1158877342&country=us&lang=en_us
+play_store,grammarly,reference/play_store/grammarly.json,e0eb12346da9f8c4091578d20e94a2043adc83261a7e321bc376f872564da94f,2026-12-20T17:19:31+00:00,"google_play_scraper.app('com.grammarly.android.keyboard', lang='en', country='us')"
+app_store,summary,reference/app_store/summary.json,269061ba95e7a6b2da9fd7082d5cba434bbb2a80c99f2c4262ef59f1b16403da,2026-12-20T17:19:32+00:00,https://itunes.apple.com/lookup?id=6670175056&country=us&lang=en_us
+play_store,summary,reference/play_store/summary.json,483c24c04b2fedbbf7cf593100260d7b0affded03521fab4718727cba0be6df3,2026-12-20T17:19:35+00:00,"google_play_scraper.app('io.labhouse.audioapp', lang='en', country='us')"
+app_store,otter,reference/app_store/otter.json,46d0a76da627ca8b9546cc8cc5a7349c77e9ae7b6748b12ee231fd930503d699,2026-12-20T17:19:36+00:00,https://itunes.apple.com/lookup?id=1276437113&country=us&lang=en_us
+play_store,otter,reference/play_store/otter.json,47d3abda37442415167169c0b26c9306b6b815368528d01e60b59ed3da01fcdc,2026-12-20T17:19:40+00:00,"google_play_scraper.app('com.aisense.otter', lang='en', country='us')"
+app_store,evernote,reference/app_store/evernote.json,c82f7565103a0ea7af98a60848bafb97b94aa77a615115e0a9088586268312ef,2026-12-20T17:19:41+00:00,https://itunes.apple.com/lookup?id=281796108&country=us&lang=en_us
+play_store,evernote,reference/play_store/evernote.json,21e5bf12da1cce86467daa0535e6ee673647413a9adc724542ba88535cfc0564,2026-12-20T17:19:43+00:00,"google_play_scraper.app('com.evernote', lang='en', country='us')"
+app_store,speechify,reference/app_store/speechify.json,69878e0237315f6715c91ad674e52c7063ea706b00bee19af1836c35e57440fb,2026-12-20T17:19:44+00:00,https://itunes.apple.com/lookup?id=1209815023&country=us&lang=en_us
+play_store,speechify,reference/play_store/speechify.json,b215ce788eb880bc3bbb110cdb2db2863270e2e7e7f1491ec916732934aef80b,2026-12-20T17:19:47+00:00,"google_play_scraper.app('com.cliffweitzman.speechify2', lang='en', country='us')"
+app_store,myfitnesspal,reference/app_store/myfitnesspal.json,9a386eb5128b631d197b7d83b4fe1ae9d0ee3cc57f1d0db7a043cb20a3fee7e7,2026-12-20T17:19:48+00:00,https://itunes.apple.com/lookup?id=341232718&country=us&lang=en_us
+play_store,myfitnesspal,reference/play_store/myfitnesspal.json,67e4437dcd3c4a3f041f37547add3d630cae491f8a6f24ce116755ebcf59abd6,2026-12-20T17:19:51+00:00,"google_play_scraper.app('com.myfitnesspal.android', lang='en', country='us')"
+app_store,ladder,reference/app_store/ladder.json,112f6e7ddf786a1c7129f8d75101caf7ca5be48dc572d06fc0d92007378f6d6d,2026-12-20T17:19:52+00:00,https://itunes.apple.com/lookup?id=1502936453&country=us&lang=en_us
+app_store,flo,reference/app_store/flo.json,bfca3394749b8c25fe52515ca63e8e4ab16c700b20a3a133cb77423401a431f5,2026-12-20T17:19:56+00:00,https://itunes.apple.com/lookup?id=1038369065&country=us&lang=en_us
+play_store,flo,reference/play_store/flo.json,1a1f0f4e19e07458da21f55a0fd7931c8378aa464266d8f8f31aadd623ccb1be,2026-12-20T17:19:58+00:00,"google_play_scraper.app('org.iggymedia.periodtracker', lang='en', country='us')"
+app_store,strava,reference/app_store/strava.json,720e8d719971f8fa7531eb936482cffc0549bb32b971462e82a15dd1cbf4b0eb,2026-12-20T17:19:59+00:00,https://itunes.apple.com/lookup?id=426826309&country=us&lang=en_us
+play_store,strava,reference/play_store/strava.json,7ad767b0ff7bb2496ac4696cdaeb6f610067f093751a55e1311c575f655e7120,2026-12-20T17:20:02+00:00,"google_play_scraper.app('com.strava', lang='en', country='us')"
+app_store,peloton,reference/app_store/peloton.json,14abac61b1ee23f2ad19b932969d5795c6ed0bb8aaf75a822a28cb3ea2f14f16,2026-12-20T17:20:03+00:00,https://itunes.apple.com/lookup?id=792750948&country=us&lang=en_us
+play_store,peloton,reference/play_store/peloton.json,9b79a555d2469f5f5a05e4728bf434d31ab138a826c69bc2cb37e2438eb2aac3,2026-12-20T17:20:06+00:00,"google_play_scraper.app('com.onepeloton.callisto', lang='en', country='us')"
+landing_pages,grammarly,reference/landing_pages/grammarly.json,e0654bbff9ac25ffcdb53cda680f6f8bfb764408b0e736f4b415463f5b6dda96,2026-12-20T17:20:09+00:00,https://grammarly.com
+landing_pages,summary,reference/landing_pages/summary.json,6870e7746f8380b74a4d993b453cb59dfac4c2560fd0ecca6a4ba31058be3054,2026-12-20T17:20:12+00:00,https://summary.ai
+landing_pages,otter,reference/landing_pages/otter.json,3c9d11b47761c83c14874b9bb03eab20a94a846def91ad510b2335a3b3e70dcb,2026-12-20T17:20:15+00:00,https://otter.ai
+faq,otter,reference/faq/otter.json,59813ef4660c11c38ef0eb605e2acf285cc94465c93323327657574c8a1f483c,2026-12-20T17:20:18+00:00,https://help.otter.ai/hc/en-us?_gl=1*3ab6if*_gcl_au*NjMyOTM1Mzk0LjE3Mzg1Mzg4MTA.*_ga*NTEyNTUzNzIuMTY3NTUzODMyNg..*_ga_F0G9HT49XE*MTc0MjQ5NDQ3My4xMzI4LjEuMTc0MjUxOTAzNi41Mi4wLjY4NzE1NDU1Mw..*_fplc*SkJuaFFIN0dXcWtDa041bnBIdDI4dWUzQWppRjM0V1AzJTJCR3A1bnJ4enh6N1NYTzNaSDRzQ0FIcXRaS3JtMWlMZGpVTjRzJTJCdUFHbFMlMkY0czdtY3EzMDE2RG9pWWFSeUc4VlNTWEVlREU3ZlR4U2xxJTJGak1JZk0wQTVnbVAwZ1ElM0QlM0Q.*_ga_718GRVQGD7*MTc0MjQ5NDQ3My4yMjEuMS4xNzQyNTE5MDI5LjYwLjAuNjE3MzkwNjkz
+landing_pages,evernote,reference/landing_pages/evernote.json,1860b756f4485594a8e70969a0a197f0518c150b03ec5a31518a018c0f199fd8,2026-12-20T17:20:22+00:00,http://evernote.com
+landing_pages,speechify,reference/landing_pages/speechify.json,914df9babff232671eb85842bef4060cc7be92aa2e93fbbd1d8e0d269ea1b842,2026-12-20T17:20:24+00:00,https://speechify.com
+landing_pages,myfitnesspal,reference/landing_pages/myfitnesspal.json,27772e0be003c0ba743cc1fecf40a3cc323ad7b22a724d2b9aac054b85aea8f1,2026-12-20T17:20:27+00:00,http://www.myfitnesspal.com
+landing_pages,ladder,reference/landing_pages/ladder.json,e443e59162c9f7ecc5aa3c676f2d570de2834418ca3b89520f2cadf8c3904bf1,2026-12-20T17:20:30+00:00,https://joinladder.com
+landing_pages,flo,reference/landing_pages/flo.json,327081dcb481c057376765174423fb06b570835854515e30d354b6a703d4148e,2026-12-20T17:20:32+00:00,https://flo.health
+faq,flo,reference/faq/flo.json,df6fd53aa4b623c564e0e9bd3be49e6c9376c6dac361d12162aeb3dbb437364f,2026-12-20T17:20:34+00:00,https://flo.health/flo-privacy-faqs
+landing_pages,strava,reference/landing_pages/strava.json,d953d0bdac774482f3b1386cdac411115f0023204806acf45c7378d74a31c9c8,2026-12-20T17:20:37+00:00,https://www.strava.com
+landing_pages,peloton,reference/landing_pages/peloton.json,8fa08e5e449279535fbf41459f77dceaaccf2c3d994cb72a75b42ddcb146379d,2026-12-20T17:20:39+00:00,https://www.onepeloton.com

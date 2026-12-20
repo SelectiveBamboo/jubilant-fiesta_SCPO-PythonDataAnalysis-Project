@@ -1,0 +1,11 @@
+app_key,genre,chart_rank,appstore_id,title_appstore,developer_appstore,play_id,title_play,developer_play,play match,website
+grammarly,productivity,16,1158877342,Grammarly: AI Keyboard & Voice,Superhuman Platform Inc,com.grammarly.android.keyboard,Grammarly-AI Writing Assistant,Superhuman Platform Inc.,True,https://grammarly.com
+summary,productivity,17,6670175056,Summary - AI Note Taker,Labhouse Mobile,io.labhouse.audioapp,Summary - AI Note Taker,Labhouse Mobile,True,https://summary.ai
+otter,productivity,20,1276437113,Otter Transcribe Voice Notes,"Otter.ai, Inc.",com.aisense.otter,OtterAI Transcribe Voice Notes,Otter.ai,True,https://otter.ai
+evernote,productivity,23,281796108,Evernote: AI Notes & Notebook,Evernote Corporation,com.evernote,Evernote - Note Organizer,Evernote by Bending Spoons,True,http://evernote.com
+speechify,productivity,24,1209815023,Speechify – Text to Speech PDF,Speechify Inc.,com.cliffweitzman.speechify2,Speechify – Text to Speech PDF,Speechify - Voice AI Assistant,True,https://speechify.com
+myfitnesspal,health_fitness,1,341232718,MyFitnessPal: Calorie Counter,"MyFitnessPal, Inc.",com.myfitnesspal.android,MyFitnessPal: Calorie Counter,"MyFitnessPal, Inc.",True,http://www.myfitnesspal.com
+ladder,health_fitness,2,1502936453,LADDER Strength Training Plans,"Ladder Technologies, Inc.",,,,False,https://joinladder.com
+flo,health_fitness,3,1038369065,Flo Cycle & Period Tracker,FLO HEALTH UK LIMITED,org.iggymedia.periodtracker,Flo Ovulation & Period Tracker,Flo Health Inc.,True,https://flo.health
+strava,health_fitness,4,426826309,"Strava: Run, Bike, Walk","Strava, Inc.",com.strava,"Strava: Run, Bike, Walk",Strava Inc.,True,https://www.strava.com
+peloton,health_fitness,5,792750948,Peloton: Fitness & Workouts,"Peloton Interactive, Inc.",com.onepeloton.callisto,Peloton - Fitness & Workouts,"Peloton Interactive, Inc",True,https://www.onepeloton.com
