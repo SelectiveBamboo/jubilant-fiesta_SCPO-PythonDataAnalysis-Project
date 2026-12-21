@@ -1,0 +1,125 @@
+# Pseudonymisation of the interviews: settings of src/pseudonymise.py (run: .venv/bin/python -m src.pseudonymise).
+#
+# This file is versioned and holds NO personal data. The decisions that name real people, places and details
+# (original → replacement) are in the LOCAL file `local_rules`, next to the originals, excluded from Git.
+#
+# How it works, in order:
+#   1. spaCy NER (`model`) reads the five originals and proposes PER / LOC / ORG names;
+#      the local file adds the names NER misses (it reads mixed French–English transcripts badly).
+#   2. A proposed name is dropped if it is in `keep` (apps, brands, public figures, words NER mistakes for names)
+#      or if it fails the filters below.
+#   3. Every remaining name is replaced in ALL files by the same token: a person keeps one number everywhere.
+#   4. The `blur` rules of the local file replace identifying details (exact age, region of origin…);
+#      speaker labels, which are the initials of real first names, become Q (interviewer) and R (respondent).
+#   5. A report (local) lists every replacement in context, and every passage that matches `review_patterns`:
+#      a person must read them before the pseudonymised files are committed.
+
+source: data/raw/interviews              # the five originals: only read, never modified; excluded from Git
+target: data/raw/interviews_pseudo       # pseudonymised copies itw1.md … itw5.md: versioned, read by notebook 02 § 11
+local_rules: data/raw/interviews/pseudonymisation_local.yaml   # real names and blur rules: local only
+report: data/interim/pseudonymisation_report.md                # replacements with context: local only, rewritten at each run
+
+model: fr_core_news_lg                   # spaCy French model, large: better NER than the small one used in the notebooks
+
+# NER label → token. A PER token is numbered ([PRÉNOM_1]…) in the order people first appear in the files;
+# LOC and ORG get the default below unless the local file gives a more precise type ([ÉCOLE], [PAYS]…).
+labels:
+  PER: PRÉNOM
+  LOC: LIEU
+  ORG: ORGANISATION
+
+# Filters on a proposed name (step 2): longer candidates are English questions read as names.
+max_words: 3
+
+# Never replaced (compared case-insensitively; a candidate whose FIRST word is here is dropped too).
+keep:
+  # apps, platforms, services and devices: what the interviews are about
+  - Instagram
+  - Insta
+  - TikTok
+  - Snap
+  - Snapchat
+  - YouTube
+  - WhatsApp
+  - Facebook
+  - Twitter
+  - LinkedIn
+  - Hinge
+  - Vinted
+  - Slack
+  - Spotify
+  - Deezer
+  - Netflix
+  - Arte
+  - MyTF1
+  - Revolut
+  - CIC
+  - Google
+  - Apple
+  - iPhone
+  - iPad
+  - Kindle
+  - Safari
+  - FaceTime
+  - iMessage
+  - Messenger
+  - Opal
+  - OneSec
+  - Forest
+  - Pomodoro
+  - Spotlights
+  - Raccourcis
+  - Catonchair
+  - Wi-Fi
+  - Ethernet
+  # public figures, works, brands, idioms
+  - HugoDécrypte
+  - Stray Kids
+  - Le Monde
+  - Astérix
+  - Obélix
+  - GTA
+  - Prince          # a biscuit brand ("un bol de lait et de Prince")
+  - Damoclès        # "l'épée de Damoclès"
+  - Nouvelle-Guinée # the subject of a video, not a place where someone lives
+  - Erasmus         # the programme; the country is blurred by the local rules
+  # acronyms of the project and of studies
+  - DSCT
+  - DSCTs
+  - itw
+  - BU
+  - UX
+  - ADHD
+  - DM
+  - DS
+  - TD
+  - SI
+  - QI
+  # interjections and fillers NER takes for names
+  - Ok
+  - Okay
+  - Ouais
+  - Oui
+  - Genre
+  - Bah
+  - Allez
+  - Bonne
+  - Bonjour
+  - Hello
+  - Coucou
+  - Waouh
+  - Franchement
+  - Super
+  - Pareil
+  - Anyways
+  - Scared
+  - Ça
+  - Ca
+
+# Passages left in the pseudonymised text that a person must read (step 5): blurring is a judgement,
+# these patterns only point at where identifying details usually are. Case-insensitive regexes.
+review_patterns:
+  age: '\b\d{1,2}\s*ans\b'
+  studies: '\b(?:école|prépa|lycée|fac|université|master|licence|M1|M2|bachelor|concours|stage|alternance|Erasmus)\b'
+  work: '\b(?:travail|boulot|job|métier|bureau|entreprise|boîte|collègue|télétravail|poste)\b'
+  place: '\b(?:quartier|arrondissement|habite|coloc\w*|ville|campagne|région|originaire|né à|déménag\w*)\b'

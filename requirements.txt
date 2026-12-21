@@ -26,6 +26,8 @@ google-play-scraper==1.2.7
 spacy==3.8.18
 en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
 fr_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/fr_core_news_sm-3.8.0/fr_core_news_sm-3.8.0-py3-none-any.whl
+# large French model: only for src/pseudonymise.py (NER of the interviews), ~570 MB
+fr_core_news_lg @ https://github.com/explosion/spacy-models/releases/download/fr_core_news_lg-3.8.0/fr_core_news_lg-3.8.0-py3-none-any.whl
 scikit-learn==1.9.0
 lingua-language-detector==2.2.0
 datasketch==2.0.0

@@ -1,15 +1,15 @@
 set,category,d ×100,p,placebo d ×100,placebo p,placebo,interviews: p < α
-grid,ideal user,-0.488,0.63,1.538,0.075,not significant,False
-grid,hierarchies of use,0.52,0.613,-1.083,0.223,not significant,False
-grid,strategies & friction,-0.685,0.479,-3.262,0.002,same direction,False
-grid,social & material contexts,0.654,0.521,2.806,0.003,same direction,False
-registers,productivity,-0.616,0.033,0.422,0.127,not significant,True
-registers,health & addiction,0.833,0.071,-1.233,0.007,opposite direction,False
-registers,wellbeing,0.617,0.16,1.245,0.002,same direction,False
-registers,morality,-0.833,0.046,-0.434,0.289,not significant,True
-themes,"theme 0: app, blocker, app blocker",-0.645,0.001,-0.605,0.007,same direction,True
-themes,"theme 1: block, app, website",-2.095,0.001,-2.732,0.001,same direction,True
-themes,"theme 2: mode, firm, firm mode",0.039,0.931,0.577,0.221,not significant,False
-themes,"theme 3: time, screen, screen time",0.485,0.077,-0.614,0.019,opposite direction,False
-themes,"theme 4: focus, stay, work",0.878,0.001,1.861,0.001,same direction,True
-themes,"theme 5: habit, app habit, habit grow",1.339,0.001,1.512,0.001,same direction,True
+grid,ideal user,-0.484,0.615,1.538,0.08,not significant,False
+grid,hierarchies of use,0.521,0.581,-1.083,0.232,not significant,False
+grid,strategies & friction,-0.674,0.491,-3.262,0.001,same direction,False
+grid,social & material contexts,0.637,0.511,2.806,0.001,same direction,False
+registers,productivity,-0.621,0.03,0.422,0.127,not significant,True
+registers,health & addiction,0.841,0.069,-1.233,0.007,opposite direction,False
+registers,wellbeing,0.618,0.161,1.245,0.002,same direction,False
+registers,morality,-0.838,0.046,-0.434,0.289,not significant,True
+themes,"theme 0: app, blocker, app blocker",-0.646,0.001,-0.605,0.007,same direction,True
+themes,"theme 1: block, app, website",-2.106,0.001,-2.732,0.001,same direction,True
+themes,"theme 2: mode, firm, firm mode",0.063,0.89,0.577,0.221,not significant,False
+themes,"theme 3: time, screen, screen time",0.487,0.076,-0.614,0.019,opposite direction,False
+themes,"theme 4: focus, stay, work",0.871,0.001,1.861,0.001,same direction,True
+themes,"theme 5: habit, app habit, habit grow",1.331,0.001,1.512,0.001,same direction,True

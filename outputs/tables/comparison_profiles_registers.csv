@@ -22,8 +22,8 @@ stayfocused,0.0157,-0.0074,-0.0113,0.0031,app,productivity
 stayfree,0.0052,-0.008,-0.007,0.0098,app,morality
 tempsdecran,0.0078,-0.0081,-0.0085,0.0088,app,morality
 yourhour,0.0048,-0.0047,-0.0042,0.0041,app,productivity
-itw1,0.0015,0.0014,-1e-04,-0.0029,interview,productivity
-itw2,0.0007,0.0011,0.0019,-0.0037,interview,wellbeing
-itw3,0.0031,0.0017,-0.0016,-0.0032,interview,productivity
-itw4,0.0008,0.004,0.0013,-0.0062,interview,health & addiction
-itw5,0.0035,0.0003,0.0006,-0.0043,interview,productivity
+itw1,0.0016,0.0014,-1e-04,-0.0029,interview,productivity
+itw2,0.0006,0.0011,0.0019,-0.0037,interview,wellbeing
+itw3,0.0032,0.0017,-0.0016,-0.0033,interview,productivity
+itw4,0.0006,0.004,0.0015,-0.0061,interview,health & addiction
+itw5,0.0034,0.0003,0.0006,-0.0043,interview,productivity

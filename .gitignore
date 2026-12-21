@@ -19,9 +19,9 @@ data/processed/embeddings_*
 # TF-IDF matrices (notebook 03): recomputed in a few seconds
 data/processed/*.npz
 
-# Interviews: personal data (first names, private lives) — the repository is public.
-# Raw transcripts and everything derived from them stay local until they are pseudonymised.
+# Interviews: personal data — the repository is public.
+# The original transcripts, and the local rules of the pseudonymisation (they name real people), stay local.
+# Versioned: the pseudonymised copies (data/raw/interviews_pseudo/, src/pseudonymise.py) and what is derived from them.
 data/raw/interviews/
-data/processed/interviews*
-# Outputs that quote the interviews (notebook 06): local only
-outputs/**/interviews_*
+# Interview embeddings (notebook 04): like all embeddings, recomputed, not versioned
+data/processed/interviews_embeddings_*
