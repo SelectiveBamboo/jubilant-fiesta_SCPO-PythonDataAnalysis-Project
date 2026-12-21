@@ -1,17 +1,32 @@
 term,n_apps,n_sentences
-app,23,350
-time,23,253
-screen,23,159
-screen time,23,140
-block,22,192
-focus,21,133
-use,21,77
-limit,20,81
-day,20,51
-set,20,49
-blocker,19,84
-phone,19,74
-distraction,19,60
-work,18,57
-help,18,55
-free,18,53
+app,23,676
+time,23,444
+screen,23,243
+screen time,23,210
+block,22,342
+focus,21,320
+phone,21,158
+day,21,110
+distraction,21,98
+need,21,62
+limit,20,161
+work,20,139
+use,20,131
+set,20,105
+medium,20,76
+break,20,49
+stay,19,148
+help,19,137
+blocker,19,113
+social,19,90
+usage,19,78
+social medium,19,73
+feature,19,70
+digital,18,96
+free,18,96
+habit,18,81
+block app,18,68
+app blocker,18,63
+reduce,18,52
+schedule,18,52
+distract,18,43

@@ -1,139 +1,105 @@
-# NMF themes on sentences (k = 8, seed = 0)
+# NMF themes on sentences (k = 6, seed = 0)
 
-1109 sentences, 23 apps, 6473 terms. Mean stability across seeds [0, 1, 2, 3, 4]: 0.818.
+2776 sentences, 23 apps, 11296 terms. Mean stability across seeds [0, 1, 2, 3, 4]: 0.931.
 
 ## Theme 0
 
-147 dominated sentences, in 23 apps. Legal weight 0.0, legal sentences 0.2.
+441 dominated sentences, in 23 apps. Legal weight 0.0, legal sentences 0.16.
 
-**Words:** screen time, screen, time, control, time week, week, control screen, time control, reduce screen, reduce, tracker, time tracker, time app, cut, daily screen
+**Words:** time, screen time, screen, limit, control, time week, week, daily, reduce, reduce screen, daily screen, time limit, time control, control screen, tracker
 
 **Sentences:**
 
+- *limit*: Where your time went
+- *forest*: and take back your time?
+- *appblock*: Take back your time.
+- *limit*: More time to move
+- *stayfree*: Own Your Time, Everywhere
 - *opal*: Better screen time control
 - *appblock*: CONTROL YOUR SCREEN TIME
 - *stayfocused*: 📉 47% less screen time in the first week
-- *appblock*: 32% less screen time in the first week
-- *appblock*: 63% less screen time in the first week
-- *regain*: Reduce screen time by 25% in your first week.
-- *stayfocused*: 32% Less Screen Time – Cut down screen time in just one week with the screen time tracker and app blocker.
-- *yourhour*: Control screen time across devices
 
-## Theme 1
+## Theme 1 — **flagged: mostly legal text**
 
-108 dominated sentences, in 21 apps. Legal weight 0.0, legal sentences 0.17.
+210 dominated sentences, in 21 apps. Legal weight 0.62, legal sentences 0.45.
 
-**Words:** blocker, app blocker, app, website blocker, blocker app, reel blocker, reel, website, blocker website, blocker block, turkey, cold, cold turkey, turkey blocker, people
-
-**Sentences:**
-
-- *yourhour*: 🚫 REEL BLOCKER & APP BLOCKER
-- *freedom*: Freedom has been a website blocker since 2011 and an app blocker on Android since 2018.
-- *yourhour*: People looking for a reel blocker or app blocker
-- *yourhour*: Reel Blocker, Screen Time Tracker & App Blocker
-- *freedom*: Freedom is the app blocker and website blocker used by more than 4 million people.
-- *appblock*: Benefits of our app blocker:
-- *refocus*: Refocus is an app blocker & website blocker that helps you limit screen time on apps!
-- *detoxlockbloquerapplication*: App blocker for app limits and focused sessions.
-
-## Theme 2
-
-74 dominated sentences, in 19 apps. Legal weight 0.07, legal sentences 0.24.
-
-**Words:** social, medium, social medium, game, medium use, block social, medium game, spend, medium app, use, autopilot, reduce, block, app, news
-
-**Sentences:**
-
-- *onesec*: 🤳 Balanced social media use
-- *yourhour*: Block social media, entertainment apps & games
-- *onesec*: Most social media use happens on autopilot.
-- *freedom*: Take a break from social media, or do a full digital detox
-- *stayfocused*: e.g. You can block all the social media app in the office hours.
-- *onesec*: Stop opening social media on autopilot.
-- *refocus*: Block any app or site — from social media and games to messaging and news.
-- *blocksite*: Reduce time spent on social media, news, and other addictive apps.
-
-## Theme 3
-
-218 dominated sentences, in 23 apps. Legal weight 0.0, legal sentences 0.14.
-
-**Words:** focus, study, work, timer, mode, session, deep, focus session, productivity, focus timer, need, deep work, pomodoro, forest, strict mode
-
-**Sentences:**
-
-- *regain*: Focus is better together.
-- *stayfocused*: A study timer and focus timer for studying and deep work.
-- *opal*: Focus Sessions for Deep Work
-- *opal*: Deep Focus: Need ultimate focus?
-- *limit*: Focus Sessions: Jumpstart your productivity with customizable focus sessions.
-- *detoxlyia*: 🔒 Focus Block — Deep Work Mode
-- *opal*: Focus Mode Integration: Sync your Opal Focus Sessions with iPhone Focus Mode to block apps.
-- *stayfocused*: Focus Sounds — calming ambient sounds during a focus session
-
-## Theme 4 — **flagged: mostly legal text**
-
-100 dominated sentences, in 18 apps. Legal weight 0.79, legal sentences 0.65.
-
-**Words:** hour, day, renew, free, subscription, automatically, hour day, save, end, period, current, automatically renew, end current, current period, trial
+**Words:** hour, day, hour day, focus hour, save, save hour, time hour, opal, phone, average, year, lose, work, social, week
 
 **Sentences:**
 
 - *opal*: 5 to 6 hours.
+- *forest*: where your hours really go.
 - *opal*: Now it's 1 hour.
-- *freedom*: Your subscription will automatically renew unless auto-renew is turned off at least 24 hours before the end of the current period.
+- *appblock*: Save up to 3 hours a day.
 - *appblock*: Save up to 3 hours every day
-- *jomo*: The subscription automatically renews unless it is canceled at least 24 hours before the end of the current period.
-- *limit*: Account automatically renews unless auto-renew is turned off at least 24 hours before the end of the current period.
-- *tempsdecran*: Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period.
-- *stayfocused*: ⏳ ~2 hours saved every day on average
+- *forest*: focused hours by day, week, or
+- *opal*: Focus for 500 hours
+- *opal*: Focus for 10 hours
+
+## Theme 2
+
+181 dominated sentences, in 16 apps. Legal weight 0.0, legal sentences 0.08.
+
+**Words:** tree, real, plant, real tree, plant real, tree plant, future, earth, plant tree, grow, coin, tree future, tree earth, million, tree specie
+
+**Sentences:**
+
+- *forest*: Plant real trees (up to 5 per
+- *forest*: How many real trees can I plant?
+- *forest*: Plant real trees with coins (up
+- *forest*: Plant real trees with coins
+- *forest*: sessions to plant real trees — up
+- *forest*: Real trees planted — and still growing.
+- *forest*: Real trees planted on Earth — over 2
+- *forest*: Trees for the Future, a nonprofit, to plant real trees
+
+## Theme 3
+
+433 dominated sentences, in 23 apps. Legal weight 0.0, legal sentences 0.1.
+
+**Words:** forest, help, forest help, work, stay, forest work, plus, phone, adhd, focused, stay focused, ipad, forest plus, help adhd, app help
+
+**Sentences:**
+
+- *forest*: Forest is not a
+- *forest*: What does Forest show me about
+- *forest*: anyone gives up, the whole forest
+- *forest*: Does Forest help with
+- *forest*: And Forest has helped
+- *forest*: Can Forest help with ADHD and
+- *forest*: Does Forest help with ADHD?
+- *forest*: Does Forest help with phone
+
+## Theme 4
+
+359 dominated sentences, in 22 apps. Legal weight 0.03, legal sentences 0.11.
+
+**Words:** focus, session, focus session, deep, deep focus, mode, focus mode, timer, focus timer, focus hour, time focus, core, grow, focus time, core focus
+
+**Sentences:**
+
+- *regain*: Focus is better together.
+- *blocksite*: Take back your focus
+- *forest*: focus session, where the whole
+- *forest*: during a focus session?
+- *forest*: Can I pause a focus session?
+- *forest*: Pauses during focus sessions
+- *forest*: What is Deep Focus mode?
+- *forest*: focus), Deep Focus mode (app
 
 ## Theme 5
 
-94 dominated sentences, in 21 apps. Legal weight 0.0, legal sentences 0.22.
+1145 dominated sentences, in 23 apps. Legal weight 0.0, legal sentences 0.22.
 
-**Words:** limit, daily, set, time limit, set daily, limit app, app, usage, app limit, daily screen, time, daily limit, set app, usage limit, app time
-
-**Sentences:**
-
-- *tempsdecran*: Set daily time limits per app
-- *yourhour*: Set daily screen time limits
-- *refocus*: Set an app time limit!
-- *opal*: App Limits: Set daily usage limits on apps and websites to automatically block them and prevent overuse.
-- *apppause*: 🚫 Daily Screen Time Limits
-- *ascent*: Set daily usage limits on apps and websites to automatically block them and prevent overuse.
-- *limit*: Set daily or weekly usage limits for apps that tend to devour your time.
-- *apppause*: Define daily limits for any app.
-
-## Theme 6
-
-214 dominated sentences, in 22 apps. Legal weight 0.07, legal sentences 0.26.
-
-**Words:** block, app, website, block app, app website, app block, use, distract, block website, open, accessibility, choose, specific, distracting, distracting app
+**Words:** app, block, website, block app, app website, blocker, limit, app blocker, stay, social, open, medium, social medium, app block, focused
 
 **Sentences:**
 
+- *forest*: you are with them, this is the app
+- *forest*: blocks you from other apps or
+- *appblock*: App and website blocking
+- *limit*: 12 apps 4 websites
+- *freedom*: Does Freedom block both apps and websites?
+- *appblock*: Block distracting apps and websites.
 - *freedom*: Block apps, websites, or the whole internet
-- *freedom*: Accessibility API - To block the apps & websites you choose.
-- *jomo*: You can use Jomo to block any app as well as websites (on all browsers).
-- *appblock*: Tap once to block apps and websites right away.
-- *freedom*: Block distracting apps and websites for as long as you want.
-- *freedom*: Block apps, block websites, or block the whole internet on your phone, and add your computer and tablet to the same session.
-- *blocksite*: Add websites and apps to your block list for the ultimate app and website blocking.
-- *mobileless*: When an app is blocked, it doesn't open.
-
-## Theme 7
-
-153 dominated sentences, in 23 apps. Legal weight 0.0, legal sentences 0.22.
-
-**Words:** stay, focused, stay focused, digital, phone, habit, build, reduce, distraction, healthy, digital habit, productivity, build healthy, help, boost productivity
-
-**Sentences:**
-
-- *stayfocused*: Use Stay Focused for
-- *stayfocused*: Benefits of Stay Focused
-- *stayfree*: 🔋 stay focused, reduce distractions, and boost productivity
-- *regain*: Block distracting apps, stay focused, and build healthy digital habits with Regain.
-- *forest*: Overcome Phone Addiction & Stay Focused
-- *freedom*: You'll stay focused, productive, and distraction-free.
-- *jomo*: 2. Stay Focused: Work better by reducing distractions and multitasking
-- *appblock*: Avoid temptation, stay focused and boost productivity.
+- *onesec*: Can I block an app or website completely?

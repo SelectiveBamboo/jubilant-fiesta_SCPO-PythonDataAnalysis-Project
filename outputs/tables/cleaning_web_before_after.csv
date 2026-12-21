@@ -1,0 +1,5 @@
+corpus,source,html_characters,words_visible,words_kept,kept share
+dsct,faq,477986,3103,2754,0.89
+dsct,landing,3592561,20160,16946,0.84
+reference,faq,1671448,1662,1259,0.76
+reference,landing,7004872,15017,10739,0.72

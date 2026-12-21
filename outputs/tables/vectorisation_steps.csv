@@ -1,6 +1,8 @@
 step,before,after
-Split into sentences,23 apps,1379
-Deduplicate sentences within an app,1379,1361
-Remove sentences of fewer than 4 words,1361,1109
-"Vocabulary (unigrams + bigrams, no filter)",1109 sentences,6473 terms
-Matrices,,"A: 23 × 6473, B: 1109 × 6473"
+Split into sentences,81 documents,4583 DSCT + 2489 reference
+Deduplicate sentences within an app,4583 DSCT + 2489 reference,4402 DSCT + 2378 reference
+Remove sentences of fewer than 4 words,4402 DSCT + 2378 reference,2924 DSCT + 1615 reference
+Keep English sentences,2924 DSCT + 1615 reference,2844 DSCT + 1599 reference
+"Analysis set: DSCT, boilerplate left out",2844 DSCT + 1599 reference,2776 DSCT
+"Vocabulary (unigrams + bigrams, no filter)",2776 sentences,11296 terms
+Matrices,,"A: 23 × 11296, B: 2776 × 11296"

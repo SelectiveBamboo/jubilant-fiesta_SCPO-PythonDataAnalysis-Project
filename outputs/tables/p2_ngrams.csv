@@ -1,0 +1,418 @@
+n,n-gram,observed,DSCT apps,PMI,t-score
+2,screen time,225,23,5.12,14.57
+2,social medium,73,19,7.69,8.5
+2,stay focused,68,14,6.83,8.17
+2,app blocker,63,18,3.59,7.28
+2,app website,61,11,3.54,7.14
+2,block app,68,18,2.24,6.5
+2,focus session,36,9,4.18,5.67
+2,strict mode,32,8,7.54,5.63
+2,digital detox,28,11,7.17,5.25
+2,distracting app,29,16,4.49,5.15
+2,app store,27,10,3.98,4.87
+2,google play,22,10,9.06,4.68
+3,block app website,21,11,7.78,4.56
+3,reduce screen time,20,13,10.21,4.47
+2,distract app,22,11,3.71,4.33
+2,reduce screen,20,13,4.82,4.31
+2,focus timer,20,6,4.18,4.23
+2,website blocker,19,8,4.36,4.15
+3,screen time tracker,17,7,11.18,4.12
+2,hour day,18,8,5.15,4.12
+2,digital habit,17,8,5.39,4.02
+2,time tracker,17,7,4.91,3.99
+2,deep focus,17,3,4.64,3.96
+3,block distracting app,15,9,9.33,3.87
+2,digital wellbeing,15,7,7.46,3.85
+2,block distracting,16,9,4.69,3.84
+2,phone addiction,15,8,6.05,3.81
+2,set daily,15,9,5.45,3.78
+3,screen time control,14,7,9.38,3.74
+2,work study,15,8,4.61,3.71
+2,time spend,15,8,3.93,3.62
+2,distraction free,14,8,4.82,3.61
+2,build healthy,13,8,7.28,3.58
+3,screen time app,13,11,5.74,3.54
+2,app blocking,15,8,3.46,3.52
+2,time limit,20,13,2.23,3.52
+2,limit app,24,12,1.83,3.52
+2,app usage,18,9,2.48,3.48
+2,help stay,14,8,3.72,3.46
+2,time control,15,7,3.21,3.45
+3,limit screen time,12,7,7.77,3.45
+2,adult content,12,5,8.32,3.45
+2,short video,12,4,7.77,3.45
+2,boost productivity,12,6,7.16,3.44
+2,app limit,23,9,1.77,3.39
+2,time management,12,4,5.23,3.37
+2,browser extension,11,3,9.21,3.31
+3,apple screen time,11,5,10.76,3.31
+2,social media,11,6,7.75,3.3
+2,daily limit,12,6,4.41,3.3
+2,instagram reels,11,8,6.98,3.29
+2,block distraction,14,9,2.92,3.25
+2,apple screen,11,5,5.36,3.24
+3,daily screen time,10,8,8.94,3.16
+2,long term,10,6,9.03,3.16
+2,iphone ipad,10,5,9.24,3.16
+3,control screen time,10,6,8.9,3.16
+2,app site,13,8,3.02,3.16
+2,youtube shorts,10,7,8.13,3.15
+2,self control,10,6,7.37,3.14
+2,focus mode,12,7,3.24,3.1
+2,reduce distraction,10,8,5.24,3.08
+2,block distract,11,8,3.76,3.07
+2,deep work,10,8,5.11,3.07
+2,block website,14,9,2.46,3.06
+2,time go,10,7,4.86,3.05
+2,set limit,11,6,3.57,3.04
+2,spend time,11,9,3.48,3.02
+2,cold turkey,9,3,11.09,3.0
+2,short form,9,4,8.35,2.99
+3,screen time limit,9,6,7.36,2.98
+2,pomodoro timer,9,5,6.6,2.97
+2,build well,9,6,6.24,2.96
+2,time week,10,6,3.81,2.94
+2,daily screen,10,8,3.55,2.89
+2,control screen,10,6,3.5,2.88
+2,improve focus,9,8,4.59,2.88
+2,focus matter,9,7,4.19,2.84
+3,block social medium,8,6,10.29,2.83
+3,screen time week,8,4,9.76,2.83
+3,time tracker app,8,4,8.55,2.82
+2,select app,10,7,3.2,2.82
+2,limit screen,12,7,2.38,2.8
+3,screen time block,8,6,6.09,2.79
+2,healthy digital,8,6,5.94,2.78
+2,tracker app,9,4,3.33,2.7
+2,open app,12,8,2.16,2.69
+3,social medium game,7,6,14.16,2.65
+3,new york times,7,4,20.99,2.65
+2,study session,8,6,3.98,2.65
+2,stop doomscrolle,7,5,8.54,2.64
+2,truly matter,7,6,8.75,2.64
+2,apps websites,7,3,9.23,2.64
+2,york times,7,4,11.26,2.64
+2,new york,7,4,9.67,2.64
+3,help stay focused,7,7,10.74,2.64
+3,digital detox app,7,6,9.9,2.64
+3,social medium app,7,4,9.04,2.64
+3,distracting app website,7,4,9.68,2.64
+3,blocker website blocker,7,6,10.17,2.64
+2,reels shorts,7,4,7.5,2.63
+3,app blocker website,7,6,7.66,2.63
+2,daily weekly,7,5,7.16,2.63
+2,instagram tiktok,7,4,7.67,2.63
+2,reels youtube,7,5,6.69,2.62
+2,play store,7,5,6.65,2.62
+2,app category,8,3,3.68,2.61
+2,reels short,7,4,6.2,2.61
+2,medium game,7,6,6.36,2.61
+2,save hour,7,5,5.56,2.59
+2,well habit,7,5,5.52,2.59
+2,usage limit,8,8,3.45,2.57
+2,time waste,7,5,4.34,2.52
+2,help build,7,7,3.97,2.48
+2,block specific,7,4,3.95,2.47
+2,accessibilityservice api,6,4,10.45,2.45
+2,weekly monthly,6,3,9.24,2.45
+3,cut screen time,6,4,10.3,2.45
+3,use apple screen,6,5,11.73,2.45
+3,build well habit,6,5,13.63,2.45
+3,build healthy digital,6,5,13.86,2.45
+3,instagram reels youtube,6,4,15.29,2.45
+3,healthy digital habit,6,5,13.5,2.45
+3,block app site,6,5,7.69,2.44
+2,block social,9,7,2.39,2.43
+2,use phone,8,6,2.84,2.43
+2,create custom,6,5,6.83,2.43
+3,screen time focus,6,3,5.83,2.41
+2,use apple,6,5,5.46,2.39
+2,focus sessions,6,4,5.29,2.39
+2,block reels,7,3,3.29,2.38
+2,cut screen,6,4,4.9,2.37
+2,blocker block,10,5,1.99,2.36
+2,break free,6,5,4.57,2.35
+2,block instagram,7,6,3.05,2.33
+2,app game,7,5,3.03,2.32
+2,stay track,6,5,4.29,2.32
+2,blocker website,7,6,2.92,2.3
+2,block apps,6,4,4.07,2.3
+2,specific app,7,6,2.9,2.29
+2,block adult,6,3,3.92,2.29
+2,app opening,6,3,3.94,2.29
+2,app like,8,6,2.25,2.24
+2,ambient sound,5,3,10.12,2.23
+2,prepare exam,5,4,10.0,2.23
+3,time spend phone,5,5,9.3,2.23
+2,restrict access,5,5,8.08,2.23
+2,late night,5,4,9.16,2.23
+2,science back,5,3,11.0,2.23
+3,automatically block app,5,4,8.39,2.23
+3,manage screen time,5,4,9.94,2.23
+3,screen time api,5,4,10.36,2.23
+3,tracker app blocker,5,4,9.72,2.23
+3,limit social medium,5,4,10.7,2.23
+3,screen time management,5,3,10.24,2.23
+2,user worldwide,5,4,7.41,2.22
+3,screen time hour,5,4,7.48,2.22
+2,million people,5,3,7.3,2.22
+2,premium feature,5,5,6.64,2.21
+2,avoid distraction,5,4,6.27,2.21
+2,leave device,5,4,6.21,2.21
+2,help focus,9,6,1.93,2.21
+2,instagram youtube,5,4,5.96,2.2
+2,daily routine,5,4,6.12,2.2
+3,app website block,5,3,5.71,2.19
+2,phone habit,6,4,3.15,2.17
+3,time limit app,5,4,4.96,2.16
+2,stay task,5,5,4.96,2.16
+2,usage datum,5,4,4.96,2.16
+2,stay productive,5,5,4.71,2.15
+2,website block,9,5,1.82,2.15
+2,manage screen,5,4,4.55,2.14
+2,digital life,5,3,4.41,2.13
+2,app pause,8,3,2.01,2.13
+2,start session,5,3,4.35,2.13
+2,essential app,5,4,4.0,2.1
+2,time api,5,4,4.08,2.1
+2,app help,13,10,1.26,2.1
+2,spend phone,5,5,3.9,2.09
+2,reclaim time,5,5,3.96,2.09
+2,waste time,5,5,3.86,2.08
+2,time day,9,8,1.69,2.07
+2,pick app,6,5,2.68,2.07
+2,app design,6,5,2.68,2.07
+2,detox app,7,6,2.2,2.07
+2,automatically block,5,4,3.66,2.06
+2,family time,5,4,3.42,2.03
+2,digital distraction,5,5,3.35,2.02
+3,exactly time go,4,4,15.26,2.0
+2,mindless scrolling,4,3,9.45,2.0
+2,star review,4,3,8.87,2.0
+2,dopamine hit,4,3,9.77,2.0
+3,focus truly matter,4,4,13.87,2.0
+3,reels youtube shorts,4,4,15.87,2.0
+2,achieve goal,4,4,7.94,1.99
+3,limit app usage,4,3,7.18,1.99
+2,phone use,6,6,2.42,1.99
+2,eat day,4,3,7.12,1.99
+2,facebook reels,4,3,7.84,1.99
+3,time waste app,4,4,8.27,1.99
+3,screen time datum,4,3,8.37,1.99
+3,time hour day,4,3,8.37,1.99
+2,tiktok youtube,4,3,7.22,1.99
+2,digital wellbee,4,4,7.32,1.99
+2,android accessibilityservice,4,4,8.32,1.99
+3,screen time setting,4,4,8.41,1.99
+3,daily time limit,4,4,8.22,1.99
+3,blocker screen time,4,4,6.55,1.98
+2,free version,4,3,6.46,1.98
+3,screen time stay,4,4,6.39,1.98
+3,blocker app blocker,4,3,6.86,1.98
+2,datum leave,4,3,7.01,1.98
+2,sleep well,4,4,6.41,1.98
+2,recur session,4,3,6.58,1.98
+2,split screen,4,3,5.9,1.97
+2,android ios,4,4,6.13,1.97
+2,feel like,4,4,6.13,1.97
+2,specific time,5,4,3.08,1.97
+2,youtube short,4,4,5.51,1.96
+2,pro unlock,4,3,5.83,1.96
+2,stop scroll,4,3,5.77,1.96
+2,app block,24,15,0.74,1.96
+2,lock setting,4,3,5.73,1.96
+2,timer run,4,4,5.54,1.96
+2,distract site,4,3,5.47,1.96
+3,app blocker block,4,4,5.4,1.95
+2,work hour,5,3,2.97,1.95
+2,exactly time,4,4,4.76,1.93
+2,pause screen,5,3,2.87,1.93
+2,phone usage,5,3,2.85,1.93
+2,need break,4,4,4.64,1.92
+2,focus truly,4,4,4.42,1.91
+2,turn focus,5,3,2.77,1.91
+2,turn hour,4,4,4.37,1.9
+2,download app,5,5,2.76,1.9
+2,pick phone,4,4,4.32,1.9
+2,website blocking,4,4,4.05,1.88
+2,limit social,5,4,2.64,1.88
+2,reels blocker,4,3,3.94,1.87
+2,phone free,5,4,2.59,1.87
+2,use strict,4,3,3.7,1.85
+2,distract website,4,4,3.76,1.85
+2,control digital,4,3,3.6,1.84
+2,device usage,4,3,3.51,1.82
+2,time datum,5,4,2.42,1.82
+2,custom block,4,3,3.27,1.79
+2,good app,5,5,2.3,1.78
+2,focus feel,4,3,3.18,1.78
+2,addictive app,4,3,3.1,1.77
+2,time purchase,4,3,2.95,1.74
+3,block distract website,3,3,9.12,1.73
+3,app website blocking,3,3,8.37,1.73
+3,shorts instagram reels,3,3,15.09,1.73
+3,schedule automatically block,3,3,11.51,1.73
+3,block distract site,3,3,10.84,1.73
+3,set daily time,3,3,8.52,1.73
+3,pomodoro style focus,3,3,14.38,1.73
+3,android accessibilityservice api,3,3,18.63,1.73
+3,use android accessibilityservice,3,3,15.15,1.73
+3,reels youtube short,3,3,14.16,1.73
+2,waste app,4,4,2.87,1.73
+2,great app,4,3,2.87,1.73
+2,follow step,3,3,8.14,1.73
+3,block apps websites,3,3,13.79,1.73
+2,snapchat spotlight,3,3,11.45,1.73
+2,healthy relationship,3,3,8.34,1.73
+2,remote worker,3,3,12.26,1.73
+2,hold line,3,3,11.09,1.73
+2,constant notification,3,3,8.8,1.73
+2,endless scrolling,3,3,9.04,1.73
+3,social medium blocker,3,3,10.33,1.73
+3,distract app website,3,3,8.07,1.73
+3,youtube shorts instagram,3,3,15.21,1.73
+3,block youtube shorts,3,3,12.18,1.73
+3,download app store,3,3,10.87,1.73
+3,open social medium,3,3,11.29,1.73
+3,set daily screen,3,3,9.41,1.73
+2,pomodoro style,3,3,8.45,1.73
+2,breathing exercise,3,3,9.04,1.73
+2,safe browsing,3,3,9.94,1.73
+3,open app website,3,3,7.39,1.72
+2,trust million,3,3,7.52,1.72
+2,available iphone,3,3,7.11,1.72
+2,live life,3,3,6.97,1.72
+2,effective way,3,3,7.68,1.72
+2,transform life,3,3,6.97,1.72
+2,mindless scroll,3,3,7.71,1.72
+3,time stay focused,3,3,7.72,1.72
+2,stop mindless,3,3,7.49,1.72
+2,pull away,3,3,7.64,1.72
+2,cross device,3,3,7.15,1.72
+3,website blocker block,3,3,7.48,1.72
+2,will open,3,3,6.74,1.72
+3,set app limit,3,3,6.43,1.71
+2,category like,3,3,6.42,1.71
+2,website url,3,3,6.18,1.71
+2,shorts instagram,3,3,6.03,1.71
+2,website usage,4,3,2.81,1.71
+2,track progress,3,3,6.13,1.71
+2,schedule automatically,3,3,5.72,1.7
+2,regain control,3,3,5.71,1.7
+2,transform digital,3,3,5.91,1.7
+2,productive time,4,3,2.7,1.69
+2,focus well,4,4,2.67,1.69
+2,ad free,3,3,5.51,1.69
+2,change life,3,3,5.12,1.68
+2,help understand,3,3,5.02,1.68
+2,pause distracting,3,3,5.13,1.68
+2,powerful app,4,3,2.59,1.67
+2,style focus,3,3,4.88,1.67
+2,end day,3,3,4.78,1.67
+2,set time,7,3,1.44,1.67
+2,easy set,3,3,4.81,1.67
+2,distraction blocker,4,4,2.58,1.67
+2,study sleep,3,3,4.79,1.67
+2,healthy habit,3,3,4.8,1.67
+2,content block,4,3,2.6,1.67
+2,block youtube,4,4,2.6,1.67
+2,free use,4,4,2.56,1.66
+2,leave phone,3,3,4.49,1.65
+2,real life,3,3,4.43,1.65
+2,actually work,3,3,4.3,1.64
+2,home screen,3,3,4.23,1.64
+2,minute day,3,3,4.17,1.64
+3,app time limit,3,3,4.23,1.64
+2,spend hour,3,3,4.06,1.63
+2,app open,7,7,1.38,1.63
+2,well digital,3,3,4.02,1.63
+2,limit reach,3,3,3.82,1.61
+2,unlike app,3,3,3.68,1.6
+2,best app,3,3,3.68,1.6
+2,use android,3,3,3.65,1.59
+2,time save,4,3,2.3,1.59
+3,app limit app,3,3,3.57,1.59
+2,choose block,4,3,2.24,1.58
+2,set schedule,3,3,3.4,1.57
+2,tool help,3,3,3.37,1.56
+2,time hour,6,5,1.47,1.56
+2,open social,3,3,3.23,1.55
+2,block session,6,3,1.45,1.55
+2,app see,3,3,3.27,1.55
+2,time setting,4,4,2.13,1.54
+2,app specific,4,4,2.1,1.53
+2,set timer,3,3,3.11,1.53
+2,medium app,7,4,1.24,1.53
+2,choose limit,3,3,2.92,1.5
+2,break phone,3,3,2.84,1.49
+2,notification block,3,3,2.86,1.49
+2,focus build,4,4,1.9,1.46
+2,app instantly,3,3,2.68,1.46
+2,need focus,4,3,1.9,1.46
+2,base app,3,3,2.68,1.46
+2,help control,3,3,2.68,1.46
+2,stay control,3,3,2.57,1.44
+2,away time,3,3,2.54,1.43
+2,set free,3,3,2.5,1.43
+2,medium blocker,3,3,2.53,1.43
+2,stay focus,6,3,1.24,1.41
+2,device use,3,3,2.4,1.4
+2,app ios,4,3,1.68,1.38
+2,focus productivity,4,4,1.65,1.36
+2,schedule time,4,4,1.61,1.35
+2,open block,4,3,1.62,1.35
+2,distraction website,3,3,2.15,1.34
+2,study time,5,5,1.26,1.3
+2,mode block,4,3,1.5,1.29
+2,start block,3,3,1.96,1.29
+2,app enable,3,3,1.94,1.28
+2,save time,3,3,1.88,1.26
+2,app show,3,3,1.87,1.26
+2,app prevent,3,3,1.81,1.24
+2,daily time,4,4,1.34,1.21
+2,control time,4,3,1.3,1.19
+2,blocker help,3,3,1.66,1.18
+2,schedule block,3,3,1.59,1.16
+2,app good,3,3,1.57,1.15
+2,app choose,4,4,1.19,1.12
+2,time focus,12,6,0.55,1.1
+2,focus time,12,5,0.55,1.1
+2,blocker screen,4,4,1.16,1.1
+2,app create,4,4,1.13,1.08
+2,timer block,3,3,1.29,1.03
+2,day time,5,4,0.84,0.99
+2,app save,3,3,1.22,0.99
+2,time schedule,3,3,1.2,0.98
+2,android app,3,3,1.14,0.94
+2,app android,3,3,1.14,0.94
+2,mode app,5,3,0.77,0.93
+2,app setting,3,3,1.06,0.9
+2,lock app,3,3,0.94,0.83
+2,focus work,4,3,0.73,0.79
+2,set app,6,5,0.55,0.78
+2,time open,3,3,0.82,0.75
+2,control app,4,3,0.64,0.71
+2,time set,4,4,0.63,0.71
+2,help block,4,3,0.61,0.69
+2,blocker app,7,6,0.42,0.67
+2,app schedule,3,3,0.54,0.54
+2,free app,5,3,0.37,0.51
+2,app use,6,6,0.2,0.32
+2,app work,6,4,0.12,0.19
+2,app feature,3,3,0.14,0.16
+2,time stay,4,4,0.11,0.15
+2,stay block,3,3,0.09,0.1
+2,block time,9,7,-0.01,-0.03
+2,time block,9,7,-0.01,-0.03
+2,time help,3,3,-0.19,-0.25
+2,focus app,12,5,-0.11,-0.28
+2,app stay,5,5,-0.23,-0.38
+2,focus block,5,5,-0.33,-0.57
+2,app phone,5,4,-0.35,-0.62
+2,app set,3,3,-0.45,-0.63
+2,time app,15,11,-0.33,-0.99
+2,block focus,4,3,-0.65,-1.13
+2,app focus,5,4,-1.38,-3.57
+2,app time,8,7,-1.23,-3.83
+2,app app,7,5,-2.09,-8.61
