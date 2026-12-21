@@ -148,7 +148,7 @@ def main():
                 residual.append((key, name, context(text, m.start(), m.end(), 40)))
 
     # 5. Third net: lowercase words unknown to the model's vocabulary. NER and the lists above rely on capitals;
-    #    a first name typed in lowercase ("lydiane") is caught here, among English words and rare verb forms.
+    #    a first name typed in lowercase is caught here, among English words and rare verb forms.
     unknown = defaultdict(set)
     for key, text in out_texts.items():
         for tok in nlp(ner_view(text)):

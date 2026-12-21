@@ -1,25 +1,25 @@
 version,group,category,d ×100,p
-en + fr,interviews,ideal user,-0.484,0.615
-en + fr,interviews,hierarchies of use,0.521,0.581
-en + fr,interviews,strategies & friction,-0.674,0.491
-en + fr,interviews,social & material contexts,0.637,0.511
-en + fr,reference (placebo),ideal user,1.538,0.08
-en + fr,reference (placebo),hierarchies of use,-1.083,0.232
+en + fr,interviews,ideal user,-0.469,0.626
+en + fr,interviews,hierarchies of use,0.496,0.62
+en + fr,interviews,strategies & friction,-0.679,0.505
+en + fr,interviews,social & material contexts,0.652,0.52
+en + fr,reference (placebo),ideal user,1.538,0.085
+en + fr,reference (placebo),hierarchies of use,-1.083,0.229
 en + fr,reference (placebo),strategies & friction,-3.262,0.001
 en + fr,reference (placebo),social & material contexts,2.806,0.001
-en only,interviews,ideal user,-0.389,0.788
-en only,interviews,hierarchies of use,0.555,0.708
-en only,interviews,strategies & friction,-0.788,0.588
-en only,interviews,social & material contexts,0.622,0.676
+en only,interviews,ideal user,-0.374,0.8
+en only,interviews,hierarchies of use,0.529,0.729
+en only,interviews,strategies & friction,-0.792,0.586
+en only,interviews,social & material contexts,0.637,0.673
 en only,reference (placebo),ideal user,1.697,0.221
 en only,reference (placebo),hierarchies of use,-1.058,0.461
 en only,reference (placebo),strategies & friction,-3.461,0.013
 en only,reference (placebo),social & material contexts,2.822,0.035
-fr only,interviews,ideal user,-0.561,0.617
-fr only,interviews,hierarchies of use,0.47,0.686
-fr only,interviews,strategies & friction,-0.548,0.631
-fr only,interviews,social & material contexts,0.64,0.576
-fr only,reference (placebo),ideal user,1.316,0.167
-fr only,reference (placebo),hierarchies of use,-1.087,0.231
-fr only,reference (placebo),strategies & friction,-2.957,0.002
+fr only,interviews,ideal user,-0.547,0.633
+fr only,interviews,hierarchies of use,0.447,0.704
+fr only,interviews,strategies & friction,-0.554,0.642
+fr only,interviews,social & material contexts,0.653,0.578
+fr only,reference (placebo),ideal user,1.316,0.129
+fr only,reference (placebo),hierarchies of use,-1.087,0.234
+fr only,reference (placebo),strategies & friction,-2.957,0.006
 fr only,reference (placebo),social & material contexts,2.727,0.002

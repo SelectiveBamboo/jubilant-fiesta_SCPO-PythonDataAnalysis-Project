@@ -77,10 +77,31 @@ exploration:                 # notebooks/05-Exploration.ipynb
   # § 3: true = each app weighs the same in the NMF (otherwise Forest, a quarter of the sentences, makes
   # the themes); false = each sentence weighs the same.
   weight_by_app: true
+  # § 3 "Terms of the NMF matrix": commercial names left out of the NMF, besides the brands of all the apps
+  # of the corpus (rule of src/brands.py, from their store titles): names of other products and companies
+  # found in the DSCT sentences. Platforms the apps act on (Instagram, TikTok, YouTube…) are kept: they are
+  # what the marketing talks about, not competitors.
+  nmf_extra_brands:
+    - Cold Turkey    # competing blocker (Detox Lock: "Your Ultimate Cold Turkey Blocker")
+    - Mindefy        # company behind YourHour ("developed at Mindefy Technologies")
+    - Truemed        # HSA/FSA payment partner of Brick and Opal
+  # § 3: terms of the NMF matrix. "unigrams" = single words only; "dominant_bigrams" = a bigram replaces
+  # its two words when it is more frequent than each of them used without it (screen time: 225, but
+  # "time" alone 258, so it stays two words). No term is counted twice.
+  nmf_terms: dominant_bigrams
 
   # § 4 "Report": heaviest terms and most typical sentences shown per theme.
   n_words: 15
   n_sentences: 8
+  # § 4: names of the themes of the run kept (k above, first seed), proposed from each theme's most typical
+  # sentences (outputs/reports/exploration_themes.md) — DRAFT, to be validated by the group. `top` = the theme's
+  # first three words: if a new run changes the themes, a name no longer matches and the theme is shown by its
+  # number (the notebook says so). Names also label the theme anchors of notebooks 06 and 07.
+  theme_names:
+    - {top: "time, screen, limit", name: "Reclaiming screen time"}            # "Take back your time", "Own your time"
+    - {top: "focus, mode, work", name: "Focus modes for work and study"}      # "Get into Focus Mode", "Deep Work Mode"
+    - {top: "habit, help, phone", name: "Building healthy digital habits"}    # "Build healthy digital habits"
+    - {top: "app, block, website", name: "Blocking apps and websites"}        # "Block websites and apps that keep you distracted"
 
   # § 5 "Flag themes made mostly of legal text": lexicon of legal terms, and share of the weight of a
   # theme's top terms above which the theme is flagged.

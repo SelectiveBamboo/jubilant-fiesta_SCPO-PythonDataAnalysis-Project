@@ -1,7 +1,5 @@
-theme,words
-0,"app, blocker, app blocker, limit, app limit, limit app, set, store, cold, turkey, cold turkey, turkey blocker, app store, time limit, lock"
-1,"block, app, website, block app, app website, app block, pick, pick app, block website, social, schedule, social medium, medium, distracting, specific"
-2,"mode, firm, firm mode, mode build, strict mode, strict, premium, mode limit, limit stay, premium unlock, unlock firm, build, unlock, stay, midnight"
-3,"time, screen, screen time, reduce screen, reduce, time week, week, control, limit, daily, time limit, daily screen, apple, save, time open"
-4,"focus, stay, work, focused, stay focused, help, distraction, hour, study, help stay, session, productivity, reduce distraction, reduce, focus hour"
-5,"habit, app habit, habit grow, build, digital, reopen, reopen habit, grow, digital habit, phone, healthy, scrollr, help, build healthy, app"
+theme,words,name
+0,"time, screen, limit, control, reduce, daily, week, set, apple, save, tracker, use, open, day, spend",Reclaiming screen time
+1,"focus, mode, work, stay, firm, hour, distraction, study, schedule, day, session, free, strict, deep, help",Focus modes for work and study
+2,"habit, help, phone, build, digital, healthy, usage, grow, stay, app, reopen, detox, change, mindful, device",Building healthy digital habits
+3,"app, block, website, blocker, limit, set, choose, pick, open, specific, use, distract, schedule, distracting, social medium",Blocking apps and websites

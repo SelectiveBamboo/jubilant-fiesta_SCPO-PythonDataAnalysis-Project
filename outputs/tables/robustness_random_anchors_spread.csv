@@ -1,7 +1,7 @@
 set,group,max d − min d ×100,random: median ×100,random: 95th percentile ×100,p
-grid,interviews,1.312,2.272,4.185,0.855
-grid,reference (placebo),6.068,2.039,3.591,0.001
-registers,interviews,1.679,0.899,1.734,0.069
+grid,interviews,1.33,2.331,4.211,0.857
+grid,reference (placebo),6.068,2.032,3.691,0.001
+registers,interviews,1.662,0.899,1.737,0.071
 registers,reference (placebo),2.478,0.901,1.696,0.003
-themes,interviews,3.436,0.757,1.419,0.001
-themes,reference (placebo),4.593,0.756,1.386,0.001
+themes,interviews,3.243,0.411,0.777,0.001
+themes,reference (placebo),3.881,0.396,0.74,0.001

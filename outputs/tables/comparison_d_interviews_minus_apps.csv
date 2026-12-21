@@ -7,9 +7,7 @@ registers,productivity,0.0081,0.0035,0.0019,-0.0062,0/5
 registers,health & addiction,-0.0066,0.0046,0.0017,0.0083,5/5
 registers,wellbeing,-0.0057,0.0047,0.0005,0.0062,5/5
 registers,morality,0.0043,0.0029,-0.004,-0.0083,0/5
-themes,"theme 0: app, blocker, app blocker",0.0092,0.0075,0.0027,-0.0065,0/5
-themes,"theme 1: block, app, website",-0.0009,0.0124,-0.0221,-0.0212,0/5
-themes,"theme 2: mode, firm, firm mode",-0.0143,0.01,-0.0135,0.0008,3/5
-themes,"theme 3: time, screen, screen time",0.0021,0.0059,0.0069,0.0048,4/5
-themes,"theme 4: focus, stay, work",0.0019,0.0101,0.0107,0.0088,5/5
-themes,"theme 5: habit, app habit, habit grow",0.002,0.0078,0.0153,0.0133,5/5
+themes,theme 0: Reclaiming screen time,0.0002,0.0046,0.0023,0.0021,4/5
+themes,theme 1: Focus modes for work and study,0.0014,0.0074,0.0057,0.0043,5/5
+themes,theme 2: Building healthy digital habits,0.0018,0.0078,0.0148,0.013,5/5
+themes,theme 3: Blocking apps and websites,-0.0033,0.0118,-0.0227,-0.0194,0/5

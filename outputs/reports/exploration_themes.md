@@ -1,105 +1,71 @@
-# NMF themes on sentences (k = 6, seed = 0)
+# NMF themes on sentences (k = 4, seed = 0)
 
-2776 sentences, 23 apps, 11296 terms. Mean stability across seeds [0, 1, 2, 3, 4]: 0.858.
+2776 sentences, 23 apps, 2100 terms (NMF matrix, brand names left out). Mean stability across seeds [0, 1, 2, 3, 4]: 0.892.
 
-## Theme 0
+## Theme 0: Reclaiming screen time
 
-610 dominated sentences, in 23 apps. Legal weight 0.07, legal sentences 0.27.
+467 dominated sentences, in 23 apps. Legal weight 0.05, legal sentences 0.19.
 
-**Words:** app, blocker, app blocker, limit, app limit, limit app, set, store, cold, turkey, cold turkey, turkey blocker, app store, time limit, lock
-
-**Sentences:**
-
-- *forest*: you are with them, this is the app
-- *detoxlockbloquerapplication*: App blocker for app limits and focused sessions.
-- *limit*: Your first app limit
-- *blocksite*: The #1 Site & App Blocker ⭐
-- *forest*: A concentration app, app blocker,
-- *tempsdecran*: We're working to make App Blocker the best screen time app on the App Store.
-- *detoxlockbloquerapplication*: Detox Lock: Super App Blocker - Your Ultimate Cold Turkey Blocker!
-- *refocus*: Refocus is an app blocker & website blocker that helps you limit screen time on apps!
-
-## Theme 1
-
-502 dominated sentences, in 22 apps. Legal weight 0.0, legal sentences 0.18.
-
-**Words:** block, app, website, block app, app website, app block, pick, pick app, block website, social, schedule, social medium, medium, distracting, specific
+**Words:** time, screen, limit, control, reduce, daily, week, set, apple, save, tracker, use, open, day, spend
 
 **Sentences:**
 
-- *forest*: blocks you from other apps or
-- *appblock*: App and website blocking
-- *freedom*: Does Freedom block both apps and websites?
-- *appblock*: Block distracting apps and websites.
-- *freedom*: Block apps, websites, or the whole internet
-- *onesec*: Can I block an app or website completely?
-- *scrollr*: Pick the apps to block.
-- *limit*: 12 apps 4 websites
-
-## Theme 2
-
-108 dominated sentences, in 19 apps. Legal weight 0.0, legal sentences 0.17.
-
-**Words:** mode, firm, firm mode, mode build, strict mode, strict, premium, mode limit, limit stay, premium unlock, unlock firm, build, unlock, stay, midnight
-
-**Sentences:**
-
-- *tempsdecran*: Firm mode is built so yours aren't.
-- *tempsdecran*: FIRM MODE: LIMITS THAT STAY PUT
-- *tempsdecran*: Premium unlocks Firm mode.
-- *tempsdecran*: Firm mode takes the choice away: once your time's up, that app stays locked until midnight.
-- *blocksite*: Get into Focus Mode
-- *regain*: Strict Mode No way out until you're done
-- *appblock*: Strict Mode is built for the moments when willpower is not enough.
-- *stayfocused*: Take it a step further with Strict Mode.
-
-## Theme 3
-
-403 dominated sentences, in 23 apps. Legal weight 0.02, legal sentences 0.21.
-
-**Words:** time, screen, screen time, reduce screen, reduce, time week, week, control, limit, daily, time limit, daily screen, apple, save, time open
-
-**Sentences:**
-
+- *apppause*: App Pause: Mindful Screen Time
 - *stayfree*: Own Your Time, Everywhere
 - *limit*: Where your time went
 - *forest*: and take back your time?
 - *limit*: More time to move
 - *appblock*: Take back your time.
-- *stayfocused*: 📉 47% less screen time in the first week
-- *appblock*: 32% less screen time in the first week
-- *appblock*: 63% less screen time in the first week
+- *opal*: Better screen time control
+- *appblock*: CONTROL YOUR SCREEN TIME
 
-## Theme 4
+## Theme 1: Focus modes for work and study
 
-789 dominated sentences, in 22 apps. Legal weight 0.08, legal sentences 0.15.
+838 dominated sentences, in 23 apps. Legal weight 0.05, legal sentences 0.16.
 
-**Words:** focus, stay, work, focused, stay focused, help, distraction, hour, study, help stay, session, productivity, reduce distraction, reduce, focus hour
+**Words:** focus, mode, work, stay, firm, hour, distraction, study, schedule, day, session, free, strict, deep, help
 
 **Sentences:**
 
-- *blocksite*: Take back your focus
+- *blocksite*: Get into Focus Mode
+- *detoxlyia*: 🔒 Focus Block — Deep Work Mode
+- *forest*: focus), Deep Focus mode (app
 - *regain*: Focus is better together.
-- *forest*: while you stay focused.
-- *jomo*: 2. Stay Focused: Work better by reducing distractions and multitasking
-- *mindful*: This app has really helped me stay focused on my studies.
-- *stayfree*: 🔋 stay focused, reduce distractions, and boost productivity
-- *opal*: Focus for 500 hours
-- *opal*: Focus for 1,000 hours
+- *blocksite*: Take back your focus
+- *forest*: What is Deep Focus mode?
+- *forest*: With Deep Focus mode on, Forest
+- *mobileless*: Focus mode and scheduled blocks —
 
-## Theme 5
+## Theme 2: Building healthy digital habits
 
-357 dominated sentences, in 23 apps. Legal weight 0.0, legal sentences 0.12.
+672 dominated sentences, in 23 apps. Legal weight 0.0, legal sentences 0.17.
 
-**Words:** habit, app habit, habit grow, build, digital, reopen, reopen habit, grow, digital habit, phone, healthy, scrollr, help, build healthy, app
+**Words:** habit, help, phone, build, digital, healthy, usage, grow, stay, app, reopen, detox, change, mindful, device
 
 **Sentences:**
 
 - *scrollr*: Every app can have its own habit.
-- *scrollr*: Habits grow with you.
-- *scrollr*: To reopen one, you do a habit.
 - *opal*: Help your children build healthy digital habits.
-- *scrollr*: Scrollr asks for your habit of the moment.
-- *yourhour*: Parents building healthier digital habits at home
+- *scrollr*: Habits grow with you.
+- *ascent*: The main goal of Ascent is to build healthy phone usage habits in the long term.
+- *regain*: Block distracting apps, stay focused, and build healthy digital habits with Regain.
+- *apppause*: I build and maintain this app independently to help all of us improve our focus and build healthier digital habits.
+- *yourhour*: Experience how YourHour helps you change your habits.
 - *blocksite*: Build better habits and boost your productivity.
-- *blocksite*: Build better habits and boost your productivity
+
+## Theme 3: Blocking apps and websites
+
+786 dominated sentences, in 23 apps. Legal weight 0.03, legal sentences 0.23.
+
+**Words:** app, block, website, blocker, limit, set, choose, pick, open, specific, use, distract, schedule, distracting, social medium
+
+**Sentences:**
+
+- *forest*: blocks you from other apps or
+- *freedom*: Does Freedom block both apps and websites?
+- *appblock*: App and website blocking
+- *refocus*: What is the Refocus app?
+- *freedom*: Freedom isn’t just an app.
+- *forest*: you are with them, this is the app
+- *onesec*: App time limit: block apps and websites after a set amount of time
+- *blocksite*: Block websites and apps that keep you distracted.
