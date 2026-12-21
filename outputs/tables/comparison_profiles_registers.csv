@@ -1,0 +1,29 @@
+unit_name,productivity,health & addiction,wellbeing,morality,unit,dominant
+appblock,0.0064,-0.0056,-0.0078,0.0069,app,morality
+apppause,0.0056,-0.0015,-0.0073,0.0032,app,productivity
+ascent,0.0084,-0.0096,-0.0022,0.0034,app,productivity
+blocksite,0.012,-0.0118,-0.0105,0.0103,app,productivity
+brick,0.0061,-0.009,0.0002,0.0027,app,productivity
+detoxlockbloquerapplication,0.0061,0.0042,-0.0133,0.0031,app,productivity
+detoxlyia,0.0048,-0.0018,-0.0056,0.0026,app,productivity
+forest,0.0155,-0.0155,1e-04,-0.0,app,productivity
+freedom,0.0077,-0.0092,-0.0033,0.0049,app,productivity
+jomo,0.0036,-0.0042,-0.0054,0.006,app,morality
+journey,0.0066,-0.0099,0.0041,-0.0008,app,productivity
+limit,0.0082,-0.0063,-0.0087,0.0067,app,productivity
+mindful,0.0056,-0.0066,-0.0007,0.0018,app,productivity
+mobileless,0.008,1e-04,-0.0117,0.0037,app,productivity
+onesec,0.005,-0.0025,-0.005,0.0025,app,productivity
+opal,0.009,-0.0107,-0.0005,0.0023,app,productivity
+refocus,0.0088,-0.002,-0.0143,0.0074,app,productivity
+regain,0.0156,-0.014,-0.0038,0.0021,app,productivity
+scrollr,0.0094,-0.0081,-0.0051,0.0039,app,productivity
+stayfocused,0.0157,-0.0074,-0.0113,0.0031,app,productivity
+stayfree,0.0052,-0.008,-0.007,0.0098,app,morality
+tempsdecran,0.0078,-0.0081,-0.0085,0.0088,app,morality
+yourhour,0.0048,-0.0047,-0.0042,0.0041,app,productivity
+itw1,0.0015,0.0014,-1e-04,-0.0029,interview,productivity
+itw2,0.0007,0.0011,0.0019,-0.0037,interview,wellbeing
+itw3,0.0031,0.0017,-0.0016,-0.0032,interview,productivity
+itw4,0.0008,0.004,0.0013,-0.0062,interview,health & addiction
+itw5,0.0035,0.0003,0.0006,-0.0043,interview,productivity

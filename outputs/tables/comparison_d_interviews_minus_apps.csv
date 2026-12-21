@@ -1,0 +1,15 @@
+set,category,mean apps,sd apps,mean interviews,d,interviews above the apps' mean
+grid,ideal user,-0.0162,0.0133,-0.0211,-0.0049,0/5
+grid,hierarchies of use,0.0156,0.0071,0.0208,0.0052,3/5
+grid,strategies & friction,0.01,0.0153,0.0032,-0.0069,0/5
+grid,social & material contexts,-0.0094,0.0086,-0.0029,0.0065,5/5
+registers,productivity,0.0081,0.0035,0.0019,-0.0062,0/5
+registers,health & addiction,-0.0066,0.0046,0.0017,0.0083,5/5
+registers,wellbeing,-0.0057,0.0047,0.0004,0.0062,5/5
+registers,morality,0.0043,0.0029,-0.0041,-0.0083,0/5
+themes,"theme 0: app, blocker, app blocker",0.0092,0.0075,0.0027,-0.0065,0/5
+themes,"theme 1: block, app, website",-0.0009,0.0124,-0.0219,-0.021,0/5
+themes,"theme 2: mode, firm, firm mode",-0.0143,0.01,-0.0139,0.0004,3/5
+themes,"theme 3: time, screen, screen time",0.0021,0.0059,0.007,0.0049,4/5
+themes,"theme 4: focus, stay, work",0.0019,0.0101,0.0107,0.0088,5/5
+themes,"theme 5: habit, app habit, habit grow",0.002,0.0078,0.0154,0.0134,5/5

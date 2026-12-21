@@ -37,3 +37,4 @@ sentence-transformers==6.3.0
 # 05 – Exploration: scattertext is installed apart (see above); these are the dependencies it needs at run time
 flashtext==2.7
 statsmodels==0.15.0
+pyyaml==6.0.3
