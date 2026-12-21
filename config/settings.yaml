@@ -1,0 +1,159 @@
+# Thresholds, lists and random seeds of the analysis notebooks (03 to 08).
+#
+# Each notebook reads its own section. Change a value and re-run the notebook (and the ones after it,
+# which read its outputs): nothing else needs to change. Research content lives in the other files of
+# this folder: grid.yaml (analysis grid) and registers.yaml (register seed lemmas).
+# Collection (01) and cleaning (02) keep their settings in the notebooks: re-running 01 means new requests.
+
+# --------------------------------------------------------------------------------------------------
+vectorisation:               # notebooks/03-Vectorisation.ipynb
+  # § 1 "Very short fragments" (and Part B, interviews): sentences with fewer words are removed
+  # ("Features:", "★★★★★", "Ouais."). Raising it removes more short claims; lowering it keeps headings.
+  min_words: 4
+
+  # § 1 "Language": candidate languages given to the lingua detector; only English sentences are kept.
+  # Listing the other languages present avoids forcing a foreign sentence into "English".
+  languages: [ENGLISH, FRENCH, GERMAN, SPANISH, ITALIAN, PORTUGUESE, DUTCH, KOREAN, JAPANESE, CHINESE, RUSSIAN, TURKISH]
+
+  # § 1 "Boilerplate": regular expressions (case ignored) marking a sentence as legal text
+  # (subscriptions, terms, privacy). Flagged sentences stay in sentences_all.csv but leave the analyses.
+  legal_patterns:
+    - 'payment will be charged'
+    - 'charged to (your )?(itunes|apple id|google play)'
+    - 'itunes account'
+    - 'apple id account'
+    - 'auto-?renew'
+    - 'renews? automatically'
+    - 'automatically renew'
+    - 'unless (auto-?renew|it is cancelled|cancelled)'
+    - 'at least 24[- ]hours'
+    - '24 hours (before|prior)'
+    - 'account settings after purchase'
+    - 'cancel (your|the|anytime|at any time)'
+    - 'subscription (will|automatically|may|is|price|period|length)'
+    - 'free trial'
+    - 'forfeited'
+    - 'terms (of|and) (use|service|conditions)'
+    - 'privacy policy'
+    - '\beula\b'
+    - 'end user license'
+    - 'accessibility (service|api|permission)'
+    - "we (do not|don't|never) (collect|share|sell)"
+    - 'personal (data|information)'
+
+  # § 1 "Boilerplate": two sentences of different apps whose Jaccard similarity (MinHash, word 3-grams)
+  # is above this value are near-duplicates (shared templates). Tested at 0.7: more pairs, but it also
+  # removed genuine marketing claims; 0.8 kept.
+  near_dup: 0.8
+  # § 1 "Boilerplate": only sentences of at least this many words are compared for near-duplicates;
+  # short slogans ("Block apps and websites") are shared genre language, not templates.
+  min_words_dup: 8
+
+  # § 6 "Which terms stand out in the whole corpus?": a term is ranked only if used by at least
+  # min_apps apps and in at least min_sentences sentences; top = number of terms shown per table.
+  global_min_apps: 3
+  global_min_sentences: 5
+  global_top: 25
+
+# --------------------------------------------------------------------------------------------------
+embeddings:                  # notebooks/04-Embeddings.ipynb, also read by 06 and 07
+  # Sentence-embedding model (multilingual, so that French interviews and English marketing share one
+  # space). Changing it means new embeddings: notebook 04 recomputes them (cached by model name).
+  model: BAAI/bge-m3
+  # Sentences encoded at once: speed and memory only, no effect on the results.
+  batch_size: 32
+
+# --------------------------------------------------------------------------------------------------
+exploration:                 # notebooks/05-Exploration.ipynb
+  # § 1 "Vocabulary common to the whole genre": a term is common if used by at least this share of the apps.
+  common_share: 0.75
+  # § 2 "Top TF-IDF of each app": terms shown per app.
+  top_n: 10
+
+  # § 3 "NMF on the sentences": numbers of themes tried, and seeds run for each to measure stability;
+  # k is the most stable value, the first seed gives the reported themes.
+  ks: [4, 5, 6, 7, 8]
+  seeds: [0, 1, 2, 3, 4]
+  # § 3: true = each app weighs the same in the NMF (otherwise Forest, a quarter of the sentences, makes
+  # the themes); false = each sentence weighs the same.
+  weight_by_app: true
+
+  # § 4 "Report": heaviest terms and most typical sentences shown per theme.
+  n_words: 15
+  n_sentences: 8
+
+  # § 5 "Flag themes made mostly of legal text": lexicon of legal terms, and share of the weight of a
+  # theme's top terms above which the theme is flagged.
+  legal_terms: [subscription, subscribe, renew, renewal, automatically, auto, cancel, charge, charged,
+                payment, purchase, billing, price, trial, period, account, confirmation, itunes, apple,
+                google, store, term, terms, policy, privacy, agreement, eula, license, law, consent,
+                data, personal, collect, share, third, party, information, accessibility, api, permission,
+                disclosure, use, service, condition, refund, hour, end, current, manage, setting]
+  legal_threshold: 0.4
+
+  # § 6 "Keyness" (and § 9, n-grams): a term (or n-gram) is kept only if used by at least this many
+  # apps of the corpus where it is over-represented, so that one long text cannot make it key.
+  min_apps_key: 3
+  # § 6: minimum frequency (both corpora together) for a term to be tested; also the scattertext minimum.
+  min_freq_key: 5
+  # § 6: G² threshold of significance; 15.13 is p < 0.0001 for one degree of freedom.
+  g2_critical: 15.13
+  # § 6: terms shown in the keyness tables.
+  top_key: 30
+
+  # § 8 "Concordances (KWIC)": pivot terms, as regular expressions covering their forms.
+  pivots:
+    control: 'control(?:s|led|ling)?'
+    time: 'times?'
+    focus: 'focus(?:es|ed|ing|sed|sing)?'
+    you: "you(?:r|rs|rself|rselves|'re|'ll|'ve)?"
+    life: 'li(?:fe|ves)'
+    phone: 'phones?'
+    addiction: 'addict(?:ion|ions|ive|ed|s)?'
+    dopamine: 'dopamine'
+    habit: 'habits?'
+  # § 8: words shown on each side of the pivot, and lines shown per pivot (one per app).
+  kwic_window: 6
+  kwic_sample: 8
+
+  # § 9 "Collocations": window (words on each side of the pivot), minimum co-occurrences for a pair or
+  # n-gram to be scored, and collocates shown per pivot.
+  colloc_window: 5
+  min_colloc: 3
+  top_colloc: 10
+
+# --------------------------------------------------------------------------------------------------
+comparison:                  # notebooks/06-Comparison.ipynb
+  # § 5 "Echoes and silences" (quotes written to files excluded from Git):
+  n_echo: 5                  # interview sentences kept per anchor as "echoes", with their nearest DSCT sentence
+  n_silence: 25              # interview sentences farthest from every DSCT marketing sentence
+  min_words_silence: 8       # a silence has at least this many words (short replies are far from everything)
+
+# --------------------------------------------------------------------------------------------------
+robustness:                  # notebooks/07-Robustness.ipynb
+  # § 1 "Random anchors": number of sets of random anchors, and their seed.
+  n_draws: 1000
+  seed: 2026
+  # § 1 and § 3: a random grid anchor is made of this many English sentences drawn from the DSCT marketing
+  # and French sentences drawn from the interviews (same composition as the anchors of config/grid.yaml).
+  grid_random_en: 5
+  grid_random_fr: 5
+  # § 4 "Summary": threshold below which a p-value is labelled significant.
+  alpha: 0.05
+
+# --------------------------------------------------------------------------------------------------
+interview_themes:            # notebooks/08-InterviewThemes.ipynb (exploratory NMF on the interviews)
+  # § 3 "NMF and stability": numbers of themes tried, and seeds run for each.
+  ks: [3, 4, 5, 6, 7, 8]
+  seeds: [0, 1, 2, 3, 4]
+  # § 2 "Vocabulary": a lemma is kept only if used in at least this many interviews (a shared theme
+  # needs shared words, and a word only one person uses is the most likely to identify them).
+  min_interviews: 2
+  # § 4 "Themes": lemmas shown per theme. § 5: sentences per theme written to the excluded file.
+  n_top_words: 12
+  n_examples: 8
+  # § 1 "French lemmas": fillers and empty words of spoken French that spaCy's stop list misses.
+  # A choice: verbs such as penser or savoir are mostly "je pense que", "je sais pas" in speech.
+  fillers: [euh, heu, ben, bah, bon, ouais, oui, non, voilà, truc, machin, genre, quoi, hein, enfin,
+            fait, dire, aller, faire, avoir, être, chose, vraiment, assez, plutôt,
+            peut, pouvoir, falloir, savoir, croire, penser, sais, lui, cela, ça, coup]
