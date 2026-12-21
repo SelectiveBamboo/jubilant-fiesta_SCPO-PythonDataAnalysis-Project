@@ -1,0 +1,9 @@
+interview,mean (DSCT − reference),share of sentences closer to DSCT
+itw1,0.014,0.702
+itw2,0.026,0.759
+itw3,0.02,0.746
+itw4,0.022,0.766
+itw5,0.016,0.726
+all interviews (each counts once),0.02,0.74
+reference sentences (scale),-0.032,0.086
+DSCT sentences (scale),0.026,0.684
