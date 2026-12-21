@@ -1,4 +1,4 @@
-**Q: Alors, mon petit [PRÉNOM_15]. Bonjour. (Bonjour.) Donc, juste pour t’expliquer l’idée de l’interview, je vais te donner un peu plus de contexte après, mais l’idée, c’est que tu m’expliques le plus en détail possible ce que tu fais, comment tu vois les choses, comment tu les ressens, pourquoi c’est important pour toi dans ta vie. On est centré sur toi. (Ok.) Ça, ça va, tu sais faire ? (Je sais faire.) Allez. C’est hyper excitant. Eh ben, let’s go. Donc, c’est un entretien autour de l’usage du smartphone et des outils. Et la première question que j’ai envie de te poser, évidemment : est-ce que tu peux me décrire ta journée type d’utilisation du téléphone ? Typiquement, quelle est la première chose que tu fais le matin et la dernière chose que tu fais avant de te coucher ?**
+**Q: Alors, mon petit [PRÉNOM_16]. Bonjour. (Bonjour.) Donc, juste pour t’expliquer l’idée de l’interview, je vais te donner un peu plus de contexte après, mais l’idée, c’est que tu m’expliques le plus en détail possible ce que tu fais, comment tu vois les choses, comment tu les ressens, pourquoi c’est important pour toi dans ta vie. On est centré sur toi. (Ok.) Ça, ça va, tu sais faire ? (Je sais faire.) Allez. C’est hyper excitant. Eh ben, let’s go. Donc, c’est un entretien autour de l’usage du smartphone et des outils. Et la première question que j’ai envie de te poser, évidemment : est-ce que tu peux me décrire ta journée type d’utilisation du téléphone ? Typiquement, quelle est la première chose que tu fais le matin et la dernière chose que tu fais avant de te coucher ?**
 
 **R:** Alors, je pense, comme beaucoup de personnes de mon âge, c’est-à-dire [25-30 ANS], jeunes adultes, je me réveille avec mon téléphone. On va pas se mentir, un usage intensif du téléphone, je pense, une bonne demi-heure : aller chercher de la dopamine assez rapidement avec des réseaux sociaux type Instagram ou TikTok. C’est surtout sur ces deux réseaux que je vais passer du temps, surtout Instagram, même si ça peut dépendre des phases. Plutôt qu’aller voir des messages, consulter la météo ou lire les infos. C’est vraiment, je pense, la quête de dopamine, d’aller voir du contenu facile. Et je dirais que c’est globalement les mêmes mécanismes le soir, même si je vais y passer plus de temps le soir. Mais ce ne sera peut-être pas la dernière chose que je fais juste avant de dormir : là, je vais plutôt chercher à écouter de la radio. J’ai un besoin de stimuli qui est assez fort, et notamment pour m’endormir, j’aime bien mettre la radio, parce que j’entends un truc qui parle et ça m’évite d’avoir que du silence. Donc plutôt que de m’endormir directement avec un Reel, je préfère souvent mettre la radio, par rapport au contenu de réseaux sociaux, j’entends. Et je ne sais pas à quel point c’est intéressant, mais je me suis rendu compte qu’au fil des années, le contenu vertical et vidéo est devenu encore plus addictif et a pris beaucoup plus de place par rapport à des feeds qui étaient beaucoup plus statiques, et qui étaient plus mon mode de consommation, même au réveil, je pense, en 2020-2021. Maintenant, c’est très animé, c’est de la vidéo verticale et c’est que ça.
 
@@ -20,7 +20,7 @@
 
 **Q: Ok, très intéressant. Est-ce que tu es à l’aise pour regarder ton temps d’écran ? (Bien sûr. Je pense que c’est catastrophique.)**
 
-**R:** Là, c’est très intéressant. Typiquement, je vais partir un week-end et je me suis dit que j’allais désinstaller les réseaux sociaux pour éviter de perdre du temps. *\[[PRÉNOM_15] ouvre son tableau de bord Temps d’écran.\]* Alors, temps d’écran : on est sur une moyenne de 5 heures par jour. **(Ok.)** Si je regarde toute l’activité, par exemple hier, il doit y avoir un problème : c’est marqué 9 heures d’Instagram, mais je pense que ce n’est pas possible. Mais la moyenne quotidienne est d’environ 3 heures, ou 2 heures et demie, sur Instagram. Par exemple, mardi, j’ai passé 1h22 sur Instagram. Lundi, 2 heures, et 1 heure sur TikTok. Dimanche 25 octobre, 2 heures d’Instagram, 1 heure de TikTok. Samedi, 2 heures d’Instagram, quasiment pas de TikTok. Le vendredi, donc les jours de semaine, 2 heures d’Instagram. Globalement, on est sur 2 heures d’Instagram.
+**R:** Là, c’est très intéressant. Typiquement, je vais partir un week-end et je me suis dit que j’allais désinstaller les réseaux sociaux pour éviter de perdre du temps. *\[[PRÉNOM_16] ouvre son tableau de bord Temps d’écran.\]* Alors, temps d’écran : on est sur une moyenne de 5 heures par jour. **(Ok.)** Si je regarde toute l’activité, par exemple hier, il doit y avoir un problème : c’est marqué 9 heures d’Instagram, mais je pense que ce n’est pas possible. Mais la moyenne quotidienne est d’environ 3 heures, ou 2 heures et demie, sur Instagram. Par exemple, mardi, j’ai passé 1h22 sur Instagram. Lundi, 2 heures, et 1 heure sur TikTok. Dimanche 25 octobre, 2 heures d’Instagram, 1 heure de TikTok. Samedi, 2 heures d’Instagram, quasiment pas de TikTok. Le vendredi, donc les jours de semaine, 2 heures d’Instagram. Globalement, on est sur 2 heures d’Instagram.
 
 **Q: Et le reste des applications ?**
 
@@ -118,7 +118,7 @@ R: Très intéressant. Typiquement, là, je vais rentrer à la campagne : je n�
 
 **R:** On a encore 10 minutes.
 
-**Q: Ça va, parfait, très bien. *\[[PRÉNOM_15] supprime Instagram et TikTok de son téléphone pendant l’entretien.\]* Il supprime ses applications.**
+**Q: Ça va, parfait, très bien. *\[[PRÉNOM_16] supprime Instagram et TikTok de son téléphone pendant l’entretien.\]* Il supprime ses applications.**
 
 **R:** Je supprime Instagram et TikTok, comme ça je ne pourrai checker que sur mon ordinateur.
 
@@ -166,7 +166,7 @@ R: Très intéressant. Typiquement, là, je vais rentrer à la campagne : je n�
 
 **R:** Oui. Pas être passif, absolument pas.
 
-**Q: Ok, bah merci beaucoup, [PRÉNOM_15].**
+**Q: Ok, bah merci beaucoup, [PRÉNOM_16].**
 
 **R:** Je vous en prie.
 

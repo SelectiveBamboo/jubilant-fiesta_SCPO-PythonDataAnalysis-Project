@@ -11,7 +11,8 @@
 #   3. Every remaining name is replaced in ALL files by the same token: a person keeps one number everywhere.
 #   4. The `blur` rules of the local file replace identifying details (exact age, region of origin…);
 #      speaker labels, which are the initials of real first names, become Q (interviewer) and R (respondent).
-#   5. A report (local) lists every replacement in context, and every passage that matches `review_patterns`:
+#   5. A report (local) lists every replacement in context, every passage that matches `review_patterns`, and the
+#      lowercase words unknown to the model (a first name typed in lowercase escapes NER):
 #      a person must read them before the pseudonymised files are committed.
 
 source: data/raw/interviews              # the five originals: only read, never modified; excluded from Git

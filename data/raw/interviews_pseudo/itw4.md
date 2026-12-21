@@ -10,7 +10,7 @@ Je parle à des gens et depuis trois quatre mois ça m’arrive un peu plus de s
 
 - **How would you describe your overall relationship with your smartphone right now?**
 
-Heu ma relation elle est plutôt torride en fait (rires) non sérieusement je dirais que c’est un peu du hate love parce que dès que je me fais happer par insta en fait ca me saoule mais en même temps comme mes tels sont cassés insta c’est le seul moment où je communique avec les gens, du coup je me fais avoir. Après sinon vu que j’ai le super iphone 16 pro de lydiane \[sa copine\] qui est très agréable d’utilisation, j’aime bien écouter deezer, envoyer des messages. 
+Heu ma relation elle est plutôt torride en fait (rires) non sérieusement je dirais que c’est un peu du hate love parce que dès que je me fais happer par insta en fait ca me saoule mais en même temps comme mes tels sont cassés insta c’est le seul moment où je communique avec les gens, du coup je me fais avoir. Après sinon vu que j’ai le super iphone 16 pro de [PRÉNOM_14] \[sa copine\] qui est très agréable d’utilisation, j’aime bien écouter deezer, envoyer des messages. 
 
 - **Parce que t’as deux téléphones c’est ça avec pas les mêmes applications dessus ?** 
 
@@ -98,7 +98,7 @@ Non pas du tout on a d’autres sujet de conversation un peu plus intéressants 
 
 Je sais que y’a des applis où faut faire des pompes pour pouvoir bypasser les limites de temps d’écran d’une appli, ce que je trouve grave smart parce que déjà ça te force à faire du sport. Moi j’aimerais trop avoir une appli qui te fait apprendre quelque chose: tu serais obligé d’aller dessus avant d’ouvrir une autre appli chronophage comme instagram. Avec un peu de chance tu restes dessus et même si tu pars bah au moins t’auras un peu rentabilisé ton temps \! 
 
-- **Okay merci [PRÉNOM_14] \! Retour sur l’interview en trois mots?** 
+- **Okay merci [PRÉNOM_15] \! Retour sur l’interview en trois mots?** 
 
 Long, rires et intéressant \! Merci à toi [PRÉNOM_13] \! 
 

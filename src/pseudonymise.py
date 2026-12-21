@@ -11,7 +11,8 @@ report to ``report`` (local). The originals in ``source`` are only read: nothing
 NER proposes, the rules decide, a person checks: spaCy reads mixed French–English transcripts badly
 (``Instagram`` as a person, ``Ok`` as a place, some first names as MISC), so a name is replaced only if NER
 found it as PER/LOC/ORG and it is not in ``keep``, or if the local file lists it. The report lists
-what was replaced and what NER proposed but was kept, so that both errors can be checked.
+what was replaced, what NER proposed but was kept, and the lowercase words unknown to the model
+(a first name typed in lowercase escapes NER), so that every kind of error can be checked.
 """
 from __future__ import annotations
 
@@ -146,11 +147,19 @@ def main():
             for m in re.finditer(rf"(?<!\w){re.escape(name)}(?!\w)", text, flags=re.I):
                 residual.append((key, name, context(text, m.start(), m.end(), 40)))
 
+    # 5. Third net: lowercase words unknown to the model's vocabulary. NER and the lists above rely on capitals;
+    #    a first name typed in lowercase ("lydiane") is caught here, among English words and rare verb forms.
+    unknown = defaultdict(set)
+    for key, text in out_texts.items():
+        for tok in nlp(ner_view(text)):
+            if tok.is_alpha and tok.text.islower() and len(tok) > 2 and tok.is_oov:
+                unknown[tok.text].add(key)
+
     target.mkdir(parents=True, exist_ok=True)
     for key, text in out_texts.items():
         (target / f"{key}.md").write_text(text, encoding="utf-8")
 
-    # 5. Report (local): everything a person needs to check the result
+    # 6. Report (local): everything a person needs to check the result
     def row(*cells):
         return "| " + " | ".join(str(c).replace("|", "/") for c in cells) + " |"
     lines = ["# Pseudonymisation report — LOCAL, excluded from Git (it names real people)", "",
@@ -175,7 +184,9 @@ def main():
         for key, text in out_texts.items():
             lines += [f"- {key}: …{context(text, m.start(), m.end())}…" for m in re.finditer(pattern, text, flags=re.I)]
         lines.append("")
-    lines += ["## Residual check: replaced names still present (any case)", ""]
+    lines += ["## Lowercase words unknown to the model: is any of them a name typed in lowercase?", ""]
+    lines += [f"- {w} ({', '.join(sorted(k))})" for w, k in sorted(unknown.items())] or ["None."]
+    lines += ["", "## Residual check: replaced names still present (any case)", ""]
     lines += [f"- {k}: {n} — …{c}…" for k, n, c in residual] or ["None."]
     report.parent.mkdir(parents=True, exist_ok=True)
     report.write_text("\n".join(lines) + "\n", encoding="utf-8")
@@ -186,6 +197,7 @@ def main():
           f"{len(token) - len(people) - len(aliases)} places/organisations, {sum(map(sum, map(Counter.values, name_counts.values())))} replacements")
     print(f"blur: {sum(sum(c.values()) for c in blur_counts.values())} replacements  |  "
           f"names found by NER only, to check: {to_check}  |  residual names: {len(residual)}")
+    print(f"lowercase words unknown to the model, to read in the report: {len(unknown)}")
     print(f"Report (local, to read before any commit): {report.relative_to(ROOT)}")
 
 

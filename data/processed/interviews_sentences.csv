@@ -111,7 +111,7 @@ itw1,108,108,Quelqu’un qui n’est pas moi dirait que c’est super.,9,0.00877
 itw1,109,108,Quelqu’un de notre génération.,4,0.008771929824561403
 itw1,110,108,"Un vieux, il serait en mode: « oh là là, c’est horrible ».",11,0.008771929824561403
 itw1,111,108,Et moi je suis un peu en mode: je peux faire mieux.,12,0.008771929824561403
-itw1,112,110,", il faut que je te laisse.",6,0.008771929824561403
+itw1,112,110,"[PRÉNOM_7], il faut que je te laisse.",7,0.008771929824561403
 itw1,113,112,J’espère que ça t’aura aidé.,5,0.008771929824561403
 itw2,0,1,Alors la première chose que je fais avec mon iPhone est d’éteindre mon réveil.,14,0.017241379310344827
 itw2,1,1,"Ensuite, je regarde les notifications que j’ai reçues dans la nuit.",11,0.017241379310344827
@@ -171,230 +171,229 @@ itw2,54,43,"Oui je trouve que ça m’a permis de réaliser les effets néfastes
 itw2,55,43,"Ça me pousse ainsi à remplacer ce temps d’écran gagné par des choses plus utiles, par exemple apprendre l’anglais, renforcer mon éloquence et ma culture générale.",26,0.017241379310344827
 itw2,56,45,"Oui, je voudrai dire que mettre en place une limite de temps d’écran n’engage que la personne qui y croit et ça implique une certaine discipline dans le respect de cette limite, et qu’il faut s’y tenir même si parfois c’est compliqué.",42,0.017241379310344827
 itw2,57,45,"Avec le temps ça devient une habitude et c’est ultra bénéfique, on devient plus productif et on organise notre temps de manière plus utile.",24,0.017241379310344827
-itw3,0,3,Première chose que je fais le matin probablement… Ouvrir une application sur mon téléphone et scroll pendant au moins dix minutes.,21,0.004464285714285714
-itw3,1,3,"Et pareil le soir, je pense TikTok ou Insta.",9,0.004464285714285714
-itw3,2,3,Ou WhatsApp si j'ai un message.,6,0.004464285714285714
-itw3,3,5,"En vrai oui, je pense c’est un petit peu automatique et compulsif comme tu dis, mais j'ai déjà fait l'expérience de si je suis occupée et que je fais vraiment un truc qui me plaît, je pense pas à mon tel.",41,0.004464285714285714
-itw3,4,5,"Par contre si je fous rien, le premier réflexe c’est genre, maintenant que je suis alone, je vais",18,0.004464285714285714
-itw3,5,5,"à aller sur mon téléphone parce que ça me fait de l'occupation, tu vois",14,0.004464285714285714
-itw3,6,5,"Du coup, quand [PRÉNOM_9] est là ou que je sais pas, qu'on va aller au cinéma ou qu'on va faire une activité, je vais pas du tout ressentir le besoin d’utiliser mon téléphone...",33,0.004464285714285714
-itw3,7,5,"Et au [PAYS], je passais genre trois minutes par jour sur mon téléphone parce que juste j'étais occupée à autre chose.",21,0.004464285714285714
-itw3,8,5,Donc je pense pas être addict parce que je ne ressens pas le manque si je l'utilise pas.,18,0.004464285714285714
-itw3,9,5,Et j'ai pas besoin de me forcer à pas l'utiliser.,10,0.004464285714285714
-itw3,10,5,"Mais par contre si je ne fais vraiment rien de la journée et que j'ai pas d'activité de prévue, je peux passer plusieurs heures dessus.",25,0.004464285714285714
-itw3,11,7,"Non, au bout d’un moment je vais me dire, oula j'ai un peu perdu ma journée.",16,0.004464285714285714
-itw3,12,9,"En moyenne, c'est 3 heures.",5,0.004464285714285714
-itw3,13,9,"Mais je pense que ça va dépendre de... ça dépend vraiment des semaines, parce que si j'appelle quelqu'un en FaceTime et que ça compte comme... Pour moi, FaceTime, c'est pas temps d'écran, tu vois.",34,0.004464285714285714
-itw3,14,9,"Parce que quand c'est juste vraiment communiquer avec la famille, pour moi, temps d'écran, c'est vraiment le inutile scroll de trucs nuls.",22,0.004464285714285714
-itw3,15,9,"Toutes les semaines j'ai les rapports et je sais que c'est à peu près 3h40, genre c'est 4 heures quoi, everyday.",20,0.004464285714285714
-itw3,16,9,Et essentiellement dans le bus.,5,0.004464285714285714
-itw3,17,11,Oui parce que je le regarde pas mais tu sais j'ai le truc à la fin de la semaine qui me dit mon temps d’écran est de…,27,0.004464285714285714
-itw3,18,15,Je pense que je suis à peu près dans la norme.,11,0.004464285714285714
-itw3,19,15,Dans les étudiants moyens.,4,0.004464285714285714
-itw3,20,15,Peut-être voir moins.,4,0.004464285714285714
-itw3,21,15,Parce que je le fais vraiment que,7,0.004464285714285714
-itw3,22,19,Je l'ai utilisé en prépa.,5,0.004464285714285714
-itw3,23,19,"pour avoir une limite d'une heure de temps d'écran par jour ce qui est vraiment très très peu parce que le temps d'écran je crois quand même quand tu regardes une notification et que juste ton téléphone est allumé il le compte donc c'était vraiment très peu et j'avais même demandé à quelqu'un d'avoir le mot de passe parce qu'après tu peux déverrouiller genre tu as la fin de ton temps d'écran Et une fois que t'as dépassé le temps d'écran, tu peux l'enlever en mettant un mot de passe.",90,0.004464285714285714
-itw3,24,19,"Et moi j'avais demandé à ce qu’on choisisse le mot de passe pour moi, comme ça je peux pas le mettre tu vois.",23,0.004464285714285714
-itw3,25,19,Et il y en a qui ont carrément des devices où tu mets ton téléphone dedans et ça le bloque.,20,0.004464285714285714
-itw3,26,21,C'est un peu too much aussi.,6,0.004464285714285714
-itw3,27,21,Mais la restriction je l'avais mis que sur... je l'avais pas mis sur messenger ou des trucs justement pour parler parce qu'il y a quand même besoin d'interagir que ce soit pour les cours ou d'autres trucs.,37,0.004464285714285714
-itw3,28,21,C'était vraiment Insta et ce genre de...,7,0.004464285714285714
-itw3,29,21,Et là pareil je pense que c'était pas de l'addiction mais c'était vraiment du dopamine easy.,16,0.004464285714285714
-itw3,30,21,qui fait du bien dans le stress de la prépa.,10,0.004464285714285714
-itw3,31,21,"Et du coup, quand je commençais à être sur Insta ou sur TikTok, je me sentais mieux.",17,0.004464285714285714
-itw3,32,21,"Et si j'avais pas un truc pour m'arrêter, j'allais continuer 10 minutes de plus et juste pas pouvoir… Mais après c'était quand même... J'avais pas mis parce que c'était outrageous mais juste parce que la quantité de travail qu'on devait donner en prépa déjà que de base je me couchais à 2h du mat, je pouvais pas me permettre d'avoir 30 minutes, rien que 30 minutes de regarder un truc...",69,0.004464285714285714
-itw3,33,21,"Je parlais même plus à mes potes sur snap ni quoi que ce soit, je ne répondais plus à personne.",20,0.004464285714285714
-itw3,34,21,Ensuite ça j'ai vite arrêté... Ça rend fou un peu.,10,0.004464285714285714
-itw3,35,21,"C'était vraiment juste pour prépa, truc extrême.",7,0.004464285714285714
-itw3,36,21,"Et après pendant Forest, ça je l'ai mis oui pour la révision.",12,0.004464285714285714
-itw3,37,21,Forest et un autre truc de Pomodoro.,7,0.004464285714285714
-itw3,38,21,"Et là, c'était plus pour contrôler combien j'avais vraiment travaillé. Plus que de pas utiliser mon téléphone.",17,0.004464285714285714
-itw3,39,21,"Quand on était en appel, quand on travaillait ensemble ou des trucs comme ça...",14,0.004464285714285714
-itw3,40,21,"Enfin, j'avais pas besoin d'avoir un autre truc sur mon téléphone qui m'empêche de le toucher.",16,0.004464285714285714
-itw3,41,21,"En général, il était plus loin et j'avais juste vraiment besoin d'être sûre de combien, à la suite, je suis en train de travailler.",24,0.004464285714285714
-itw3,42,21,Forest c’est juste pour traquer le temps.,7,0.004464285714285714
-itw3,43,21,"Parce que sinon si je suis toute seule chez moi je vais avoir tendance à juste, même si c'est pour 3 minutes, de prendre mon téléphone et de regarder un truc.",31,0.004464285714285714
-itw3,44,21,"Mais du coup chez toi tu mettais... Je mettais le Pomodoro, je mettais mon téléphone un peu plus loin.",19,0.004464285714285714
-itw3,45,21,Comme ça je voyais le temps qui passait mais après je pouvais...,12,0.004464285714285714
-itw3,46,21,si je voyais qu'il y avait...,6,0.004464285714285714
-itw3,47,21,"je m'étais pour 25 minutes et qu'après je passais un petit peu de temps sur mon tel et je reviens sur le truc et je vois qu'il en reste trois, je sais que j'ai perdu 25 minutes et je me rendais vraiment compte de...",44,0.004464285714285714
-itw3,48,21,ok je viens de perdre super bêtement du temps de révision.,11,0.004464285714285714
-itw3,49,23,c'est outside the scope of mes...,6,0.004464285714285714
-itw3,50,23,"Genre depuis que j'étais petite, un peu addiction à l'ordi ou au truc en ligne je crois.",17,0.004464285714285714
-itw3,51,23,Donc je pense que ça ma mère a fait des...,10,0.004464285714285714
-itw3,52,23,Genre c'est fini l'ordinateur pour aujourd'hui.,5,0.004464285714285714
-itw3,53,23,Mais il n'y a pas trop eu de...,8,0.004464285714285714
-itw3,54,23,Ah confiscation de téléphone parce que t'es trop...,8,0.004464285714285714
-itw3,55,23,Enfin genre juste mon téléphone pendant des années c'était pour parler à mes potes.,14,0.004464285714285714
-itw3,56,23,Le doom scrolling c'est un truc qui est assez récent quand même.,12,0.004464285714285714
-itw3,57,23,et qui a possiblement atteint...,5,0.004464285714285714
-itw3,58,23,"Tu devrais demander à [PRÉNOM_10], qui a un problème...",9,0.004464285714285714
-itw3,59,23,"Pour lui c'est de l'ADHD, et moi je pense que c'est juste du boing foiré.",15,0.004464285714285714
-itw3,60,23,"Mais pendant les cours, il fallait qu'il joue à...",9,0.004464285714285714
-itw3,61,29,"Maintenant, il n'y a plus rien qui me force à...",10,0.004464285714285714
-itw3,62,29,"Mais après… Non, parce qu'il n'y a plus le même enjeu.",11,0.004464285714285714
-itw3,63,29,"En fait... Encore, oversharing.",4,0.004464285714285714
-itw3,64,29,Je pense que c'est très linked to my anxiety.,9,0.004464285714285714
-itw3,65,29,"Oui, mais genre j'avais peur de commencer à travailler.",9,0.004464285714285714
-itw3,66,29,"parce que je savais que j'allais avoir beaucoup de trucs à faire et que ça allait m'angoisser parce que je vois toute l'étendue des choses que j'ai à faire, ça va me faire penser à mon examen, ça va me faire penser au fait qu'il faut que je réussisse ce TD, et du coup un peu panique, et du coup j'étais toujours dans une situation de panique et c'était un peu pour ça que j'arrivais pas à me focus, tu vois.",81,0.004464285714285714
-itw3,67,29,"Et du coup fallait qu'un peu je me calme, que j'ai un truc qui... ok, mon téléphone est loin, je vois le temps, j'ai plein de temps pour le faire.",30,0.004464285714285714
-itw3,68,29,"Maintenant, comme je suis plus dans un day-to-day panique de travailler ou de... tu vois, c'est plus le tour...",21,0.004464285714285714
-itw3,69,31,"Non, parce que juste... j'ai pas un exam final actuellement, donc juste je travaille.",14,0.004464285714285714
-itw3,70,31,"dans un but qui est lointain, qui m'affecte pas tout de suite, qui m'angoisse pas et du coup bah j'avance normalement sans avoir un peu une épée de Damoclès au dessus de ma tête genre tu as un examen dans un mois si tu comprends pas ton truc maintenant t'es dans la merde.",53,0.004464285714285714
-itw3,71,31,Des fois moi je mets une timer sur mon téléphone.,10,0.004464285714285714
-itw3,72,31,Genre quand je vois que là je suis vraiment un peu...,11,0.004464285714285714
-itw3,73,31,"Enfin y a des jours où je suis pas du tout focus, moi ça dépend.",15,0.004464285714285714
-itw3,74,31,Ou je me dis là sur ce sujet je vais vraiment me travailler une heure et je vais me focus une heure et après j'irai prendre un café et je prendrai une pause.,33,0.004464285714285714
-itw3,75,31,Mais vraiment pour juste me focus un peu.,8,0.004464285714285714
-itw3,76,33,Mais Forest on l’avait téléchargé plus longtemps après je crois.,10,0.004464285714285714
-itw3,77,33,Toi tu devais être en prépa moi je l'étais plus.,10,0.004464285714285714
-itw3,78,33,Forest t'avais un peu l'impression de ton arbre il meurt si tu pars.,13,0.004464285714285714
-itw3,79,33,Donc là vraiment tu touches pas à ton téléphone.,9,0.004464285714285714
-itw3,80,33,Il y a aussi l'impression de pas prendre le téléphone.,10,0.004464285714285714
-itw3,81,33,Ça c'est sûr que je prenais mon tel pour faire des merdes.,12,0.004464285714285714
-itw3,82,33,"C'était pas forcément pendant très longtemps, mais j'étais quand même distraite par...",12,0.004464285714285714
-itw3,83,33,"Genre si je recevais une notification, ça allait me distraire.",10,0.004464285714285714
-itw3,84,35,"Oui, mais il y avait ce truc de culpabilisation, si pendant le temps que je m'étais mis de travail, je sortais du truc, je savais que je n'avais pas vraiment travaillé ça.",32,0.004464285714285714
-itw3,85,35,"Mais après, le attention span, il était court, genre...",9,0.004464285714285714
-itw3,86,35,"Et à la fin des 20 minutes, j'avais besoin d'utiliser mon téléphone pour décompresser.",14,0.004464285714285714
-itw3,87,41,"Là il n'y a plus rien qui m'interdit de passer 5 heures sur mon téléphone le week-end, à part ma propre dignité.",23,0.004464285714285714
-itw3,88,41,"Peut-être que si ça devient vraiment out of hand, tu vois, et que je me rends compte qu'il y a un jour, j'ai passé 11 heures sur mon téléphone, je vais mettre en place un truc de self-timer.",40,0.004464285714285714
-itw3,89,41,"Mais globalement, j'ai suffisamment d'activités qui sont organisées pour avoir une vie et des activités à côté où je me dis pas, je suis en train de foutre ma vie en l'air parce que je passe absolument tout mon temps sur mon téléphone.",43,0.004464285714285714
-itw3,90,41,"Le problème, c'est avant tout les shorts réels, les trucs qui vraiment sont inutiles.",14,0.004464285714285714
-itw3,91,43,"Oui, je... Je mettais jamais un truc trop long parce que je savais que c'était irréaliste de dépasser un certain moment, tu vois.",23,0.004464285714285714
-itw3,92,43,"Genre une heure c'est déjà trop, je pense.",8,0.004464285714285714
-itw3,93,43,C'est 30 minutes max.,4,0.004464285714285714
-itw3,94,43,"Un peu au pif, oui.",5,0.004464285714285714
-itw3,95,43,"Après, je crois que 30 minutes, c'est le temps de concentration moyenne sur une tâche d'un cerveau ou je sais plus quoi.",22,0.004464285714285714
-itw3,96,43,"Parce que tous les trucs de Pomodoro, c'est toujours 25 à coups 30 minutes.",14,0.004464285714285714
-itw3,97,44,Le do not disturb est automatique pour la nuit.,9,0.004464285714285714
-itw3,98,44,"genre de 11h à mon réveil, donc ça, ça le met automatiquement.",11,0.004464285714285714
-itw3,99,44,"Comme ça, je reçois pas des...",6,0.004464285714285714
-itw3,100,44,des dingues qui me...,4,0.004464285714285714
-itw3,101,44,"Oui, moi, je peux pas.",5,0.004464285714285714
-itw3,102,44,Scared que quelqu'un m'appelle et que... Je sais pas.,9,0.004464285714285714
-itw3,103,44,"Du coup, je peux recevoir les appels, mais je reçois pas les notifications.",13,0.004464285714285714
-itw3,104,44,"Et des fois, quand j'ai des groupes qui sont trop actifs avec des gens qui parlent, ça va me déconcentrer, parce que quand je reçois une notification, par contre, systématiquement, je regarde mon téléphone.",34,0.004464285714285714
-itw3,105,44,Juste pour le lire.,4,0.004464285714285714
-itw3,106,44,Sinon je vais juste penser au fait que j'ai une notification.,11,0.004464285714285714
-itw3,107,44,Je sais que j'ai une notification.,6,0.004464285714285714
-itw3,108,44,"Quand c'est des trucs où il y a vraiment trop de notifs d'un coup, je vais désactiver les notifications de l'appli.",21,0.004464285714285714
-itw3,109,44,"Parce que je sais qu'il est en train d'en avoir, mais je le vois pas, donc c'est pas en train d'ouvrir une new case dans mon cerveau.",27,0.004464285714285714
-itw3,110,46,"Pour le truc timer d'Instagram, tu mets une certaine quantité, une limite de temps sur toutes les apps que tu veux pas utiliser.",23,0.004464285714285714
-itw3,111,46,Tu peux choisir celles qui vont couper.,7,0.004464285714285714
-itw3,112,46,"Et après, si t'as... Moi, je l'avais mis à une heure.",11,0.004464285714285714
-itw3,113,46,"Et si t'as accumulé une heure sur toutes les applis que t'as mises interdites, ça te coupe l'accès à l'app totalement.",21,0.004464285714285714
-itw3,114,48,"Bah j'aurais bien aimé, c'est pour ça que j'avais pas le mot de passe.",14,0.004464285714285714
-itw3,115,48,Comme ça je pouvais physiquement pas.,6,0.004464285714285714
-itw3,116,48,"Et parce qu'au début c'était dur de transition entre la fin de, tu vois genre, les vacances de la terminale où t'es là à parler avec tous tes potes et passer du temps sur ton téléphone, après à la prépa où vraiment tu sais qu'il faut pas que tu le fasses mais t'as un petit peu envie de passer un petit moment sur ton tel.",65,0.004464285714285714
-itw3,117,48,Donc j'avais ça et après il y a eu la transition où au bout d'un moment c'était tellement la merde que de toute façon mon téléphone j'y touchais plus et j'atteignais même pas la limite.,35,0.004464285714285714
-itw3,118,48,parce que juste il n'y avait plus le time de ça.,11,0.004464285714285714
-itw3,119,48,"Mais il y avait quand même besoin d'une petite adaptation et que quelqu'un me dise non, pas de telle, c'est fini Instagram pour aujourd'hui.",23,0.004464285714285714
-itw3,120,48,"Mais je sais très bien que je n'ai aucune self-info et que si j'avais, enfin tu vois si c'était un truc où il suffisait de me dire ah bah oui j'augmente le temps, je l'aurais fait.",37,0.004464285714285714
-itw3,121,50,Je crois que ça m'arrivait.,5,0.004464285714285714
-itw3,122,50,Parce que j'avais tellement rien à faire,7,0.004464285714285714
-itw3,123,50,", des moments où t'es aux toilettes et t'as juste envie d'être sur ton tel, tu peux pas scroll, t'as rien à faire.",22,0.004464285714285714
-itw3,124,50,Je finissais sur les YouTube Shorts.,6,0.004464285714285714
-itw3,125,52,"Oui, ou quand tu commences à scroll YouTube Shorts, tu te poses un peu des questions.",16,0.004464285714285714
-itw3,126,54,"En vrai, je pense que oui, ça m'a aidée.",9,0.004464285714285714
-itw3,127,56,C'était vraiment le tel.,4,0.004464285714285714
-itw3,128,56,"Après il y a des jours où t'es pas concentrée, il y a rien que tu puisses y faire.",19,0.004464285714285714
-itw3,129,56,Faut juste aller se coucher ou aller courir ou faire du sport ou je sais pas quoi.,17,0.004464285714285714
-itw3,130,56,Moi je sais que mon focus fluctue de fou et et je vais juste sentir qu'il y a des jours je vais commencer une tâche sur mon ordi et je vais passer immédiatement à lire un mail et plus savoir pourquoi je suis en train de faire les mails et me dire ah oui j'étais en train de faire ce truc et là c'est pas la cause du téléphone qui est en train de me distraire c'est juste je suis distraite aujourd'hui c'est un fait.,84,0.004464285714285714
-itw3,131,57,Et du coup à l'époque c’,5,0.004464285714285714
-itw3,132,57,était quand même une grosse aide à la productivité quoi.,10,0.004464285714285714
-itw3,133,57,"Et du coup quand je suis vraiment ok là c'est la merde, je suis pas productive, faut que je fasse quelque chose, je mets un timer parce que je sais que ça marchait à l'époque.",35,0.004464285714285714
-itw3,134,59,"J'ai pas le souvenir que le trauma de la prépa soit limité à ça, tu vois.",16,0.004464285714285714
-itw3,135,61,"Non, parce que je laissais les applications de messages ouverts, donc... Enfin, tu vois, pour parler à toi, [PRÉNOM_11], pour l'école.",21,0.004464285714285714
-itw3,136,61,Et du coup j'avais quand même pas l'impression d'être genre seule et enfermée sans antenne.,15,0.004464285714285714
-itw3,137,61,J'étais juste enfermée sans les trucs de douleur.,8,0.004464285714285714
-itw3,138,63,Oui un peu peut-être mais non enfin j'ai pas le...,9,0.004464285714285714
-itw3,139,67,"c'est la difficulté, le manque de sommeil.",7,0.004464285714285714
-itw3,140,69,Le manque de temps.,4,0.004464285714285714
-itw3,141,71,"Oui, et de foirer une colle.",6,0.004464285714285714
-itw3,142,71,"Parce qu'en vrai, la colle ça servait vraiment à rien et je passais la majeure partie de mon temps à travailler pour ça et... Bah ça servait pas à rien mais...",31,0.004464285714285714
-itw3,143,71,Oui mais ça rentrait pas tant que ça dans la moyenne par rapport au reste.,15,0.004464285714285714
-itw3,144,71,Ca prenait beaucoup de temps qui empêchait de faire les autres trucs.,12,0.004464285714285714
-itw3,145,71,Et pareil pour le DM.,5,0.004464285714285714
-itw3,146,71,Alors qu'il aurait fallu que je me concentre sur OK.,10,0.004464285714285714
-itw3,147,71,DS de la semaine en SI par exemple.,8,0.004464285714285714
-itw3,148,71,Et tant pis pour la colle de la semaine en maths.,11,0.004464285714285714
-itw3,149,71,C'est OK d'en foirer une.,5,0.004464285714285714
-itw3,150,71,Et moi c'était pas OK d'en foirer une.,8,0.004464285714285714
-itw3,151,73,"Après on va dire que comme je vois mon temps d'écran Ça revient un petit peu au même, genre je sais que quand je suis...",25,0.004464285714285714
-itw3,152,73,"Si je vois qu'il y a une semaine je suis en baisse par rapport à la semaine d'avant, parce que tu sais ils te mettent genre, ah tu as 20% de ton écran de moins par rapport à la semaine dernière, je suis un peu proud.",46,0.004464285714285714
-itw3,153,73,cette semaine j'ai pas beaucoup utilisé mon tel.,8,0.004464285714285714
-itw3,154,73,Après il y a l'inverse genre tout d'un coup il y a 20% de plus je suis là peut-être j'ai déconné un peu.,22,0.004464285714285714
-itw3,155,75,"Mais après, je différencie le temps d'écran, par exemple, à jouer à la Switch",14,0.004464285714285714
-itw3,156,77,"Oui, par rapport à TikTok.",5,0.004464285714285714
-itw3,157,77,"C'est juste, ça te détruit les neurones.",7,0.004464285714285714
-itw3,158,77,"Et de jouer à un jeu vidéo, c'est pas mauvais pour le cerveau.",13,0.004464285714285714
-itw3,159,77,"Moi, je suis juste en train de me dire, si je passe trop longtemps, de me dire, oula, je vais devenir bête.",22,0.004464285714285714
-itw3,160,77,"Genre, ça va m'abrutir.",4,0.004464285714285714
-itw3,161,77,"Donc voilà, c'est plus une peur de...",7,0.004464285714285714
-itw3,162,77,Est-ce que c'est vraiment en train de me supprimer des neurones ou pas?,13,0.004464285714285714
-itw3,163,77,"Et aussi je pense qu'il y a un petit peu de l'obsession par un truc, parce qu'une fois que j'ai eu ma Kindle...",23,0.004464285714285714
-itw3,164,77,"téléphone disparu, genre je lisais, je pouvais lire un livre par jour parce que oui parce que juste tu vois je commençais un truc et je devenais obsédée par le livre et du coup fallait que je le finisse et en plus c'est un petit peu le format d'un téléphone tu vois c'est un peu marrant mais oui je pense si je suis très occupée dans un truc je suis toujours un peu too much sur un truc en particulier du coup si tu remplaces le téléphone et l'obsession par un autre truc Je me sens pas coupable de mon temps d'écran parce que j'ai conscience que ça me rend un peu heureuse.",113,0.004464285714285714
-itw3,165,77,Il va y avoir une soirée où je vais passer une heure et je vais avoir un feed exceptionnel qui va me faire vraiment très rire.,26,0.004464285714285714
-itw3,166,77,"Et après ça, je vais me dire que c'était un bon scroll, ça m'a rendue un peu heureuse quand même.",20,0.004464285714285714
-itw3,167,81,"Je regarde pas les news, la seule source d'information que j'ai, que ce soit sur les manifs ou quoi, c'est via les réseaux sociaux.",24,0.004464285714285714
-itw3,168,81,Il y a quand même un aspect qui est utile.,10,0.004464285714285714
-itw3,169,83,"Je ne sais pas, mais du coup, moi c'était la distanciation physique.",12,0.004464285714285714
-itw3,170,85,Je regardais toujours l'heure.,4,0.004464285714285714
-itw3,171,85,"Et du coup, si je voyais une autre fille, j'allais y répondre et ça allait me distinguer.",17,0.004464285714285714
-itw3,172,85,"Alors que s' il était loin, je ne le faisais pas.",11,0.004464285714285714
-itw3,173,87,"Moi aussi, mais tu vois quand même après un petit moment.",11,0.004464285714285714
-itw3,174,91,"Oui, j'ai remarqué, mais ça, c'est vraiment lié à la concentration plus qu'à l'usage des réseaux sociaux.",17,0.004464285714285714
-itw3,175,91,"Mais si je fais du sport et que je travaille moins de temps mais je vais quand même être plus efficace, plus concentrée, que quand je fais des sessions de révision, c'est la merde, je travaille 12 heures aujourd'hui, t'apprends rien, tu te sens encore plus comme une merde, donc t'as besoin de mettre Forest pour te forcer à te concentrer, alors que juste ton cerveau, il est pas capable de prendre une telle quantité de...",75,0.004464285714285714
-itw3,176,91,"Du coup, forcément, t'es déconcentré, donc tu prends un petit peu ton téléphone, ou bien juste t'apprend rien, et tu te dis, ah ouais, c'est parce que je suis pas concentrée, il faut que je mette Forest, et au final, c'est pas ça le problème.",45,0.004464285714285714
-itw3,177,91,"C'est que t'étais pas organisée, que t'as pas commencé plus tôt et que t'en demandes trop à ton cerveau d'un coup.",21,0.004464285714285714
-itw3,178,93,Bah quand je suis ici en télétravail,7,0.004464285714285714
-itw3,179,93,"Après, quand c'était au lycée, et du coup, enfin, qu'il y avait ma mère et tout, je travaillais chez moi.",20,0.004464285714285714
-itw3,180,95,Oui mais les deux c'est pas ouf mais les BU ou quoi je suis trop distractée par d'autres trucs.,19,0.004464285714285714
-itw3,181,95,Quand je suis dans un nouvel environnement et du coup je vais être un peu hyper aware des trucs qui se passent.,22,0.004464285714285714
-itw3,182,95,Après si c'est pour travailler en groupe là ça peut vraiment m'aider.,12,0.004464285714285714
-itw3,183,95,où t'es avec d'autres gens et du coup tu t'aides à comprendre.,12,0.004464285714285714
-itw3,184,95,"Mais après cette séance en groupe et dehors, il me faut être chez moi un temps et être en focus sur mon bureau.",23,0.004464285714285714
-itw3,185,95,"Ça compte, je pense, dans les règles, les autres trucs qu'on a mis en place.",15,0.004464285714285714
-itw3,186,95,"Si t'arrives pas à te motiver, tu te prends un appel avec quelqu'un qui te surveille.",16,0.004464285714285714
-itw3,187,95,"Et même parce que du coup, tu vois, il y a un truc sur mon téléphone qui est en train de se passer donc j'ai pas besoin d'être dessus.",29,0.004464285714285714
-itw3,188,95,"Déjà, something going on.",4,0.004464285714285714
-itw3,189,95,Et puis tu peux parler.,5,0.004464285714285714
-itw3,190,95,"Surtout que si tu révises et que t'es complètement seule, c'est aussi un moyen d'avoir un peu de vie humaine.",20,0.004464285714285714
-itw3,191,97,Mais oui après je pensais juste que souvent quand c'était trop la merde je me disais ah mais en plus si là je vais à la BU le temps que j'y aille je vais perdre des heures de révision et du coup...,42,0.004464285714285714
-itw3,192,99,Et au final je pense que ça n'a pas si bien marché que ça.,14,0.004464285714285714
-itw3,193,99,Je pense que j'aurais peut-être mieux réussi à moins travailler mais j'aurais mieux dormir et avoir un lifestyle plus réglé.,19,0.004464285714285714
-itw3,194,101,parce que je faisais rien.,5,0.004464285714285714
-itw3,195,101,"Oups, aucun hobby, aucune activité en dehors du travail.",9,0.004464285714285714
-itw3,196,103,Faire à manger ou faire les courses.,7,0.004464285714285714
-itw3,197,107,", je passais vraiment un peu ma journée sur l'ordi quoi.",10,0.004464285714285714
-itw3,198,109,Mais j'avais pas un contrôle parental.,6,0.004464285714285714
-itw3,199,111,"Oui, constamment plugged in.",4,0.004464285714285714
-itw3,200,113,"Et puis elle regarde tout Netflix sur son téléphone, genre elle fait tout sur son tel, que ce soit ses mails, donc le travail, le divertissement, le scrolling.",28,0.004464285714285714
-itw3,201,113,"Et genre quand on était au [PAYS], aussi elle a ce concept, elle reçoit une notification, il faut qu'elle réponde dans l'instant à la personne.",25,0.004464285714285714
-itw3,202,113,"Même si on est en train de lui parler, elle reçoit une notification, il faut répondre à la personne instantanément.",20,0.004464285714285714
-itw3,203,113,Elle peut pas laisser un message attendre 3 secondes.,9,0.004464285714285714
-itw3,204,113,"Parce qu'elle se dit, bah la personne, faut qu'elle ait une réponse.",12,0.004464285714285714
-itw3,205,113,"Elle comprend pas trop, je pense, elle a pas ce concept de ok, c'est pas parce qu'elle a personne à envoyer un message que t'es obligée de répondre dans l'instant et pas attendre une heure.",35,0.004464285714285714
-itw3,206,113,"Et du coup, elle va souvent être sur son téléphone pendant qu'on est en train de lui parler.",18,0.004464285714285714
-itw3,207,113,"Ou être en train de trier les photos, on est en train de faire un truc, elle va trier les photos.",21,0.004464285714285714
-itw3,208,113,Ah mais parce qu'il faut que j'envoie à [PRÉNOM_12].,9,0.004464285714285714
-itw3,209,113,Parce qu'elle m'a demandé comment était le [PAYS] et qu'il faut que je le fasse maintenant.,16,0.004464285714285714
-itw3,210,113,Ça peut pas attendre...,4,0.004464285714285714
-itw3,211,113,"Oui, je pense qu'elle a un high screen time, ma mère.",11,0.004464285714285714
-itw3,212,113,"Mais elle apprend le coréen avec, donc...",7,0.004464285714285714
-itw3,213,115,Jamais parlé de ça je pense avec... A part,9,0.004464285714285714
-itw3,214,115,"[PRÉNOM_9] qui lui, bon en plus son téléphone il était nul, genre il pouvait rien faire avec, mais genre lui il est vraiment dans le concept de la vie est trop courte et le travail ça prend trop de temps sur mes activités, sur toutes les activités que je veux faire dans ma vie, notamment apprendre le japonais, apprendre le chinois, apprendre je ne sais pas quelle autre langue, faire du piano, faire du dessin, regarder des films.",78,0.004464285714285714
-itw3,215,115,Il est trop dans l'optimisation parce qu'il veut faire trop de trucs et lui c'est mais il y a trop de trucs à faire dans la vie et le travail me prend trop de temps mais du coup s'il fait du téléphone ça va immédiatement être genre il va rester 20 minutes dessus immédiatement ça va être culpabilisation intense de j'ai perdu 20 minutes de ma vie et de hobby que j'aurais pu faire et de compétences que j'aurais pu développer.,81,0.004464285714285714
-itw3,216,115,"Est-ce que du coup si je passe très longtemps sur mon téléphone à rien foutre sur le canapé au bout d'un moment il va me dire ça suffit le brain rotting, c'est pas bon pour toi, il faut qu'on fasse un truc.",42,0.004464285714285714
-itw3,217,115,Ce qui est pas trop mal non?,7,0.004464285714285714
-itw3,218,115,"C'est juste vraiment c'est pas bien, faut qu'on arrête tous les deux.",12,0.004464285714285714
-itw3,219,116,", je vois que maintenant qu'il est pas là, je passe beaucoup plus de temps sur mon téléphone.",17,0.004464285714285714
-itw3,220,116,"Puisque d'un côté, quand je vais le faire, quand il est là, je vais être un peu là, genre je sais que c'est pas bien, et qu'il va se dire que je passe trop de temps sur mon téléphone, je suis pas fou.",43,0.004464285714285714
-itw3,221,117,En fait il faudrait que juste que ce soit la fin de l'existence des applications de sorte de vidéos et puis c'est tout.,23,0.004464285714285714
-itw3,222,117,"Genre ça existait pas avant, on s'en sortait très bien et on était sur?",14,0.004464285714285714
-itw3,223,117,nos téléphones et j'avais plus tendance à regarder des vraies vidéos plus longues genre sur YouTube ou des posts Instagram avec des trucs mais c'était pas autant du dopamine maxime quoi.,31,0.004464285714285714
+itw3,0,3,Première chose que je fais le matin probablement… Ouvrir une application sur mon téléphone et scroll pendant au moins dix minutes.,21,0.004484304932735426
+itw3,1,3,"Et pareil le soir, je pense TikTok ou Insta.",9,0.004484304932735426
+itw3,2,3,Ou WhatsApp si j'ai un message.,6,0.004484304932735426
+itw3,3,5,"En vrai oui, je pense c’est un petit peu automatique et compulsif comme tu dis, mais j'ai déjà fait l'expérience de si je suis occupée et que je fais vraiment un truc qui me plaît, je pense pas à mon tel.",41,0.004484304932735426
+itw3,4,5,"Par contre si je fous rien, le premier réflexe c’est genre, maintenant que je suis alone, je vais",18,0.004484304932735426
+itw3,5,5,"à aller sur mon téléphone parce que ça me fait de l'occupation, tu vois",14,0.004484304932735426
+itw3,6,5,"quand [PRÉNOM_9] est là ou que je sais pas, qu'on va aller au cinéma ou qu'on va faire une activité, je vais pas du tout ressentir le besoin d’utiliser mon téléphone...",31,0.004484304932735426
+itw3,7,5,"Et au [PAYS], je passais genre trois minutes par jour sur mon téléphone parce que juste j'étais occupée à autre chose.",21,0.004484304932735426
+itw3,8,5,Donc je pense pas être addict parce que je ne ressens pas le manque si je l'utilise pas.,18,0.004484304932735426
+itw3,9,5,Et j'ai pas besoin de me forcer à pas l'utiliser.,10,0.004484304932735426
+itw3,10,5,"Mais par contre si je ne fais vraiment rien de la journée et que j'ai pas d'activité de prévue, je peux passer plusieurs heures dessus.",25,0.004484304932735426
+itw3,11,7,"Non, au bout d’un moment je vais me dire, oula j'ai un peu perdu ma journée.",16,0.004484304932735426
+itw3,12,9,"En moyenne, c'est 3 heures.",5,0.004484304932735426
+itw3,13,9,"Mais je pense que ça va dépendre de... ça dépend vraiment des semaines, parce que si j'appelle quelqu'un en FaceTime et que ça compte comme... Pour moi, FaceTime, c'est pas temps d'écran, tu vois.",34,0.004484304932735426
+itw3,14,9,"Parce que quand c'est juste vraiment communiquer avec la famille, pour moi, temps d'écran, c'est vraiment le inutile scroll de trucs nuls.",22,0.004484304932735426
+itw3,15,9,"Toutes les semaines j'ai les rapports et je sais que c'est à peu près 3h40, genre c'est 4 heures quoi, everyday.",20,0.004484304932735426
+itw3,16,9,Et essentiellement dans le bus.,5,0.004484304932735426
+itw3,17,11,Oui parce que je le regarde pas mais tu sais j'ai le truc à la fin de la semaine qui me dit mon temps d’écran est de…,27,0.004484304932735426
+itw3,18,15,Je pense que je suis à peu près dans la norme.,11,0.004484304932735426
+itw3,19,15,Dans les étudiants moyens.,4,0.004484304932735426
+itw3,20,15,Peut-être voir moins.,4,0.004484304932735426
+itw3,21,15,Parce que je le fais vraiment que,7,0.004484304932735426
+itw3,22,19,Je l'ai utilisé en prépa.,5,0.004484304932735426
+itw3,23,19,"pour avoir une limite d'une heure de temps d'écran par jour ce qui est vraiment très très peu parce que le temps d'écran je crois quand même quand tu regardes une notification et que juste ton téléphone est allumé il le compte donc c'était vraiment très peu et j'avais même demandé à quelqu'un d'avoir le mot de passe parce qu'après tu peux déverrouiller genre tu as la fin de ton temps d'écran Et une fois que t'as dépassé le temps d'écran, tu peux l'enlever en mettant un mot de passe.",90,0.004484304932735426
+itw3,24,19,"Et moi j'avais demandé à ce qu’on choisisse le mot de passe pour moi, comme ça je peux pas le mettre tu vois.",23,0.004484304932735426
+itw3,25,19,Et il y en a qui ont carrément des devices où tu mets ton téléphone dedans et ça le bloque.,20,0.004484304932735426
+itw3,26,21,C'est un peu too much aussi.,6,0.004484304932735426
+itw3,27,21,Mais la restriction je l'avais mis que sur... je l'avais pas mis sur messenger ou des trucs justement pour parler parce qu'il y a quand même besoin d'interagir que ce soit pour les cours ou d'autres trucs.,37,0.004484304932735426
+itw3,28,21,C'était vraiment Insta et ce genre de...,7,0.004484304932735426
+itw3,29,21,Et là pareil je pense que c'était pas de l'addiction mais c'était vraiment du dopamine easy.,16,0.004484304932735426
+itw3,30,21,qui fait du bien dans le stress de la prépa.,10,0.004484304932735426
+itw3,31,21,"Et du coup, quand je commençais à être sur Insta ou sur TikTok, je me sentais mieux.",17,0.004484304932735426
+itw3,32,21,"Et si j'avais pas un truc pour m'arrêter, j'allais continuer 10 minutes de plus et juste pas pouvoir… Mais après c'était quand même... J'avais pas mis parce que c'était outrageous mais juste parce que la quantité de travail qu'on devait donner en prépa déjà que de base je me couchais à 2h du mat, je pouvais pas me permettre d'avoir 30 minutes, rien que 30 minutes de regarder un truc...",69,0.004484304932735426
+itw3,33,21,"Je parlais même plus à mes potes sur snap ni quoi que ce soit, je ne répondais plus à personne.",20,0.004484304932735426
+itw3,34,21,Ensuite ça j'ai vite arrêté... Ça rend fou un peu.,10,0.004484304932735426
+itw3,35,21,"C'était vraiment juste pour prépa, truc extrême.",7,0.004484304932735426
+itw3,36,21,"Et après pendant Forest, ça je l'ai mis oui pour la révision.",12,0.004484304932735426
+itw3,37,21,Forest et un autre truc de Pomodoro.,7,0.004484304932735426
+itw3,38,21,"Et là, c'était plus pour contrôler combien j'avais vraiment travaillé. Plus que de pas utiliser mon téléphone.",17,0.004484304932735426
+itw3,39,21,"Quand on était en appel, quand on travaillait ensemble ou des trucs comme ça...",14,0.004484304932735426
+itw3,40,21,"Enfin, j'avais pas besoin d'avoir un autre truc sur mon téléphone qui m'empêche de le toucher.",16,0.004484304932735426
+itw3,41,21,"En général, il était plus loin et j'avais juste vraiment besoin d'être sûre de combien, à la suite, je suis en train de travailler.",24,0.004484304932735426
+itw3,42,21,Forest c’est juste pour traquer le temps.,7,0.004484304932735426
+itw3,43,21,"Parce que sinon si je suis toute seule chez moi je vais avoir tendance à juste, même si c'est pour 3 minutes, de prendre mon téléphone et de regarder un truc.",31,0.004484304932735426
+itw3,44,21,"Mais du coup chez toi tu mettais... Je mettais le Pomodoro, je mettais mon téléphone un peu plus loin.",19,0.004484304932735426
+itw3,45,21,Comme ça je voyais le temps qui passait mais après je pouvais...,12,0.004484304932735426
+itw3,46,21,si je voyais qu'il y avait...,6,0.004484304932735426
+itw3,47,21,"je m'étais pour 25 minutes et qu'après je passais un petit peu de temps sur mon tel et je reviens sur le truc et je vois qu'il en reste trois, je sais que j'ai perdu 25 minutes et je me rendais vraiment compte de...",44,0.004484304932735426
+itw3,48,21,ok je viens de perdre super bêtement du temps de révision.,11,0.004484304932735426
+itw3,49,23,c'est outside the scope of mes...,6,0.004484304932735426
+itw3,50,23,"Genre depuis que j'étais petite, un peu addiction à l'ordi ou au truc en ligne je crois.",17,0.004484304932735426
+itw3,51,23,Donc je pense que ça ma mère a fait des...,10,0.004484304932735426
+itw3,52,23,Genre c'est fini l'ordinateur pour aujourd'hui.,5,0.004484304932735426
+itw3,53,23,Mais il n'y a pas trop eu de...,8,0.004484304932735426
+itw3,54,23,Ah confiscation de téléphone parce que t'es trop...,8,0.004484304932735426
+itw3,55,23,Enfin genre juste mon téléphone pendant des années c'était pour parler à mes potes.,14,0.004484304932735426
+itw3,56,23,Le doom scrolling c'est un truc qui est assez récent quand même.,12,0.004484304932735426
+itw3,57,23,et qui a possiblement atteint...,5,0.004484304932735426
+itw3,58,23,"Tu devrais demander à [PRÉNOM_10], qui a un problème...",9,0.004484304932735426
+itw3,59,23,"Pour lui c'est de l'ADHD, et moi je pense que c'est juste du boing foiré.",15,0.004484304932735426
+itw3,60,23,"Mais pendant les cours, il fallait qu'il joue à...",9,0.004484304932735426
+itw3,61,29,"Maintenant, il n'y a plus rien qui me force à...",10,0.004484304932735426
+itw3,62,29,"Mais après… Non, parce qu'il n'y a plus le même enjeu.",11,0.004484304932735426
+itw3,63,29,"En fait... Encore, oversharing.",4,0.004484304932735426
+itw3,64,29,Je pense que c'est très linked to my anxiety.,9,0.004484304932735426
+itw3,65,29,"Oui, mais genre j'avais peur de commencer à travailler.",9,0.004484304932735426
+itw3,66,29,"parce que je savais que j'allais avoir beaucoup de trucs à faire et que ça allait m'angoisser parce que je vois toute l'étendue des choses que j'ai à faire, ça va me faire penser à mon examen, ça va me faire penser au fait qu'il faut que je réussisse ce TD, et du coup un peu panique, et du coup j'étais toujours dans une situation de panique et c'était un peu pour ça que j'arrivais pas à me focus, tu vois.",81,0.004484304932735426
+itw3,67,29,"Et du coup fallait qu'un peu je me calme, que j'ai un truc qui... ok, mon téléphone est loin, je vois le temps, j'ai plein de temps pour le faire.",30,0.004484304932735426
+itw3,68,29,"Maintenant, comme je suis plus dans un day-to-day panique de travailler ou de... tu vois, c'est plus le tour...",21,0.004484304932735426
+itw3,69,31,"Non, parce que juste... j'ai pas un exam final actuellement, donc juste je travaille.",14,0.004484304932735426
+itw3,70,31,"dans un but qui est lointain, qui m'affecte pas tout de suite, qui m'angoisse pas et du coup bah j'avance normalement sans avoir un peu une épée de Damoclès au dessus de ma tête genre tu as un examen dans un mois si tu comprends pas ton truc maintenant t'es dans la merde.",53,0.004484304932735426
+itw3,71,31,Des fois moi je mets une timer sur mon téléphone.,10,0.004484304932735426
+itw3,72,31,Genre quand je vois que là je suis vraiment un peu...,11,0.004484304932735426
+itw3,73,31,"Enfin y a des jours où je suis pas du tout focus, moi ça dépend.",15,0.004484304932735426
+itw3,74,31,Ou je me dis là sur ce sujet je vais vraiment me travailler une heure et je vais me focus une heure et après j'irai prendre un café et je prendrai une pause.,33,0.004484304932735426
+itw3,75,31,Mais vraiment pour juste me focus un peu.,8,0.004484304932735426
+itw3,76,33,Mais Forest on l’avait téléchargé plus longtemps après je crois.,10,0.004484304932735426
+itw3,77,33,Toi tu devais être en prépa moi je l'étais plus.,10,0.004484304932735426
+itw3,78,33,Forest t'avais un peu l'impression de ton arbre il meurt si tu pars.,13,0.004484304932735426
+itw3,79,33,Donc là vraiment tu touches pas à ton téléphone.,9,0.004484304932735426
+itw3,80,33,Il y a aussi l'impression de pas prendre le téléphone.,10,0.004484304932735426
+itw3,81,33,Ça c'est sûr que je prenais mon tel pour faire des merdes.,12,0.004484304932735426
+itw3,82,33,"C'était pas forcément pendant très longtemps, mais j'étais quand même distraite par...",12,0.004484304932735426
+itw3,83,33,"Genre si je recevais une notification, ça allait me distraire.",10,0.004484304932735426
+itw3,84,35,"Oui, mais il y avait ce truc de culpabilisation, si pendant le temps que je m'étais mis de travail, je sortais du truc, je savais que je n'avais pas vraiment travaillé ça.",32,0.004484304932735426
+itw3,85,35,"Mais après, le attention span, il était court, genre...",9,0.004484304932735426
+itw3,86,35,"Et à la fin des 20 minutes, j'avais besoin d'utiliser mon téléphone pour décompresser.",14,0.004484304932735426
+itw3,87,41,"Là il n'y a plus rien qui m'interdit de passer 5 heures sur mon téléphone le week-end, à part ma propre dignité.",23,0.004484304932735426
+itw3,88,41,"Peut-être que si ça devient vraiment out of hand, tu vois, et que je me rends compte qu'il y a un jour, j'ai passé 11 heures sur mon téléphone, je vais mettre en place un truc de self-timer.",40,0.004484304932735426
+itw3,89,41,"Mais globalement, j'ai suffisamment d'activités qui sont organisées pour avoir une vie et des activités à côté où je me dis pas, je suis en train de foutre ma vie en l'air parce que je passe absolument tout mon temps sur mon téléphone.",43,0.004484304932735426
+itw3,90,41,"Le problème, c'est avant tout les shorts réels, les trucs qui vraiment sont inutiles.",14,0.004484304932735426
+itw3,91,43,"Oui, je... Je mettais jamais un truc trop long parce que je savais que c'était irréaliste de dépasser un certain moment, tu vois.",23,0.004484304932735426
+itw3,92,43,"Genre une heure c'est déjà trop, je pense.",8,0.004484304932735426
+itw3,93,43,C'est 30 minutes max.,4,0.004484304932735426
+itw3,94,43,"Un peu au pif, oui.",5,0.004484304932735426
+itw3,95,43,"Après, je crois que 30 minutes, c'est le temps de concentration moyenne sur une tâche d'un cerveau ou je sais plus quoi.",22,0.004484304932735426
+itw3,96,43,"Parce que tous les trucs de Pomodoro, c'est toujours 25 à coups 30 minutes.",14,0.004484304932735426
+itw3,97,44,Le do not disturb est automatique pour la nuit.,9,0.004484304932735426
+itw3,98,44,"genre de 11h à mon réveil, donc ça, ça le met automatiquement.",11,0.004484304932735426
+itw3,99,44,"Comme ça, je reçois pas des...",6,0.004484304932735426
+itw3,100,44,des dingues qui me...,4,0.004484304932735426
+itw3,101,44,"Oui, moi, je peux pas.",5,0.004484304932735426
+itw3,102,44,Scared que quelqu'un m'appelle et que... Je sais pas.,9,0.004484304932735426
+itw3,103,44,"Du coup, je peux recevoir les appels, mais je reçois pas les notifications.",13,0.004484304932735426
+itw3,104,44,"Et des fois, quand j'ai des groupes qui sont trop actifs avec des gens qui parlent, ça va me déconcentrer, parce que quand je reçois une notification, par contre, systématiquement, je regarde mon téléphone.",34,0.004484304932735426
+itw3,105,44,Juste pour le lire.,4,0.004484304932735426
+itw3,106,44,Sinon je vais juste penser au fait que j'ai une notification.,11,0.004484304932735426
+itw3,107,44,Je sais que j'ai une notification.,6,0.004484304932735426
+itw3,108,44,"Quand c'est des trucs où il y a vraiment trop de notifs d'un coup, je vais désactiver les notifications de l'appli.",21,0.004484304932735426
+itw3,109,44,"Parce que je sais qu'il est en train d'en avoir, mais je le vois pas, donc c'est pas en train d'ouvrir une new case dans mon cerveau.",27,0.004484304932735426
+itw3,110,46,"Pour le truc timer d'Instagram, tu mets une certaine quantité, une limite de temps sur toutes les apps que tu veux pas utiliser.",23,0.004484304932735426
+itw3,111,46,Tu peux choisir celles qui vont couper.,7,0.004484304932735426
+itw3,112,46,"Et après, si t'as... Moi, je l'avais mis à une heure.",11,0.004484304932735426
+itw3,113,46,"Et si t'as accumulé une heure sur toutes les applis que t'as mises interdites, ça te coupe l'accès à l'app totalement.",21,0.004484304932735426
+itw3,114,48,"Bah j'aurais bien aimé, c'est pour ça que j'avais pas le mot de passe.",14,0.004484304932735426
+itw3,115,48,Comme ça je pouvais physiquement pas.,6,0.004484304932735426
+itw3,116,48,"Et parce qu'au début c'était dur de transition entre la fin de, tu vois genre, les vacances de la terminale où t'es là à parler avec tous tes potes et passer du temps sur ton téléphone, après à la prépa où vraiment tu sais qu'il faut pas que tu le fasses mais t'as un petit peu envie de passer un petit moment sur ton tel.",65,0.004484304932735426
+itw3,117,48,Donc j'avais ça et après il y a eu la transition où au bout d'un moment c'était tellement la merde que de toute façon mon téléphone j'y touchais plus et j'atteignais même pas la limite.,35,0.004484304932735426
+itw3,118,48,parce que juste il n'y avait plus le time de ça.,11,0.004484304932735426
+itw3,119,48,"Mais il y avait quand même besoin d'une petite adaptation et que quelqu'un me dise non, pas de telle, c'est fini Instagram pour aujourd'hui.",23,0.004484304932735426
+itw3,120,48,"Mais je sais très bien que je n'ai aucune self-info et que si j'avais, enfin tu vois si c'était un truc où il suffisait de me dire ah bah oui j'augmente le temps, je l'aurais fait.",37,0.004484304932735426
+itw3,121,50,Je crois que ça m'arrivait.,5,0.004484304932735426
+itw3,122,50,Parce que j'avais tellement rien à faire,7,0.004484304932735426
+itw3,123,50,", des moments où t'es aux toilettes et t'as juste envie d'être sur ton tel, tu peux pas scroll, t'as rien à faire.",22,0.004484304932735426
+itw3,124,50,Je finissais sur les YouTube Shorts.,6,0.004484304932735426
+itw3,125,52,"Oui, ou quand tu commences à scroll YouTube Shorts, tu te poses un peu des questions.",16,0.004484304932735426
+itw3,126,54,"En vrai, je pense que oui, ça m'a aidée.",9,0.004484304932735426
+itw3,127,56,C'était vraiment le tel.,4,0.004484304932735426
+itw3,128,56,"Après il y a des jours où t'es pas concentrée, il y a rien que tu puisses y faire.",19,0.004484304932735426
+itw3,129,56,Faut juste aller se coucher ou aller courir ou faire du sport ou je sais pas quoi.,17,0.004484304932735426
+itw3,130,56,Moi je sais que mon focus fluctue de fou et et je vais juste sentir qu'il y a des jours je vais commencer une tâche sur mon ordi et je vais passer immédiatement à lire un mail et plus savoir pourquoi je suis en train de faire les mails et me dire ah oui j'étais en train de faire ce truc et là c'est pas la cause du téléphone qui est en train de me distraire c'est juste je suis distraite aujourd'hui c'est un fait.,84,0.004484304932735426
+itw3,131,57,Et du coup à l'époque c’,5,0.004484304932735426
+itw3,132,57,était quand même une grosse aide à la productivité quoi.,10,0.004484304932735426
+itw3,133,57,"Et du coup quand je suis vraiment ok là c'est la merde, je suis pas productive, faut que je fasse quelque chose, je mets un timer parce que je sais que ça marchait à l'époque.",35,0.004484304932735426
+itw3,134,59,"J'ai pas le souvenir que le trauma de la prépa soit limité à ça, tu vois.",16,0.004484304932735426
+itw3,135,61,"Non, parce que je laissais les applications de messages ouverts, donc... Enfin, tu vois, pour parler à toi, [PRÉNOM_11], pour l'école.",21,0.004484304932735426
+itw3,136,61,Et du coup j'avais quand même pas l'impression d'être genre seule et enfermée sans antenne.,15,0.004484304932735426
+itw3,137,61,J'étais juste enfermée sans les trucs de douleur.,8,0.004484304932735426
+itw3,138,63,Oui un peu peut-être mais non enfin j'ai pas le...,9,0.004484304932735426
+itw3,139,67,"c'est la difficulté, le manque de sommeil.",7,0.004484304932735426
+itw3,140,69,Le manque de temps.,4,0.004484304932735426
+itw3,141,71,"Oui, et de foirer une colle.",6,0.004484304932735426
+itw3,142,71,"Parce qu'en vrai, la colle ça servait vraiment à rien et je passais la majeure partie de mon temps à travailler pour ça et... Bah ça servait pas à rien mais...",31,0.004484304932735426
+itw3,143,71,Oui mais ça rentrait pas tant que ça dans la moyenne par rapport au reste.,15,0.004484304932735426
+itw3,144,71,Ca prenait beaucoup de temps qui empêchait de faire les autres trucs.,12,0.004484304932735426
+itw3,145,71,Et pareil pour le DM.,5,0.004484304932735426
+itw3,146,71,Alors qu'il aurait fallu que je me concentre sur OK.,10,0.004484304932735426
+itw3,147,71,DS de la semaine en SI par exemple.,8,0.004484304932735426
+itw3,148,71,Et tant pis pour la colle de la semaine en maths.,11,0.004484304932735426
+itw3,149,71,C'est OK d'en foirer une.,5,0.004484304932735426
+itw3,150,71,Et moi c'était pas OK d'en foirer une.,8,0.004484304932735426
+itw3,151,73,"Après on va dire que comme je vois mon temps d'écran Ça revient un petit peu au même, genre je sais que quand je suis...",25,0.004484304932735426
+itw3,152,73,"Si je vois qu'il y a une semaine je suis en baisse par rapport à la semaine d'avant, parce que tu sais ils te mettent genre, ah tu as 20% de ton écran de moins par rapport à la semaine dernière, je suis un peu proud.",46,0.004484304932735426
+itw3,153,73,cette semaine j'ai pas beaucoup utilisé mon tel.,8,0.004484304932735426
+itw3,154,73,Après il y a l'inverse genre tout d'un coup il y a 20% de plus je suis là peut-être j'ai déconné un peu.,22,0.004484304932735426
+itw3,155,75,"Mais après, je différencie le temps d'écran, par exemple, à jouer à la Switch",14,0.004484304932735426
+itw3,156,77,"Oui, par rapport à TikTok.",5,0.004484304932735426
+itw3,157,77,"C'est juste, ça te détruit les neurones.",7,0.004484304932735426
+itw3,158,77,"Et de jouer à un jeu vidéo, c'est pas mauvais pour le cerveau.",13,0.004484304932735426
+itw3,159,77,"Moi, je suis juste en train de me dire, si je passe trop longtemps, de me dire, oula, je vais devenir bête.",22,0.004484304932735426
+itw3,160,77,"Genre, ça va m'abrutir.",4,0.004484304932735426
+itw3,161,77,"Donc voilà, c'est plus une peur de...",7,0.004484304932735426
+itw3,162,77,Est-ce que c'est vraiment en train de me supprimer des neurones ou pas?,13,0.004484304932735426
+itw3,163,77,"Et aussi je pense qu'il y a un petit peu de l'obsession par un truc, parce qu'une fois que j'ai eu ma Kindle...",23,0.004484304932735426
+itw3,164,77,"téléphone disparu, genre je lisais, je pouvais lire un livre par jour parce que oui parce que juste tu vois je commençais un truc et je devenais obsédée par le livre et du coup fallait que je le finisse et en plus c'est un petit peu le format d'un téléphone tu vois c'est un peu marrant mais oui je pense si je suis très occupée dans un truc je suis toujours un peu too much sur un truc en particulier du coup si tu remplaces le téléphone et l'obsession par un autre truc Je me sens pas coupable de mon temps d'écran parce que j'ai conscience que ça me rend un peu heureuse.",113,0.004484304932735426
+itw3,165,77,Il va y avoir une soirée où je vais passer une heure et je vais avoir un feed exceptionnel qui va me faire vraiment très rire.,26,0.004484304932735426
+itw3,166,77,"Et après ça, je vais me dire que c'était un bon scroll, ça m'a rendue un peu heureuse quand même.",20,0.004484304932735426
+itw3,167,81,"Je regarde pas les news, la seule source d'information que j'ai, que ce soit sur les manifs ou quoi, c'est via les réseaux sociaux.",24,0.004484304932735426
+itw3,168,81,Il y a quand même un aspect qui est utile.,10,0.004484304932735426
+itw3,169,83,"Je ne sais pas, mais du coup, moi c'était la distanciation physique.",12,0.004484304932735426
+itw3,170,85,Je regardais toujours l'heure.,4,0.004484304932735426
+itw3,171,85,"Et du coup, si je voyais une autre fille, j'allais y répondre et ça allait me distinguer.",17,0.004484304932735426
+itw3,172,85,"Alors que s' il était loin, je ne le faisais pas.",11,0.004484304932735426
+itw3,173,87,"Moi aussi, mais tu vois quand même après un petit moment.",11,0.004484304932735426
+itw3,174,91,"Oui, j'ai remarqué, mais ça, c'est vraiment lié à la concentration plus qu'à l'usage des réseaux sociaux.",17,0.004484304932735426
+itw3,175,91,"Mais si je fais du sport et que je travaille moins de temps mais je vais quand même être plus efficace, plus concentrée, que quand je fais des sessions de révision, c'est la merde, je travaille 12 heures aujourd'hui, t'apprends rien, tu te sens encore plus comme une merde, donc t'as besoin de mettre Forest pour te forcer à te concentrer, alors que juste ton cerveau, il est pas capable de prendre une telle quantité de...",75,0.004484304932735426
+itw3,176,91,"Du coup, forcément, t'es déconcentré, donc tu prends un petit peu ton téléphone, ou bien juste t'apprend rien, et tu te dis, ah ouais, c'est parce que je suis pas concentrée, il faut que je mette Forest, et au final, c'est pas ça le problème.",45,0.004484304932735426
+itw3,177,91,"C'est que t'étais pas organisée, que t'as pas commencé plus tôt et que t'en demandes trop à ton cerveau d'un coup.",21,0.004484304932735426
+itw3,178,93,Bah quand je suis ici en télétravail,7,0.004484304932735426
+itw3,179,93,"Après, quand c'était au lycée, et du coup, enfin, qu'il y avait ma mère et tout, je travaillais chez moi.",20,0.004484304932735426
+itw3,180,95,Oui mais les deux c'est pas ouf mais les BU ou quoi je suis trop distractée par d'autres trucs.,19,0.004484304932735426
+itw3,181,95,Quand je suis dans un nouvel environnement et du coup je vais être un peu hyper aware des trucs qui se passent.,22,0.004484304932735426
+itw3,182,95,Après si c'est pour travailler en groupe là ça peut vraiment m'aider.,12,0.004484304932735426
+itw3,183,95,où t'es avec d'autres gens et du coup tu t'aides à comprendre.,12,0.004484304932735426
+itw3,184,95,"Mais après cette séance en groupe et dehors, il me faut être chez moi un temps et être en focus sur mon bureau.",23,0.004484304932735426
+itw3,185,95,"Ça compte, je pense, dans les règles, les autres trucs qu'on a mis en place.",15,0.004484304932735426
+itw3,186,95,"Si t'arrives pas à te motiver, tu te prends un appel avec quelqu'un qui te surveille.",16,0.004484304932735426
+itw3,187,95,"Et même parce que du coup, tu vois, il y a un truc sur mon téléphone qui est en train de se passer donc j'ai pas besoin d'être dessus.",29,0.004484304932735426
+itw3,188,95,"Déjà, something going on.",4,0.004484304932735426
+itw3,189,95,Et puis tu peux parler.,5,0.004484304932735426
+itw3,190,95,"Surtout que si tu révises et que t'es complètement seule, c'est aussi un moyen d'avoir un peu de vie humaine.",20,0.004484304932735426
+itw3,191,97,Mais oui après je pensais juste que souvent quand c'était trop la merde je me disais ah mais en plus si là je vais à la BU le temps que j'y aille je vais perdre des heures de révision et du coup...,42,0.004484304932735426
+itw3,192,99,Et au final je pense que ça n'a pas si bien marché que ça.,14,0.004484304932735426
+itw3,193,99,Je pense que j'aurais peut-être mieux réussi à moins travailler mais j'aurais mieux dormir et avoir un lifestyle plus réglé.,19,0.004484304932735426
+itw3,194,101,parce que je faisais rien.,5,0.004484304932735426
+itw3,195,101,"Oups, aucun hobby, aucune activité en dehors du travail.",9,0.004484304932735426
+itw3,196,103,Faire à manger ou faire les courses.,7,0.004484304932735426
+itw3,197,107,", je passais vraiment un peu ma journée sur l'ordi quoi.",10,0.004484304932735426
+itw3,198,109,Mais j'avais pas un contrôle parental.,6,0.004484304932735426
+itw3,199,111,"Oui, constamment plugged in.",4,0.004484304932735426
+itw3,200,113,"Et puis elle regarde tout Netflix sur son téléphone, genre elle fait tout sur son tel, que ce soit ses mails, donc le travail, le divertissement, le scrolling.",28,0.004484304932735426
+itw3,201,113,"Et genre quand on était au [PAYS], aussi elle a ce concept, elle reçoit une notification, il faut qu'elle réponde dans l'instant à la personne.",25,0.004484304932735426
+itw3,202,113,"Même si on est en train de lui parler, elle reçoit une notification, il faut répondre à la personne instantanément.",20,0.004484304932735426
+itw3,203,113,Elle peut pas laisser un message attendre 3 secondes.,9,0.004484304932735426
+itw3,204,113,"Parce qu'elle se dit, bah la personne, faut qu'elle ait une réponse.",12,0.004484304932735426
+itw3,205,113,"Elle comprend pas trop, je pense, elle a pas ce concept de ok, c'est pas parce qu'elle a personne à envoyer un message que t'es obligée de répondre dans l'instant et pas attendre une heure.",35,0.004484304932735426
+itw3,206,113,"Et du coup, elle va souvent être sur son téléphone pendant qu'on est en train de lui parler.",18,0.004484304932735426
+itw3,207,113,"Ou être en train de trier les photos, on est en train de faire un truc, elle va trier les photos.",21,0.004484304932735426
+itw3,208,113,Ah mais parce qu'il faut que j'envoie à [PRÉNOM_12].,9,0.004484304932735426
+itw3,209,113,Parce qu'elle m'a demandé comment était le [PAYS] et qu'il faut que je le fasse maintenant.,16,0.004484304932735426
+itw3,210,113,Ça peut pas attendre...,4,0.004484304932735426
+itw3,211,113,"Oui, je pense qu'elle a un high screen time, ma mère.",11,0.004484304932735426
+itw3,212,113,"Mais elle apprend le coréen avec, donc...",7,0.004484304932735426
+itw3,213,115,"Jamais parlé de ça je pense avec... A part [PRÉNOM_9] qui lui, bon en plus son téléphone il était nul, genre il pouvait rien faire avec, mais genre lui il est vraiment dans le concept de la vie est trop courte et le travail ça prend trop de temps sur mes activités, sur toutes les activités que je veux faire dans ma vie, notamment apprendre le japonais, apprendre le chinois, apprendre je ne sais pas quelle autre langue, faire du piano, faire du dessin, regarder des films.",87,0.004484304932735426
+itw3,214,115,Il est trop dans l'optimisation parce qu'il veut faire trop de trucs et lui c'est mais il y a trop de trucs à faire dans la vie et le travail me prend trop de temps mais du coup s'il fait du téléphone ça va immédiatement être genre il va rester 20 minutes dessus immédiatement ça va être culpabilisation intense de j'ai perdu 20 minutes de ma vie et de hobby que j'aurais pu faire et de compétences que j'aurais pu développer.,81,0.004484304932735426
+itw3,215,115,"Est-ce que du coup si je passe très longtemps sur mon téléphone à rien foutre sur le canapé au bout d'un moment il va me dire ça suffit le brain rotting, c'est pas bon pour toi, il faut qu'on fasse un truc.",42,0.004484304932735426
+itw3,216,115,Ce qui est pas trop mal non?,7,0.004484304932735426
+itw3,217,115,"C'est juste vraiment c'est pas bien, faut qu'on arrête tous les deux.",12,0.004484304932735426
+itw3,218,116,", je vois que maintenant qu'il est pas là, je passe beaucoup plus de temps sur mon téléphone.",17,0.004484304932735426
+itw3,219,116,"Puisque d'un côté, quand je vais le faire, quand il est là, je vais être un peu là, genre je sais que c'est pas bien, et qu'il va se dire que je passe trop de temps sur mon téléphone, je suis pas fou.",43,0.004484304932735426
+itw3,220,117,En fait il faudrait que juste que ce soit la fin de l'existence des applications de sorte de vidéos et puis c'est tout.,23,0.004484304932735426
+itw3,221,117,"Genre ça existait pas avant, on s'en sortait très bien et on était sur?",14,0.004484304932735426
+itw3,222,117,nos téléphones et j'avais plus tendance à regarder des vraies vidéos plus longues genre sur YouTube ou des posts Instagram avec des trucs mais c'était pas autant du dopamine maxime quoi.,31,0.004484304932735426
 itw4,0,1,La première chose c’est regarder si [PRÉNOM_13] m’a envoyé un msg le matin parce qu’elle me manque trop.,18,0.02127659574468085
 itw4,1,1,Le matin je me réveille j’aime pas prendre mon tel au réveil mais j’ai quand même envie de voir si des gens m’ont pas écrit des messages dans la nuit.,30,0.02127659574468085
 itw4,2,1,"Je parle aux gens sur insta parce que j’ai deux téléphones, du coup je me fais un peu happer sur insta, je veux pas scroller sur un téléphone le matin au réveil, c’est une règle d’or.",36,0.02127659574468085
@@ -402,7 +401,7 @@ itw4,3,1,Mais parfois je me fais happer par un post spécifique parfois deux mai
 itw4,4,3,Je parle à des gens et depuis trois quatre mois ça m’arrive un peu plus de scroller plus qu’avant.,19,0.02127659574468085
 itw4,5,3,"Moins ces derniers jours, j’appelle ma copine en visio, ma meilleure amie [PRÉNOM_13] et c’est tout en vrai, parfois youtube mais de temps en temps.",25,0.02127659574468085
 itw4,6,5,"Heu ma relation elle est plutôt torride en fait non sérieusement je dirais que c’est un peu du hate love parce que dès que je me fais happer par insta en fait ca me saoule mais en même temps comme mes tels sont cassés insta c’est le seul moment où je communique avec les gens, du coup je me fais avoir.",61,0.02127659574468085
-itw4,7,5,"Après sinon vu que j’ai le super iphone 16 pro de lydiane qui est très agréable d’utilisation, j’aime bien écouter deezer, envoyer des messages.",24,0.02127659574468085
+itw4,7,5,"Après sinon vu que j’ai le super iphone 16 pro de [PRÉNOM_14] qui est très agréable d’utilisation, j’aime bien écouter deezer, envoyer des messages.",24,0.02127659574468085
 itw4,8,7,"Whatsapp sur l’un mais c’est pas tactile donc chiant de communiquer sur whatsapp et sur l’autre insta et messages mais vu que je suis connectée sur le compte de ma copin, mes messages buggent donc ça me force à utiliser instagram.",41,0.02127659574468085
 itw4,9,9,… moyenne quotidienne deux minutes je pense que y’a un problème?,10,0.02127659574468085
 itw4,10,9,ah non 5h13 par jour c’est le weekly average… ouais ça me semble accurate.,13,0.02127659574468085
