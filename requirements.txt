@@ -1,0 +1,39 @@
+# Python 3.14 — versions tested with the notebooks (December 2026).
+# Install:
+#   python -m venv .venv && source .venv/bin/activate
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu    # CPU build, much lighter than the default one
+#   pip install -r requirements.txt
+#   pip install --no-deps scattertext==0.2.2    # its declared dependencies pin an old scipy that does not build on 3.14
+
+# Notebooks
+jupyter
+ipykernel==7.1.0
+nbconvert==7.17.2
+nbformat==5.11.1
+
+# Data and figures
+numpy==2.5.2
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.10.7
+
+# 01 – Collection
+requests==2.32.5
+beautifulsoup4==4.14.3
+google-play-scraper==1.2.7
+
+# 03 – Sentences, language, boilerplate, TF-IDF
+spacy==3.8.18
+en_core_web_sm @ https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
+fr_core_news_sm @ https://github.com/explosion/spacy-models/releases/download/fr_core_news_sm-3.8.0/fr_core_news_sm-3.8.0-py3-none-any.whl
+scikit-learn==1.9.0
+lingua-language-detector==2.2.0
+datasketch==2.0.0
+
+# 04 – Embeddings (the model BAAI/bge-m3, 2.3 GB, is downloaded on first run)
+torch==2.16.0
+sentence-transformers==6.3.0
+
+# 05 – Exploration: scattertext is installed apart (see above); these are the dependencies it needs at run time
+flashtext==2.7
+statsmodels==0.15.0
