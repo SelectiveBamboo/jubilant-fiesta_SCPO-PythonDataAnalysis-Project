@@ -1,0 +1,34 @@
+corpus,app_key,kind,stores,price,in_app_purchases,ads,business_model,installs,ratings,released,age_years
+dsct,appblock,third_party,play+appstore,0.0,True,False,freemium,11213428.0,262254,2015-11-05 00:00:00,11.1
+dsct,apppause,third_party,play,0.0,True,False,freemium,21682.0,374,2025-05-13 00:00:00,1.6
+dsct,ascent,third_party,play,0.0,True,False,freemium,707768.0,9419,2023-01-31 00:00:00,3.8
+dsct,blocksite,third_party,play,0.0,True,True,freemium,12766736.0,57230,2018-02-27 00:00:00,8.8
+dsct,brick,third_party,appstore,0.0,,,free (IAP unknown),,62086,2023-09-15 07:00:00,3.2
+dsct,detoxlockbloquerapplication,third_party,play,0.0,True,True,freemium,566245.0,10900,2023-04-17 00:00:00,3.6
+dsct,detoxlyia,third_party,play,0.0,True,False,freemium,23408.0,75,2025-02-02 00:00:00,1.8
+dsct,forest,third_party,play+appstore,0.0,True,True,freemium,50122839.0,864206,2014-05-10 07:46:44,12.6
+dsct,freedom,third_party,play+appstore,0.0,True,False,freemium,2039257.0,14611,2018-10-27 06:27:13,8.1
+dsct,jomo,third_party,appstore,0.0,,,free (IAP unknown),,2636,2022-10-16 07:00:00,4.1
+dsct,journey,third_party,play,0.0,True,False,freemium,39679.0,2679,2025-09-26 00:00:00,1.2
+dsct,limit,third_party,appstore,0.0,,,free (IAP unknown),,11,2024-02-25 08:00:00,2.8
+dsct,mindful,third_party,play,0.0,False,False,free,105031.0,878,2024-09-13 00:00:00,2.2
+dsct,mobileless,third_party,play,0.0,True,False,freemium,13763.0,375,2024-07-09 00:00:00,2.4
+dsct,onesec,third_party,play+appstore,0.0,True,False,freemium,2032018.0,70631,2020-09-29 07:00:00,6.2
+dsct,opal,third_party,play+appstore,0.0,True,False,freemium,1028513.0,105729,2020-12-15 08:00:00,6.0
+dsct,refocus,third_party,appstore,0.0,,,free (IAP unknown),,12086,2022-09-22 07:00:00,4.2
+dsct,regain,third_party,play,0.0,True,False,freemium,7428295.0,255804,2023-11-27 00:00:00,3.0
+dsct,scrollr,third_party,appstore,0.0,,,free (IAP unknown),,0,2026-10-04 07:00:00,0.2
+dsct,stayfocused,third_party,play+appstore,0.0,True,True,freemium,6452738.0,178647,2017-08-19 00:00:00,9.3
+dsct,stayfree,third_party,play,0.0,False,False,free,20736102.0,284174,2017-08-25 00:00:00,9.3
+dsct,tempsdecran,third_party,appstore,0.0,,,free (IAP unknown),,46,2023-08-29 07:00:00,3.3
+dsct,yourhour,third_party,play,0.0,True,True,freemium,4560968.0,77087,2018-06-05 00:00:00,8.5
+reference,evernote,reference,play+appstore,0.0,True,True,freemium,379073292.0,1923831,2019-02-12 08:00:00,7.9
+reference,flo,reference,play+appstore,0.0,True,False,freemium,211439635.0,7300325,2015-10-03 22:28:36,11.2
+reference,grammarly,reference,play+appstore,0.0,True,False,freemium,61267507.0,496095,2017-11-02 07:31:19,9.1
+reference,ladder,reference,appstore,0.0,,,free (IAP unknown),,237010,2020-06-23 07:00:00,6.5
+reference,myfitnesspal,reference,play+appstore,0.0,True,True,freemium,137833576.0,5330357,2009-12-08 02:04:45,17.0
+reference,otter,reference,play+appstore,0.0,True,False,freemium,7387811.0,144168,2018-02-16 00:00:00,8.8
+reference,peloton,reference,play+appstore,0.0,True,False,freemium,3863277.0,836287,2014-02-15 00:26:48,12.8
+reference,speechify,reference,play+appstore,0.0,True,False,freemium,14610417.0,840888,2017-03-02 21:01:03,9.8
+reference,strava,reference,play+appstore,0.0,True,False,freemium,140845535.0,1622416,2011-03-24 06:41:32,15.7
+reference,summary,reference,play+appstore,0.0,True,False,freemium,3662986.0,229234,2024-12-19 08:00:00,2.0
