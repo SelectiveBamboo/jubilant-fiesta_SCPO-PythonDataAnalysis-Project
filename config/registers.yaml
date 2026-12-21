@@ -1,0 +1,15 @@
+# Candidate registers of the DSCT marketing (used by notebooks 06 and 07).
+#
+# A register's anchor is the centre of the DSCT marketing sentences that contain at least one of
+# its seed lemmas (each app counts once). Seeds are lemmas as produced by notebook 03 (spaCy
+# en_core_web_sm, lower case). They come from the research plan and the keyness of notebook 05:
+# a choice to discuss and adjust. An app's own brand name (Freedom, Regain, Mindful...) is never
+# counted as a seed in that app's sentences (rule in notebook 06).
+
+productivity: [productivity, productive, focus, study, work, task, efficient, goal, deep, procrastination]
+health & addiction: [addiction, addict, addictive, dopamine, compulsive, health, brain, overuse, mindless,
+                     doomscroll, doomscrolle, hook, hooked]
+wellbeing: [wellbeing, mindful, mindfulness, calm, peace, balance, balanced, mental, stress, anxiety,
+            sleep, relax, present]
+morality: [discipline, willpower, waste, guilt, intentional, responsibility, reclaim, regain, freedom,
+           self, control]

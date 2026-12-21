@@ -1,24 +1,24 @@
-,1,2,3,4,5,6,7,8,9,10
-appblock,appblock (0.11),appblock help (0.08),environment (0.07),wi fi (0.06),wi (0.06),success (0.06),study environment (0.06),success story (0.06),website social (0.06),time management (0.06)
-apppause,app pause (0.11),major (0.10),solo (0.10),website short (0.10),shorts reels (0.09),pause (0.09),host (0.08),host weblate (0.08),old laptop (0.08),samiul (0.08)
-ascent,ascent (0.16),ascent easy (0.09),bookmark (0.09),relationship digital (0.09),procrastination (0.09),feature help (0.08),state (0.08),block schedule (0.08),phone usage (0.07),cold turkey (0.07)
-blocksite,blocksite (0.15),website app (0.10),site app (0.10),block list (0.09),block site (0.09),focused reduce (0.08),habit boost (0.07),increase productivity (0.07),site block (0.07),blocksite productivity (0.07)
-brick,brick (0.19),brick night (0.13),hsa fsa (0.10),fsa (0.10),hsa (0.10),bedroom (0.10),brick brick (0.10),physical (0.09),distraction brick (0.08),brick create (0.08)
-detoxlockbloquerapplication,app overuse (0.16),turkey blocker (0.14),app lock (0.13),overuse (0.13),cold turkey (0.13),cold (0.13),turkey (0.13),dopamine detox (0.12),time distract (0.12),adhd (0.11)
-detoxlyia,detoxly (0.15),reality (0.12),ai (0.12),cortex (0.11),cortex ai (0.11),reality check (0.10),minimalist launcher (0.10),ai pro (0.10),minimalist (0.09),launcher (0.09)
-forest,forest (0.09),tree (0.09),plant (0.09),real tree (0.08),plus (0.07),plant real (0.07),seasonal (0.06),visible (0.06),specie (0.06),forest help (0.06)
-freedom,freedom (0.13),freedom app (0.08),freedom block (0.08),locked (0.07),locked mode (0.07),internet (0.06),phone tablet (0.06),computer (0.06),peace (0.06),tablet (0.06)
-jomo,jomo (0.22),games shopping (0.13),currency (0.11),etc (0.10),shopping (0.09),price (0.09),games (0.09),country (0.09),app website (0.09),time (0.08)
-journey,journeykeep (0.14),brain nourishment (0.12),nourishment (0.12),quest (0.11),quests (0.10),crown (0.10),journeykeep use (0.10),earn crown (0.10),brain (0.08),lose streak (0.08)
-limit,limit pro (0.09),limit block (0.08),category website (0.08),vary country (0.08),app category (0.07),session app (0.07),apple share (0.07),daily goal (0.07),limit anonymous (0.07),anonymous (0.07)
-mindful,disturb (0.07),fully offline (0.07),internet access (0.07),clean (0.07),block internet (0.07),internet (0.06),huge (0.06),good thing (0.06),invincible (0.06),like reels (0.06)
-mobileless,mobile (0.13),app steal (0.12),steal (0.11),minimalist (0.11),time open (0.10),share (0.08),monthly (0.08),decide (0.08),inside (0.08),open (0.07)
-onesec,sec (0.11),intervention (0.06),sec work (0.06),use sec (0.06),university (0.06),max planck (0.06),deep breath (0.06),institute (0.06),planck institute (0.06),sec offer (0.06)
-opal,opal (0.10),opal help (0.08),opal pro (0.08),hsa fsa (0.08),fsa (0.08),hsa (0.08),focus hour (0.07),use opal (0.07),unlocked (0.06),opal day (0.06)
-refocus,unblock (0.14),refocus (0.13),ex (0.12),nfc (0.10),nfc tag (0.10),definitely (0.09),perfect need (0.08),hate (0.08),refocus app (0.08),easy use (0.08)
-regain,regain (0.10),round (0.08),theme (0.08),leaderboard (0.08),strict (0.07),accountable (0.07),student prepare (0.07),channel (0.07),strict blocking (0.07),join (0.07)
-scrollr,scrollr (0.22),workout (0.15),sentence (0.14),level word (0.14),level (0.13),photo (0.12),word (0.11),decide (0.09),count (0.09),unlock long (0.08)
-stayfocused,study timer (0.07),restart (0.07),alarm (0.06),place choose (0.06),pomodoro study (0.06),profile (0.06),restriction (0.06),set stay (0.06),party app (0.06),app cleaner (0.06)
-stayfree,stayfree (0.18),connect device (0.09),tracker blocker (0.09),stayfree screen (0.09),usage history (0.08),game tracker (0.08),user look (0.08),phone user (0.08),stayfree device (0.08),stayfree windows (0.08)
-tempsdecran,firm (0.22),firm mode (0.22),pin (0.17),lock midnight (0.15),gentle mode (0.15),emergency pass (0.15),midnight (0.15),rule (0.15),gentle (0.14),pass (0.12)
-yourhour,yourhour (0.11),reel blocker (0.08),tv (0.07),mindefy (0.07),yourhour help (0.07),float timer (0.06),short video (0.06),float (0.06),reel (0.06),m (0.05)
+,1,2,3,4,5,6,7,8,9,10,name tokens excluded
+appblock,environment (0.07),wi fi (0.06),wi (0.06),success (0.06),study environment (0.06),success story (0.06),website social (0.06),time management (0.06),balanced (0.06),fi (0.06),appblock
+apppause,major (0.10),solo (0.10),website short (0.10),shorts reels (0.09),host (0.08),host weblate (0.08),old laptop (0.08),samiul (0.08),solo developer (0.08),self host (0.08),"app, apppause, pause"
+ascent,bookmark (0.09),relationship digital (0.09),procrastination (0.09),feature help (0.08),state (0.08),block schedule (0.08),phone usage (0.07),cold turkey (0.07),turkey (0.07),cold (0.07),ascent
+blocksite,website app (0.10),site app (0.10),block list (0.09),block site (0.09),focused reduce (0.08),habit boost (0.07),increase productivity (0.07),site block (0.07),smarter (0.07),reduce time (0.07),blocksite
+brick,hsa fsa (0.10),fsa (0.10),hsa (0.10),bedroom (0.10),physical (0.09),physical barrier (0.08),constant (0.08),night (0.08),technology (0.08),saving (0.07),brick
+detoxlockbloquerapplication,app overuse (0.16),turkey blocker (0.14),app lock (0.13),overuse (0.13),cold turkey (0.13),cold (0.13),turkey (0.13),dopamine detox (0.12),time distract (0.12),adhd (0.11),"detoxlock, detoxlockbloquerapplication"
+detoxlyia,reality (0.12),ai (0.12),cortex (0.11),cortex ai (0.11),reality check (0.10),minimalist launcher (0.10),ai pro (0.10),minimalist (0.09),launcher (0.09),trap (0.08),"detoxly, detoxlyia"
+forest,tree (0.09),plant (0.09),real tree (0.08),plus (0.07),plant real (0.07),seasonal (0.06),visible (0.06),specie (0.06),tree specie (0.06),guard (0.06),forest
+freedom,locked (0.07),locked mode (0.07),internet (0.06),phone tablet (0.06),computer (0.06),peace (0.06),tablet (0.06),session device (0.05),perks (0.05),free plan (0.05),freedom
+jomo,games shopping (0.13),currency (0.11),etc (0.10),shopping (0.09),price (0.09),games (0.09),country (0.09),app website (0.09),time (0.08),protect (0.08),jomo
+journey,journeykeep (0.14),brain nourishment (0.12),nourishment (0.12),quest (0.11),quests (0.10),crown (0.10),journeykeep use (0.10),earn crown (0.10),brain (0.08),lose streak (0.08),journey
+limit,category website (0.08),vary country (0.08),app category (0.07),session app (0.07),apple share (0.07),daily goal (0.07),anonymous (0.07),anonymous token (0.07),day year (0.07),app iphone (0.07),limit
+mindful,disturb (0.07),fully offline (0.07),internet access (0.07),clean (0.07),block internet (0.07),internet (0.06),huge (0.06),good thing (0.06),invincible (0.06),like reels (0.06),mindful
+mobileless,app steal (0.12),steal (0.11),minimalist (0.11),time open (0.10),share (0.08),monthly (0.08),decide (0.08),inside (0.08),open (0.07),second (0.07),"less, mobile, mobileless"
+onesec,intervention (0.06),university (0.06),max planck (0.06),deep breath (0.06),institute (0.06),planck institute (0.06),planck (0.06),max (0.06),medium use (0.05),opening (0.05),"one, onesec, sec"
+opal,hsa fsa (0.08),fsa (0.08),hsa (0.08),focus hour (0.07),unlocked (0.06),realize (0.06),qualified customer (0.06),average time (0.06),pro hsa (0.06),score (0.06),opal
+refocus,unblock (0.14),ex (0.12),nfc (0.10),nfc tag (0.10),definitely (0.09),perfect need (0.08),hate (0.08),easy use (0.08),set different (0.08),save screen (0.08),refocus
+regain,round (0.08),theme (0.08),leaderboard (0.08),strict (0.07),accountable (0.07),student prepare (0.07),channel (0.07),strict blocking (0.07),join (0.07),strict mode (0.07),regain
+scrollr,workout (0.15),sentence (0.14),level word (0.14),level (0.13),photo (0.12),word (0.11),decide (0.09),count (0.09),unlock long (0.08),turkish russian (0.08),scrollr
+stayfocused,study timer (0.07),restart (0.07),alarm (0.06),place choose (0.06),pomodoro study (0.06),profile (0.06),restriction (0.06),party app (0.06),app cleaner (0.06),lock screen (0.06),"focused, stay, stayfocused"
+stayfree,connect device (0.09),tracker blocker (0.09),usage history (0.08),game tracker (0.08),user look (0.08),phone user (0.08),tracker (0.08),windows (0.08),computer (0.08),dive (0.07),stayfree
+tempsdecran,firm (0.22),firm mode (0.22),pin (0.17),lock midnight (0.15),gentle mode (0.15),emergency pass (0.15),midnight (0.15),rule (0.15),gentle (0.14),pass (0.12),"limit, screen, tempsdecran, time"
+yourhour,reel blocker (0.08),tv (0.07),mindefy (0.07),float timer (0.06),short video (0.06),float (0.06),reel (0.06),m (0.05),oppo vivo (0.05),champion (0.05),yourhour
