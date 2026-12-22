@@ -1,12 +1,12 @@
 # Python 3.14 — versions tested with the notebooks (December 2026).
 # Install:
 #   python -m venv .venv && source .venv/bin/activate
-#   pip install torch --index-url https://download.pytorch.org/whl/cpu    # CPU build, much lighter than the default one
+#   pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu    # CPU build, much lighter than the default one
 #   pip install -r requirements.txt
 #   pip install --no-deps scattertext==0.2.2    # its declared dependencies pin an old scipy that does not build on 3.14
 
 # Notebooks
-jupyter
+jupyter==1.1.1
 ipykernel==7.1.0
 nbconvert==7.17.2
 nbformat==5.11.1
