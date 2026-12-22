@@ -1,13 +1,5 @@
-set,category,d interviews ×100,d placebo ×100
-grid,ideal user,-0.469,1.538
-grid,hierarchies of use,0.496,-1.083
-grid,strategies & friction,-0.679,-3.262
-grid,social & material contexts,0.652,2.806
-registers,productivity,-0.618,0.422
-registers,health & addiction,0.83,-1.233
-registers,wellbeing,0.619,1.245
-registers,morality,-0.831,-0.434
-themes,theme 0: Reclaiming screen time,0.209,-0.805
-themes,theme 1: Focus modes for work and study,0.433,1.152
-themes,theme 2: Building healthy digital habits,1.301,1.767
-themes,theme 3: Blocking apps and websites,-1.942,-2.114
+register,d interviews ×100,d placebo ×100
+productivity,-0.618,0.422
+health & addiction,0.83,-1.233
+wellbeing,0.619,1.245
+morality,-0.831,-0.434

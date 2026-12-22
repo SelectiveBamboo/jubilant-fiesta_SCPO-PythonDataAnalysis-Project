@@ -1,13 +1,5 @@
-set,category,mean apps,sd apps,mean interviews,d,interviews above the apps' mean
-grid,ideal user,-0.0162,0.0133,-0.0209,-0.0047,0/5
-grid,hierarchies of use,0.0156,0.0071,0.0206,0.005,3/5
-grid,strategies & friction,0.01,0.0153,0.0032,-0.0068,0/5
-grid,social & material contexts,-0.0094,0.0086,-0.0029,0.0065,5/5
-registers,productivity,0.0081,0.0035,0.0019,-0.0062,0/5
-registers,health & addiction,-0.0066,0.0046,0.0017,0.0083,5/5
-registers,wellbeing,-0.0057,0.0047,0.0005,0.0062,5/5
-registers,morality,0.0043,0.0029,-0.004,-0.0083,0/5
-themes,theme 0: Reclaiming screen time,0.0002,0.0046,0.0023,0.0021,4/5
-themes,theme 1: Focus modes for work and study,0.0014,0.0074,0.0057,0.0043,5/5
-themes,theme 2: Building healthy digital habits,0.0018,0.0078,0.0148,0.013,5/5
-themes,theme 3: Blocking apps and websites,-0.0033,0.0118,-0.0227,-0.0194,0/5
+register,mean apps,sd apps,mean interviews,d,interviews above the apps' mean
+productivity,0.0081,0.0035,0.0019,-0.0062,0/5
+health & addiction,-0.0066,0.0046,0.0017,0.0083,5/5
+wellbeing,-0.0057,0.0047,0.0005,0.0062,5/5
+morality,0.0043,0.0029,-0.004,-0.0083,0/5

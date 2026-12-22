@@ -3,7 +3,6 @@
 #   python -m venv .venv && source .venv/bin/activate
 #   pip install torch==2.16.0 --index-url https://download.pytorch.org/whl/cpu    # CPU build, much lighter than the default one
 #   pip install -r requirements.txt
-#   pip install --no-deps scattertext==0.2.2    # its declared dependencies pin an old scipy that does not build on 3.14
 
 # Notebooks
 jupyter==1.1.1
@@ -36,7 +35,5 @@ datasketch==2.0.0
 torch==2.16.0
 sentence-transformers==6.3.0
 
-# 05 – Exploration: scattertext is installed apart (see above); these are the dependencies it needs at run time
-flashtext==2.7
-statsmodels==0.15.0
+# Settings (config/*.yaml, read by src/config.py)
 pyyaml==6.0.3

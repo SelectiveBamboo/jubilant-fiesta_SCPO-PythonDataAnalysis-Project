@@ -2,7 +2,7 @@
 #
 # Each notebook reads its own section. Change a value and re-run the notebook (and the ones after it,
 # which read its outputs): nothing else needs to change. Research content lives in the other files of
-# this folder: grid.yaml (analysis grid) and registers.yaml (register seed lemmas).
+# this folder: registers.yaml (register seed lemmas).
 # Collection (01) and cleaning (02) keep their settings in the notebooks: re-running 01 means new requests.
 
 # --------------------------------------------------------------------------------------------------
@@ -49,12 +49,6 @@ vectorisation:               # notebooks/03-Vectorisation.ipynb
   # short slogans ("Block apps and websites") are shared genre language, not templates.
   min_words_dup: 8
 
-  # § 6 "Which terms stand out in the whole corpus?": a term is ranked only if used by at least
-  # min_apps apps and in at least min_sentences sentences; top = number of terms shown per table.
-  global_min_apps: 3
-  global_min_sentences: 5
-  global_top: 25
-
 # --------------------------------------------------------------------------------------------------
 embeddings:                  # notebooks/04-Embeddings.ipynb, also read by 06
   # Sentence-embedding model (multilingual, so that French interviews and English marketing share one
@@ -96,33 +90,24 @@ exploration:                 # notebooks/05-Exploration.ipynb
   # § 4: names of the themes of the run kept (k above, first seed), proposed from each theme's most typical
   # sentences (outputs/reports/exploration_themes.md) — DRAFT, to be validated by the group. `top` = the theme's
   # first three words: if a new run changes the themes, a name no longer matches and the theme is shown by its
-  # number (the notebook says so). Names also label the theme anchors of notebook 06.
+  # number (the notebook says so).
   theme_names:
     - {top: "time, screen, limit", name: "Reclaiming screen time"}            # "Take back your time", "Own your time"
     - {top: "focus, mode, work", name: "Focus modes for work and study"}      # "Get into Focus Mode", "Deep Work Mode"
     - {top: "habit, help, phone", name: "Building healthy digital habits"}    # "Build healthy digital habits"
     - {top: "app, block, website", name: "Blocking apps and websites"}        # "Block websites and apps that keep you distracted"
 
-  # § 5 "Flag themes made mostly of legal text": lexicon of legal terms, and share of the weight of a
-  # theme's top terms above which the theme is flagged.
-  legal_terms: [subscription, subscribe, renew, renewal, automatically, auto, cancel, charge, charged,
-                payment, purchase, billing, price, trial, period, account, confirmation, itunes, apple,
-                google, store, term, terms, policy, privacy, agreement, eula, license, law, consent,
-                data, personal, collect, share, third, party, information, accessibility, api, permission,
-                disclosure, use, service, condition, refund, hour, end, current, manage, setting]
-  legal_threshold: 0.4
-
-  # § 6 "Keyness" (and § 9, n-grams): a term (or n-gram) is kept only if used by at least this many
+  # § 5 "Keyness" (and § 8, n-grams): a term (or n-gram) is kept only if used by at least this many
   # apps of the corpus where it is over-represented, so that one long text cannot make it key.
   min_apps_key: 3
-  # § 6: minimum frequency (both corpora together) for a term to be tested; also the scattertext minimum.
+  # § 5: minimum frequency (both corpora together) for a term to be tested (also used by the § 6 plot).
   min_freq_key: 5
-  # § 6: G² threshold of significance; 15.13 is p < 0.0001 for one degree of freedom.
+  # § 5: G² threshold of significance; 15.13 is p < 0.0001 for one degree of freedom.
   g2_critical: 15.13
-  # § 6: terms shown in the keyness tables.
+  # § 5: terms shown in the keyness tables.
   top_key: 30
 
-  # § 8 "Concordances (KWIC)": pivot terms, as regular expressions covering their forms.
+  # § 7 "Concordances (KWIC)": pivot terms, as regular expressions covering their forms.
   pivots:
     control: 'control(?:s|led|ling)?'
     time: 'times?'
@@ -133,11 +118,11 @@ exploration:                 # notebooks/05-Exploration.ipynb
     addiction: 'addict(?:ion|ions|ive|ed|s)?'
     dopamine: 'dopamine'
     habit: 'habits?'
-  # § 8: words shown on each side of the pivot, and lines shown per pivot (one per app).
+  # § 7: words shown on each side of the pivot, and lines shown per pivot (one per app).
   kwic_window: 6
   kwic_sample: 8
 
-  # § 9 "Collocations": window (words on each side of the pivot), minimum co-occurrences for a pair or
+  # § 8 "Collocations": window (words on each side of the pivot), minimum co-occurrences for a pair or
   # n-gram to be scored, and collocates shown per pivot.
   colloc_window: 5
   min_colloc: 3
@@ -145,8 +130,7 @@ exploration:                 # notebooks/05-Exploration.ipynb
 
 # --------------------------------------------------------------------------------------------------
 comparison:                  # notebooks/06-Comparison.ipynb
-  # § 5 "Echoes and silences" (quotes written to outputs/tables/interviews_*.csv):
-  n_echo: 5                  # interview sentences kept per anchor as "echoes", with their nearest DSCT sentence
+  # § 5 "Silences" (quotes written to outputs/tables/interviews_silences.csv):
   n_silence: 25              # interview sentences farthest from every DSCT marketing sentence
   min_words_silence: 8       # a silence has at least this many words (short replies are far from everything)
 

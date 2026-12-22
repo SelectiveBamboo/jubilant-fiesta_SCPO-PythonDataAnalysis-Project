@@ -4,7 +4,7 @@
 
 ## Theme 0: Reclaiming screen time
 
-467 dominated sentences, in 23 apps. Legal weight 0.05, legal sentences 0.19.
+467 dominated sentences, in 23 apps.
 
 **Words:** time, screen, limit, control, reduce, daily, week, set, apple, save, tracker, use, open, day, spend
 
@@ -21,7 +21,7 @@
 
 ## Theme 1: Focus modes for work and study
 
-838 dominated sentences, in 23 apps. Legal weight 0.05, legal sentences 0.16.
+838 dominated sentences, in 23 apps.
 
 **Words:** focus, mode, work, stay, firm, hour, distraction, study, schedule, day, session, free, strict, deep, help
 
@@ -38,7 +38,7 @@
 
 ## Theme 2: Building healthy digital habits
 
-672 dominated sentences, in 23 apps. Legal weight 0.0, legal sentences 0.17.
+672 dominated sentences, in 23 apps.
 
 **Words:** habit, help, phone, build, digital, healthy, usage, grow, stay, app, reopen, detox, change, mindful, device
 
@@ -55,7 +55,7 @@
 
 ## Theme 3: Blocking apps and websites
 
-786 dominated sentences, in 23 apps. Legal weight 0.03, legal sentences 0.23.
+786 dominated sentences, in 23 apps.
 
 **Words:** app, block, website, blocker, limit, set, choose, pick, open, specific, use, distract, schedule, distracting, social medium
 
