@@ -145,7 +145,7 @@ exploration:                 # notebooks/05-Exploration.ipynb
 
 # --------------------------------------------------------------------------------------------------
 comparison:                  # notebooks/06-Comparison.ipynb
-  # § 5 "Echoes and silences" (quotes written to files excluded from Git):
+  # § 5 "Echoes and silences" (quotes written to outputs/tables/interviews_*.csv):
   n_echo: 5                  # interview sentences kept per anchor as "echoes", with their nearest DSCT sentence
   n_silence: 25              # interview sentences farthest from every DSCT marketing sentence
   min_words_silence: 8       # a silence has at least this many words (short replies are far from everything)
@@ -158,7 +158,7 @@ interview_themes:            # notebooks/08-InterviewThemes.ipynb (exploratory N
   # § 2 "Vocabulary": a lemma is kept only if used in at least this many interviews (a shared theme
   # needs shared words, and a word only one person uses is the most likely to identify them).
   min_interviews: 2
-  # § 4 "Themes": lemmas shown per theme. § 5: sentences per theme written to the excluded file.
+  # § 4 "Themes": lemmas shown per theme. § 5: example sentences written per theme.
   n_top_words: 12
   n_examples: 8
   # § 1 "French lemmas": fillers and empty words of spoken French that spaCy's stop list misses.
