@@ -56,7 +56,7 @@ vectorisation:               # notebooks/03-Vectorisation.ipynb
   global_top: 25
 
 # --------------------------------------------------------------------------------------------------
-embeddings:                  # notebooks/04-Embeddings.ipynb, also read by 06 and 07
+embeddings:                  # notebooks/04-Embeddings.ipynb, also read by 06
   # Sentence-embedding model (multilingual, so that French interviews and English marketing share one
   # space). Changing it means new embeddings: notebook 04 recomputes them (cached by model name).
   model: BAAI/bge-m3
@@ -96,7 +96,7 @@ exploration:                 # notebooks/05-Exploration.ipynb
   # § 4: names of the themes of the run kept (k above, first seed), proposed from each theme's most typical
   # sentences (outputs/reports/exploration_themes.md) — DRAFT, to be validated by the group. `top` = the theme's
   # first three words: if a new run changes the themes, a name no longer matches and the theme is shown by its
-  # number (the notebook says so). Names also label the theme anchors of notebooks 06 and 07.
+  # number (the notebook says so). Names also label the theme anchors of notebook 06.
   theme_names:
     - {top: "time, screen, limit", name: "Reclaiming screen time"}            # "Take back your time", "Own your time"
     - {top: "focus, mode, work", name: "Focus modes for work and study"}      # "Get into Focus Mode", "Deep Work Mode"
@@ -149,18 +149,6 @@ comparison:                  # notebooks/06-Comparison.ipynb
   n_echo: 5                  # interview sentences kept per anchor as "echoes", with their nearest DSCT sentence
   n_silence: 25              # interview sentences farthest from every DSCT marketing sentence
   min_words_silence: 8       # a silence has at least this many words (short replies are far from everything)
-
-# --------------------------------------------------------------------------------------------------
-robustness:                  # notebooks/07-Robustness.ipynb
-  # § 1 "Random anchors": number of sets of random anchors, and their seed.
-  n_draws: 1000
-  seed: 2026
-  # § 1 and § 3: a random grid anchor is made of this many English sentences drawn from the DSCT marketing
-  # and French sentences drawn from the interviews (same composition as the anchors of config/grid.yaml).
-  grid_random_en: 5
-  grid_random_fr: 5
-  # § 4 "Summary": threshold below which a p-value is labelled significant.
-  alpha: 0.05
 
 # --------------------------------------------------------------------------------------------------
 interview_themes:            # notebooks/08-InterviewThemes.ipynb (exploratory NMF on the interviews)

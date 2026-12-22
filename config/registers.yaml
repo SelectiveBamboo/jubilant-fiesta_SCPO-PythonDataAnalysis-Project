@@ -1,4 +1,4 @@
-# Candidate registers of the DSCT marketing (used by notebooks 06 and 07).
+# Candidate registers of the DSCT marketing (used by notebook 06).
 #
 # A register's anchor is the centre of the DSCT marketing sentences that contain at least one of
 # its seed lemmas (each app counts once). Seeds are lemmas as produced by notebook 03 (spaCy
